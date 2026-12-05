@@ -25,7 +25,7 @@
   --colour3: #b09a6e;  /* muted gold — borders, drop caps */
   --colour4: #7a3b2e;  /* terracotta — links */
   --colour5: #8f3a12;  /* deep vase red — drop caps */
-  --bg: #f5eeda;       /* warm parchment */
+  --bg: #fdfbf7;       /* warm parchment */
   --fg: #21201c;
   --muted: #6b675e;
 }
@@ -79,7 +79,7 @@
   }
 
   blockquote {
-    background: #ece1c6;
+    background: #f4efe6;
   }
   .separator::before,
   .separator::after {
