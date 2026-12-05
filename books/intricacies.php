@@ -24,11 +24,15 @@ $page_item_name = "The Intricacies of Ancient Egyptian Hieroglpyhics";
 </fieldset>
 
 <div class="heading-greek">
-  <h1>The Intricacies of Ancient Egyptian Hieroglpyhics</h1>
-  <h3>The Intricacies of Ancient Egyptian Hieroglpyhics</h3>
-  <i>Learning the basics of the Ancient Egyptian writing system; for complete beginners</i>
-  <img alt="Cover of my book The Intricacies of Ancient Egyptian Hieroglyphics" src="/media/imgs/cover_intricacies.webp" width="250" height="300" onerror="this.onerror=null; this.src='/media/imgs/cover_intricacies.jpeg'" width="250" height="300">
-  <i style="font-variant: small-caps; margin-bottom: 0px;"><u>ISBN</u>: 978-3-752952-49-0</i>
+  <div class="hg-text">
+    <h1>The Intricacies of Ancient Egyptian Hieroglpyhics</h1>
+    <p class="hg-greek">The Intricacies of Ancient Egyptian Hieroglpyhics</p>
+    <p class="hg-eng">Learning the basics of the Ancient Egyptian writing system; for complete beginners</p>
+  </div>
+  <figure>
+    <img alt="Cover of my book The Intricacies of Ancient Egyptian Hieroglyphics" src="/media/imgs/cover_intricacies.webp" width="250" height="300" onerror="this.onerror=null; this.src='/media/imgs/cover_intricacies.jpeg'" width="250" height="300">
+    <figcaption><u>ISBN</u>: 978-3-752952-49-0</figcaption>
+  </figure>
 </div>
 
 <div class="article">

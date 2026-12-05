@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>General Information on the Ancient Greek Language</h1>
-  <h3>Περὶ τῆς Ἑλληνικῆς γλώττης διδαχαὶ καθολικαί</h3>
-  <i>General teachings about the Greek language</i>
-  <img alt="A 19th-century bilingual Bible, opened" src="/media/imgs/general/general_index.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/general/general_index.jpg'" width="400" height="400">
-  <i>A bilingual Bible from the 19<sup>th</sup> century</i>
+  <div class="hg-text">
+    <h1>General Information on the Ancient Greek Language</h1>
+    <p class="hg-greek" lang="grc">Περὶ τῆς Ἑλληνικῆς γλώττης διδαχαὶ καθολικαί</p>
+    <p class="hg-eng">General teachings about the Greek language</p>
+  </div>
+  <figure>
+    <img alt="A 19th-century bilingual Bible, opened" src="/media/imgs/general/general_index.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/general/general_index.jpg'" width="400" height="400">
+    <figcaption>A bilingual Bible from the 19<sup>th</sup> century</figcaption>
+  </figure>
 </div>
 
 

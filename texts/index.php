@@ -16,9 +16,11 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Letters written in Ancient Greek</h1>
-  <h3>Αἱ ἐπιστολαὶ Κλεοφίλου</h3>
-  <i>Marvin's letters</i>
+  <div class="hg-text">
+    <h1>Letters written in Ancient Greek</h1>
+    <p class="hg-greek" lang="grc">Αἱ ἐπιστολαὶ Κλεοφίλου</p>
+    <p class="hg-eng">Marvin's letters</p>
+  </div>
 </div>
 
 

@@ -18,11 +18,15 @@ $page_item_name = "Nestle-Aland’s Novum Testamentum Graece — Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Nestle-Aland’s Novum Testamentum Graece — Review</h1>
-  <h3>Τὴν Καινὴν Διαθήκην ἀναγιγνωσκώμεθα!</h3>
-  <i>Let us read the New Testament!</i>
-  <img alt="The Nestle-Aland Greek New Testament opened at the Gospel of John" src="/media/imgs/novum/john.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/novum/john.jpg'" width="400" height="400">
-  <i>The Gospel of John in its original language</i>
+  <div class="hg-text">
+    <h1>Nestle-Aland’s Novum Testamentum Graece — Review</h1>
+    <p class="hg-greek" lang="grc">Τὴν Καινὴν Διαθήκην ἀναγιγνωσκώμεθα!</p>
+    <p class="hg-eng">Let us read the New Testament!</p>
+  </div>
+  <figure>
+    <img alt="The Nestle-Aland Greek New Testament opened at the Gospel of John" src="/media/imgs/novum/john.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/novum/john.jpg'" width="400" height="400">
+    <figcaption>The Gospel of John in its original language</figcaption>
+  </figure>
 </div>
 
 

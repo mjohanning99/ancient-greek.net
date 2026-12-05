@@ -23,9 +23,11 @@ $page_type = "article";
 
 
 <div class="heading-greek">
-  <h1>Why am I no longer studying Ancient Egyptian?</h1>
-  <h3>Τὶ οὐκέτι μανθάνω τὴν τῆς Αἰγύπτου τῆς γλῶτταν;</h3>
-  <i>Why am I no longer studying Ancient Egyptian?</i>
+  <div class="hg-text">
+    <h1>Why am I no longer studying Ancient Egyptian?</h1>
+    <p class="hg-greek" lang="grc">Τὶ οὐκέτι μανθάνω τὴν τῆς Αἰγύπτου τῆς γλῶτταν;</p>
+    <p class="hg-eng">Why am I no longer studying Ancient Egyptian?</p>
+  </div>
 </div>
 
 

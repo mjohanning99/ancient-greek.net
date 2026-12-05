@@ -18,11 +18,15 @@ $page_item_name = "Herodotus’ Histories — A Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Herodotus’ Histories — A Review</h1>
-  <h3>Ἱστορίαι Ἡροδότου</h3>
-  <i>Herodotus’ Histories — circa 450 BC</i>
-  <img alt="Greek text of Herodotus’ story of Candaules and Gyges" src="/media/imgs/herodhistories.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/herodhistories.jpg'" width="400" height="400">
-  <i>… ὦτα γὰρ τυγχάνει ἀνθρώποισι ἐόντα ἀπιστότερα ὀφθαλμῶν …</i>
+  <div class="hg-text">
+    <h1>Herodotus’ Histories — A Review</h1>
+    <p class="hg-greek" lang="grc">Ἱστορίαι Ἡροδότου</p>
+    <p class="hg-eng">Herodotus’ Histories — circa 450 BC</p>
+  </div>
+  <figure>
+    <img alt="Greek text of Herodotus’ story of Candaules and Gyges" src="/media/imgs/herodhistories.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/herodhistories.jpg'" width="400" height="400">
+    <figcaption>… ὦτα γὰρ τυγχάνει ἀνθρώποισι ἐόντα ἀπιστότερα ὀφθαλμῶν …</figcaption>
+  </figure>
 </div>
 
 

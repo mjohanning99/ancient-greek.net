@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>My Ancient Greek Books (Digital)</h1>
-  <h3>Τὰ βιβλία μου τὰ εἰκονικὰ τῷ τὴν γλῶτταν μαθεῖν καὶ ἀναγνῶσαι</h3>
-  <i>My virtual (false) books for learning and reading the language</i>
-  <img alt="Georg Reimer’s painting of a librarian reading at the top of a library ladder" src="/media/imgs/reimer_librarian.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/reimer_librarian.jpg'" width="250" height="250">
-  <i>In the Library — 1850 – 1866, Georg Reimer</i>
+  <div class="hg-text">
+    <h1>My Ancient Greek Books (Digital)</h1>
+    <p class="hg-greek" lang="grc">Τὰ βιβλία μου τὰ εἰκονικὰ τῷ τὴν γλῶτταν μαθεῖν καὶ ἀναγνῶσαι</p>
+    <p class="hg-eng">My virtual (false) books for learning and reading the language</p>
+  </div>
+  <figure>
+    <img alt="Georg Reimer’s painting of a librarian reading at the top of a library ladder" src="/media/imgs/reimer_librarian.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/reimer_librarian.jpg'" width="250" height="250">
+    <figcaption>In the Library — 1850 – 1866, Georg Reimer</figcaption>
+  </figure>
 </div>
 
 

@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>How to pronounce Ancient Greek?</h1>
-  <h3>Τὴν ἀρχαίαν Ἑλληνικὴν γλῶτταν πῶς φθέγγῃ;</h3>
-  <i>How should you pronounce the Ancient Greek language?</i>
-  <img alt="Pronunciation table of the Greek alphabet from Hansen and Quinn’s Greek: An Intensive Course" src="/media/imgs/general/pronunciation_1_resize.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/general/pronunciation_1_resize.jpg'" width="400" height="400">
-  <i>Part of the pronunciation guide found in Hansen and Quinn’s <q>Greek: An Intensive Course</q></i>
+  <div class="hg-text">
+    <h1>How to pronounce Ancient Greek?</h1>
+    <p class="hg-greek" lang="grc">Τὴν ἀρχαίαν Ἑλληνικὴν γλῶτταν πῶς φθέγγῃ;</p>
+    <p class="hg-eng">How should you pronounce the Ancient Greek language?</p>
+  </div>
+  <figure>
+    <img alt="Pronunciation table of the Greek alphabet from Hansen and Quinn’s Greek: An Intensive Course" src="/media/imgs/general/pronunciation_1_resize.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/general/pronunciation_1_resize.jpg'" width="400" height="400">
+    <figcaption>Part of the pronunciation guide found in Hansen and Quinn’s <q>Greek: An Intensive Course</q></figcaption>
+  </figure>
 </div>
 
 

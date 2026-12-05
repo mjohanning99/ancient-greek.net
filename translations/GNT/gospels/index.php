@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>The Gospels — Translation and Transliteration</h1>
-  <h3>Τὰ εὐαγγέλια Ἰησοῦ Χριστοῦ</h3>
-  <i>The good news of Jesus Christ</i>
-  <img alt="J. Doyle Penrose’s painting of the Venerable Bede translating the Gospel of John on his deathbed" src="/media/imgs/GNT/gospels/bedegospel.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/gospels/bedegospel.jpg'" width="300" height="300">
-  <i><q>The Venerable Bede translating the Gospel of John on his deathbed</q> — J. Doyle Penrose, 1902</i>
+  <div class="hg-text">
+    <h1>The Gospels — Translation and Transliteration</h1>
+    <p class="hg-greek" lang="grc">Τὰ εὐαγγέλια Ἰησοῦ Χριστοῦ</p>
+    <p class="hg-eng">The good news of Jesus Christ</p>
+  </div>
+  <figure>
+    <img alt="J. Doyle Penrose’s painting of the Venerable Bede translating the Gospel of John on his deathbed" src="/media/imgs/GNT/gospels/bedegospel.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/gospels/bedegospel.jpg'" width="300" height="300">
+    <figcaption><q>The Venerable Bede translating the Gospel of John on his deathbed</q> — J. Doyle Penrose, 1902</figcaption>
+  </figure>
 </div>
 
 

@@ -22,8 +22,10 @@ $page_noindex = true;
   </fieldset>
 
 <div class="heading-greek">
-  <h1>Impressum</h1>
-  <h3>Angaben gemäß § 5 DDG</h3>
+  <div class="hg-text">
+    <h1>Impressum</h1>
+    <p class="hg-greek">Angaben gemäß § 5 DDG</p>
+  </div>
 </div>
 
 <div class="article legal">

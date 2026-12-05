@@ -18,10 +18,14 @@ $page_item_name = "Italian Athenaze — Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Italian Athenaze — Review</h1>
-  <h3>Ἴωμεν Ἀθήναζε! Μετὰ βιβλίου τινὸς Ἰταλίαθεν τὴν γλῶτταν μανθάνωμεν;</h3>
-  <i>Let's go to Athens! Should we be learning the language with a book from Italy?</i>
-  <img alt="The title page of the Italian Athenaze, reading Ἀθήναζε" src="/media/imgs/athenazetitle.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/athenazetitle.jpg'" width="400" height="400">
+  <div class="hg-text">
+    <h1>Italian Athenaze — Review</h1>
+    <p class="hg-greek" lang="grc">Ἴωμεν Ἀθήναζε! Μετὰ βιβλίου τινὸς Ἰταλίαθεν τὴν γλῶτταν μανθάνωμεν;</p>
+    <p class="hg-eng">Let's go to Athens! Should we be learning the language with a book from Italy?</p>
+  </div>
+  <figure>
+    <img alt="The title page of the Italian Athenaze, reading Ἀθήναζε" src="/media/imgs/athenazetitle.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/athenazetitle.jpg'" width="400" height="400">
+  </figure>
 </div>
 
 

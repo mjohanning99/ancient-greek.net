@@ -21,11 +21,15 @@ $page_type = "article";
   </fieldset>
 
 <div class="heading-greek">
+  <div class="hg-text">
     <h1>Updates</h1>
-    <h3>Αὐξανέτω ἡ ἀρχή</h3>
-    <i>May the territory expand</i>
+    <p class="hg-greek" lang="grc">Αὐξανέτω ἡ ἀρχή</p>
+    <p class="hg-eng">May the territory expand</p>
+  </div>
+  <figure>
     <img alt="Attic red-figure cup showing a rider on horseback" src="/media/imgs/atticredfigured.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/atticredfigured.jpg'">
-    <i>Rider, Attic red-figured cup — Middle of 5<sup>th</sup> century BC</i>
+    <figcaption>Rider, Attic red-figured cup — Middle of 5<sup>th</sup> century BC</figcaption>
+  </figure>
 </div>
 
 <div class="column-center">

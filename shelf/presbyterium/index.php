@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Old Ancient Greek Books — The Presbyterium</h1>
-  <h3>Τὸ πρεσβυτέριον</h3>
-  <i>The Presbyterium — The Council of Elders</i>
-  <img alt="Shelves of old books in the Libreria Bardón, Madrid" src="/media/imgs/presbyterium.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/presbyterium.jpg'" width="300" height="300">
-  <i>Libreria Bardón — PromoMadrid, author Max Alexander (CC BY-SA 2.0)</i>
+  <div class="hg-text">
+    <h1>Old Ancient Greek Books — The Presbyterium</h1>
+    <p class="hg-greek" lang="grc">Τὸ πρεσβυτέριον</p>
+    <p class="hg-eng">The Presbyterium — The Council of Elders</p>
+  </div>
+  <figure>
+    <img alt="Shelves of old books in the Libreria Bardón, Madrid" src="/media/imgs/presbyterium.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/presbyterium.jpg'" width="300" height="300">
+    <figcaption>Libreria Bardón — PromoMadrid, author Max Alexander (CC BY-SA 2.0)</figcaption>
+  </figure>
 </div>
 
 

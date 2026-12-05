@@ -16,10 +16,14 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>My Ancient Greek Books (Physical)</h1>
-  <h3>Τὰ βιβλία μου τῷ τὴν γλῶτταν μαθεῖν καὶ ἀναγνῶσαι</h3>
-  <i>My books for learning and reading the language</i>
-  <img alt="A stack of my Ancient Greek textbooks: Athenaze, Reading Greek and Hansen and Quinn" src="/media/imgs/shelf.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/shelf.jpg'" width="400" height="400">
+  <div class="hg-text">
+    <h1>My Ancient Greek Books (Physical)</h1>
+    <p class="hg-greek" lang="grc">Τὰ βιβλία μου τῷ τὴν γλῶτταν μαθεῖν καὶ ἀναγνῶσαι</p>
+    <p class="hg-eng">My books for learning and reading the language</p>
+  </div>
+  <figure>
+    <img alt="A stack of my Ancient Greek textbooks: Athenaze, Reading Greek and Hansen and Quinn" src="/media/imgs/shelf.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/shelf.jpg'" width="400" height="400">
+  </figure>
 </div>
 
 

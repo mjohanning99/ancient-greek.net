@@ -21,11 +21,15 @@ $page_type = "article";
   </fieldset>
 
 <div class="heading-greek">
+  <div class="hg-text">
     <h1>About ancient-greek.net</h1>
-    <h3>Γράφω λόγους τινὰς περὶ τῆς ταύτης ἀρχῆς</h3>
-    <i>I write a few words about this realm</i>
+    <p class="hg-greek" lang="grc">Γράφω λόγους τινὰς περὶ τῆς ταύτης ἀρχῆς</p>
+    <p class="hg-eng">I write a few words about this realm</p>
+  </div>
+  <figure>
     <img alt="The ancient-greek.net logo: a woman playing a lyre beneath olive branches, with the words ΜΑΝΘΑΝΩΜΕΝ ΤΗΝ ΕΛΛΗΝΙΚΗΝ ΓΛΩΣΣΑΝ" src="/media/imgs/logo_about.webp" width="280" height="150" onerror="this.onerror=null; this.src='/media/imgs/logo_about.png'" width="280" height="150">
-    <i>Information about Ancient-Greek.net — The website for information about Ancient Greek</i>
+    <figcaption>Information about Ancient-Greek.net — The website for information about Ancient Greek</figcaption>
+  </figure>
 </div>
 
 <div class="column-center">

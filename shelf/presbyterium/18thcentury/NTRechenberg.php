@@ -18,10 +18,14 @@ $page_item_name = "Adam Rechenberg’s New Testament";
   <?php include('../header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Adam Rechenberg’s New Testament</h1>
-  <h3>Ἡ τοῦ Ἀδάμ Ῥέχενβεργ Καινὴ Διαθήκη</h3>
-  <i>Adam Rechenberg’s New Testament discussed in detail and with lots of illustrations</i>
-  <img alt="My 1736 copy of Adam Rechenberg’s Greek New Testament, standing on a table" src="/media/imgs/NTRechenberg/IMG_0156.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/NTRechenberg/IMG_0156.jpg'" width="300" height="300">
+  <div class="hg-text">
+    <h1>Adam Rechenberg’s New Testament</h1>
+    <p class="hg-greek" lang="grc">Ἡ τοῦ Ἀδάμ Ῥέχενβεργ Καινὴ Διαθήκη</p>
+    <p class="hg-eng">Adam Rechenberg’s New Testament discussed in detail and with lots of illustrations</p>
+  </div>
+  <figure>
+    <img alt="My 1736 copy of Adam Rechenberg’s Greek New Testament, standing on a table" src="/media/imgs/NTRechenberg/IMG_0156.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/NTRechenberg/IMG_0156.jpg'" width="300" height="300">
+  </figure>
 </div>
 
 <div class="column-center">

@@ -22,8 +22,10 @@ $page_noindex = true;
   </fieldset>
 
 <div class="heading-greek">
-  <h1>Privacy Policy</h1>
-  <h3><a href="/privacy/datenschutz.php">Auf Deutsch</a></h3>
+  <div class="hg-text">
+    <h1>Privacy Policy</h1>
+    <p class="hg-greek"><a href="/privacy/datenschutz.php">Auf Deutsch</a></p>
+  </div>
 </div>
 
 <div class="article legal">

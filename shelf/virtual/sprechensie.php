@@ -18,9 +18,11 @@ $page_item_name = "Sprechen Sie Attisch? — A Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Sprechen Sie Attisch? — A Review</h1>
-  <h3>Ἆρ’ ἀττικίζεις;</h3>
-  <i>Do you speak Attic?</i>
+  <div class="hg-text">
+    <h1>Sprechen Sie Attisch? — A Review</h1>
+    <p class="hg-greek" lang="grc">Ἆρ’ ἀττικίζεις;</p>
+    <p class="hg-eng">Do you speak Attic?</p>
+  </div>
 </div>
 
 

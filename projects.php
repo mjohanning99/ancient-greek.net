@@ -21,11 +21,15 @@ $page_type = "article";
   </fieldset>
 
 <div class="heading-greek">
+  <div class="hg-text">
     <h1>My projects</h1>
-    <h3>Τίνες εἰσὶν ἁι βουλαί μου;</h3>
-    <i>What are my projects?</i>
+    <p class="hg-greek" lang="grc">Τίνες εἰσὶν ἁι βουλαί μου;</p>
+    <p class="hg-eng">What are my projects?</p>
+  </div>
+  <figure>
     <img alt="Valentin de Boulogne’s painting of Saint Paul writing his epistles" src="/media/imgs/paul_writing.webp" width="280" height="150" onerror="this.onerror=null; this.src='/media/imgs/paul_writing.jpg'" width="280" height="150">
-    <i>Saint Paul Writing His Epistles — 1618 – 1620, Valentin de Boulogne</i>
+    <figcaption>Saint Paul Writing His Epistles — 1618 – 1620, Valentin de Boulogne</figcaption>
+  </figure>
 </div>
 
 <div class="row">

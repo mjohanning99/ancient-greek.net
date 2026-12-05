@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>The First Epistle of John — Translation and Transliteration</h1>
-  <h3>Ἡ πρώτη τοῦ Ἰωάννου ἐπιστολή</h3>
-  <i>The First Epistle of John</i>
-  <img alt="Alonso Cano’s painting of Saint John the Evangelist with a chalice from which a serpent rises" src="/media/imgs/GNT/generalepistles/john1/johnpoisoncup.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/GNT/generalepistles/john1/johnpoisoncup.jpg'" width="250" height="250">
-  <i><q>St. John the Evangelist</q> — Alonso Cano, 1635 - 1637</i>
+  <div class="hg-text">
+    <h1>The First Epistle of John — Translation and Transliteration</h1>
+    <p class="hg-greek" lang="grc">Ἡ πρώτη τοῦ Ἰωάννου ἐπιστολή</p>
+    <p class="hg-eng">The First Epistle of John</p>
+  </div>
+  <figure>
+    <img alt="Alonso Cano’s painting of Saint John the Evangelist with a chalice from which a serpent rises" src="/media/imgs/GNT/generalepistles/john1/johnpoisoncup.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/GNT/generalepistles/john1/johnpoisoncup.jpg'" width="250" height="250">
+    <figcaption><q>St. John the Evangelist</q> — Alonso Cano, 1635 - 1637</figcaption>
+  </figure>
 </div>
 
 

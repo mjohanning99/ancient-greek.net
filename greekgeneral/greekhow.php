@@ -16,9 +16,11 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>How to study Ancient Greek?</h1>
-  <h3>Τὴν ἀρχαίαν Ἑλληνικὴν γλῶτταν πῶς μανθάνῃς;</h3>
-  <i>How should you study the Ancient Greek language?</i>
+  <div class="hg-text">
+    <h1>How to study Ancient Greek?</h1>
+    <p class="hg-greek" lang="grc">Τὴν ἀρχαίαν Ἑλληνικὴν γλῶτταν πῶς μανθάνῃς;</p>
+    <p class="hg-eng">How should you study the Ancient Greek language?</p>
+  </div>
 </div>
 
 

@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Herodotus’ Histories — Original Greek Text and Translation</h1>
-  <h3>Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε …</h3>
-  <i>Herodotus of Halicarnassus here presents his research …</i>
-  <img alt="Marble bust of Herodotus" src="/media/imgs/herodbust.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodbust.jpg'" width="200" height="200">
-  <i>Bust of Herodotus’</i>
+  <div class="hg-text">
+    <h1>Herodotus’ Histories — Original Greek Text and Translation</h1>
+    <p class="hg-greek" lang="grc">Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε …</p>
+    <p class="hg-eng">Herodotus of Halicarnassus here presents his research …</p>
+  </div>
+  <figure>
+    <img alt="Marble bust of Herodotus" src="/media/imgs/herodbust.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodbust.jpg'" width="200" height="200">
+    <figcaption>Bust of Herodotus’</figcaption>
+  </figure>
 </div>
 
 

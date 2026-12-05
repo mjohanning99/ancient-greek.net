@@ -18,10 +18,14 @@ $page_item_name = "Septuaginta: a Reader’s Edition — Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Septuaginta: a Reader’s Edition — Review</h1>
-  <h3>Ἡ μετάφρασις τῶν Ἑβδομήκοντα</h3>
-  <i>The Translation of the Seventy</i>
-  <img alt="Both volumes of the Septuaginta: A Reader’s Edition, standing side by side" src="/media/imgs/septuaginta/septuaginta_both.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/septuaginta/septuaginta_both.jpg'" width="400" height="400">
+  <div class="hg-text">
+    <h1>Septuaginta: a Reader’s Edition — Review</h1>
+    <p class="hg-greek" lang="grc">Ἡ μετάφρασις τῶν Ἑβδομήκοντα</p>
+    <p class="hg-eng">The Translation of the Seventy</p>
+  </div>
+  <figure>
+    <img alt="Both volumes of the Septuaginta: A Reader’s Edition, standing side by side" src="/media/imgs/septuaginta/septuaginta_both.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/septuaginta/septuaginta_both.jpg'" width="400" height="400">
+  </figure>
 </div>
 
 <div class="column-center">

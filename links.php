@@ -21,11 +21,15 @@ $page_type = "article";
   </fieldset>
 
 <div class="heading-greek">
+  <div class="hg-text">
     <h1>Links</h1>
-    <h3>ΕΙΣΕΛΘΕ ΕΙΣ ΑΛΛΑΣ ΑΡΧΑΣ</h3>
-    <i>Enter another realm …</i>
+    <p class="hg-greek" lang="grc">ΕΙΣΕΛΘΕ ΕΙΣ ΑΛΛΑΣ ΑΡΧΑΣ</p>
+    <p class="hg-eng">Enter another realm …</p>
+  </div>
+  <figure>
     <img alt="Albrecht Dürer’s painting of Lot fleeing with his daughters as Sodom burns" src="/media/imgs/lotdaughters.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/lotdaughters.jpg'">
-    <i>Lot and His Daughters — 1496 – 1499, Albrecht Dürer</i>
+    <figcaption>Lot and His Daughters — 1496 – 1499, Albrecht Dürer</figcaption>
+  </figure>
 </div>
 
 <div class="row">

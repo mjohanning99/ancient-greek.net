@@ -18,9 +18,11 @@ $page_item_name = "Hansen and Quinn’s Greek, An Intensive Course";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Hansen and Quinn’s Greek, An Intensive Course</h1>
-  <h3>Τὸ σὺν τῷ βιβλίῳ ἐντόνῳ τῆς γλώττης μανθάνειν</h3>
-  <i>The studying of the language with the</i>
+  <div class="hg-text">
+    <h1>Hansen and Quinn’s Greek, An Intensive Course</h1>
+    <p class="hg-greek" lang="grc">Τὸ σὺν τῷ βιβλίῳ ἐντόνῳ τῆς γλώττης μανθάνειν</p>
+    <p class="hg-eng">The studying of the language with the</p>
+  </div>
 </div>
 
 

@@ -18,10 +18,14 @@ $page_item_name = "The Vaticanus Bible — Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>The Vaticanus Bible — Review</h1>
-  <h3>Ἡ τῆς Καινὴς Διαθήκης ἔκδοσις ἡ παλαιτάτη</h3>
-  <i>The oldest version of the New Testament</i>
-  <img alt="The title page of KoineGreek.com’s Vaticanus Bible" src="/media/imgs/vaticanus/title.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/vaticanus/title.jpeg'" width="400" height="400">
+  <div class="hg-text">
+    <h1>The Vaticanus Bible — Review</h1>
+    <p class="hg-greek" lang="grc">Ἡ τῆς Καινὴς Διαθήκης ἔκδοσις ἡ παλαιτάτη</p>
+    <p class="hg-eng">The oldest version of the New Testament</p>
+  </div>
+  <figure>
+    <img alt="The title page of KoineGreek.com’s Vaticanus Bible" src="/media/imgs/vaticanus/title.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/vaticanus/title.jpeg'" width="400" height="400">
+  </figure>
 </div>
 
 <!-- <div class="column-center">

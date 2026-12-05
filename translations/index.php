@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>My Translations of Ancient Greek Texts</h1>
-  <h3>Ἁι τοῦ Κλεοφίλου μεταφράσεις</h3>
-  <i>Marvin's translations</i>
-  <img alt="Jan Matsys’ painting of Saint Jerome, who translated the Bible into Latin" src="/media/imgs/StJerome.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/StJerome.jpg'" width="250" height="250">
-  <i>St. Jerome (translated the Bible into Latin) — Jan Matsys, 1537</i>
+  <div class="hg-text">
+    <h1>My Translations of Ancient Greek Texts</h1>
+    <p class="hg-greek" lang="grc">Ἁι τοῦ Κλεοφίλου μεταφράσεις</p>
+    <p class="hg-eng">Marvin's translations</p>
+  </div>
+  <figure>
+    <img alt="Jan Matsys’ painting of Saint Jerome, who translated the Bible into Latin" src="/media/imgs/StJerome.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/StJerome.jpg'" width="250" height="250">
+    <figcaption>St. Jerome (translated the Bible into Latin) — Jan Matsys, 1537</figcaption>
+  </figure>
 </div>
 
 

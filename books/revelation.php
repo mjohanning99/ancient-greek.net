@@ -24,11 +24,15 @@ $page_item_name = "The Apocalypse of John — A Modern Translation";
 </fieldset>
 
 <div class="heading-greek">
-  <h1>The Apocalypse of John — A Modern Translation</h1>
-  <h3>Ἡ Ἀποκάλυψις τοῦ Ἰωάννου — Μετάφρασις καινὴ ζωγράφημασι καὶ ὑπομνήμασι καὶ δὴ καὶ τοῖς ἀρχαῖοις Ἑλληνικοῖς λόγοις</h3>
-  <i>The Apocalypse of John — A Modern Illustrated Translation with Notes and the Original Greek Text</i>
-  <img alt="Cover of my book The Apocalypse of John: A Modern Translation" src="/media/imgs/coverrevelation.webp" width="250" height="300" onerror="this.onerror=null; this.src='/media/imgs/coverrevelation.png'" width="250" height="300">
-  <i style="font-variant: small-caps;"><u>ISBN</u>: 978-3-7543-2897-2</i>
+  <div class="hg-text">
+    <h1>The Apocalypse of John — A Modern Translation</h1>
+    <p class="hg-greek" lang="grc">Ἡ Ἀποκάλυψις τοῦ Ἰωάννου — Μετάφρασις καινὴ ζωγράφημασι καὶ ὑπομνήμασι καὶ δὴ καὶ τοῖς ἀρχαῖοις Ἑλληνικοῖς λόγοις</p>
+    <p class="hg-eng">The Apocalypse of John — A Modern Illustrated Translation with Notes and the Original Greek Text</p>
+  </div>
+  <figure>
+    <img alt="Cover of my book The Apocalypse of John: A Modern Translation" src="/media/imgs/coverrevelation.webp" width="250" height="300" onerror="this.onerror=null; this.src='/media/imgs/coverrevelation.png'" width="250" height="300">
+    <figcaption><u>ISBN</u>: 978-3-7543-2897-2</figcaption>
+  </figure>
 </div>
 
 <div class="article">

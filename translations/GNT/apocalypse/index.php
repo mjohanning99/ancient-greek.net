@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>The Revelation of John — Translation and Transliteration</h1>
-  <h3>Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ Θεός …</h3>
-  <i>The Revelation of Jesus Christ, which God gave him …</i>
-  <img alt="10th-century manuscript illumination of the fourth angel sounding his trumpet" src="/media/imgs/GNT/FourthAngel.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/GNT/FourthAngel.jpg'" width="250" height="250">
-  <i>The Fourth Angel sounds his trumpet, Apocalypse 8 — circa 950. (Commentaria in Apocalypsin)</i>
+  <div class="hg-text">
+    <h1>The Revelation of John — Translation and Transliteration</h1>
+    <p class="hg-greek" lang="grc">Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ Θεός …</p>
+    <p class="hg-eng">The Revelation of Jesus Christ, which God gave him …</p>
+  </div>
+  <figure>
+    <img alt="10th-century manuscript illumination of the fourth angel sounding his trumpet" src="/media/imgs/GNT/FourthAngel.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/GNT/FourthAngel.jpg'" width="250" height="250">
+    <figcaption>The Fourth Angel sounds his trumpet, Apocalypse 8 — circa 950. (Commentaria in Apocalypsin)</figcaption>
+  </figure>
 </div>
 
 

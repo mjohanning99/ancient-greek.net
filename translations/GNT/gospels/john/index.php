@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>The Gospel of John — Translation and Transliteration</h1>
-  <h3>Τὸ εὐαγγέλιον κατὰ Ἰωάννην</h3>
-  <i>The Gospel according to John</i>
-  <img alt="Vladimir Borovikovsky’s painting of Saint John the Evangelist" src="/media/imgs/GNT/gospels/johntheevangelist.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/gospels/johntheevangelist.jpg'" width="300" height="300">
-  <i><q>St. John the Evangelist</q> — Vladimir Borovikovsky, 1804 - 1809</i>
+  <div class="hg-text">
+    <h1>The Gospel of John — Translation and Transliteration</h1>
+    <p class="hg-greek" lang="grc">Τὸ εὐαγγέλιον κατὰ Ἰωάννην</p>
+    <p class="hg-eng">The Gospel according to John</p>
+  </div>
+  <figure>
+    <img alt="Vladimir Borovikovsky’s painting of Saint John the Evangelist" src="/media/imgs/GNT/gospels/johntheevangelist.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/gospels/johntheevangelist.jpg'" width="300" height="300">
+    <figcaption><q>St. John the Evangelist</q> — Vladimir Borovikovsky, 1804 - 1809</figcaption>
+  </figure>
 </div>
 
 

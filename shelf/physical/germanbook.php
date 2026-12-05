@@ -18,10 +18,14 @@ $page_item_name = "Gerhard Fink’s Die Griechische Sprache";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Gerhard Fink’s Die Griechische Sprache</h1>
-  <h3>Μετὰ βιβλίου τινὸς Γερμανίαθεν ταύτην τὴν γλῶτταν μὴ μάθῃς</h3>
-  <i>Do not learn this language with some book from Germany</i>
-  <img alt="A page of a German Ancient Greek textbook, with the sentence Οἱ πλεῖστοι ἄνθρωποι κακοί" src="/media/imgs/greekgerman/greekgerman6.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/greekgerman/greekgerman6.jpg'" width="400" height="400">
+  <div class="hg-text">
+    <h1>Gerhard Fink’s Die Griechische Sprache</h1>
+    <p class="hg-greek" lang="grc">Μετὰ βιβλίου τινὸς Γερμανίαθεν ταύτην τὴν γλῶτταν μὴ μάθῃς</p>
+    <p class="hg-eng">Do not learn this language with some book from Germany</p>
+  </div>
+  <figure>
+    <img alt="A page of a German Ancient Greek textbook, with the sentence Οἱ πλεῖστοι ἄνθρωποι κακοί" src="/media/imgs/greekgerman/greekgerman6.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/greekgerman/greekgerman6.jpg'" width="400" height="400">
+  </figure>
 </div>
 
 

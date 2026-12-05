@@ -617,25 +617,77 @@ div.desc {
   clear: both;
 }
 
-div.heading-greek {
+/* Page header: title block left, framed plate right, double rule closes it.
+   Pages without an image drop the figure and keep a single text column. */
+.heading-greek {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2.5rem;
+  align-items: center;
+  margin: 2.2rem 0 2.5rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 3px double var(--rule);
+}
+
+.heading-greek:not(:has(figure)) {
+  grid-template-columns: 1fr;
+}
+
+.heading-greek h1 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  color: var(--colour2);
+  margin: 0 0 0.25rem;
+}
+
+.heading-greek .hg-greek {
+  font-family: 'Vollkorn', 'Nachtzug Antiqua', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--fg);
+  margin: 0.5rem 0 0;
+}
+
+.heading-greek .hg-eng {
+  font-variant: small-caps;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.4rem 0 0;
+}
+
+.heading-greek figure {
+  margin: 0;
   text-align: center;
 }
 
-.heading-greek h1:nth-of-type(1), .heading-greek h3:nth-of-type(1) {
-  margin-bottom: 0px;
+.heading-greek img {
+  border: 1px solid var(--colour3);
+  border-radius: var(--radius);
+  padding: 6px;
+  background: color-mix(in srgb, var(--colour3) 7%, var(--bg));
 }
 
-.heading-greek i:nth-of-type(1) {
-  content: "";
-  display: block;
-  margin-bottom: 20px;
+.heading-greek figcaption {
+  max-width: 320px;
+  margin: 0.55rem auto 0;
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.85rem;
 }
 
-.heading-greek i:nth-of-type(2) {
-  content: "";
-  display: block;
-  margin-bottom: 20px;
-  margin-top: 0px;
+@media only screen and (max-width: 760px) {
+  .heading-greek {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    text-align: center;
+  }
+
+  .heading-greek figure {
+    justify-self: center;
+  }
 }
 
 /* Motto separators: motto text between flat double rules, no box.

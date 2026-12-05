@@ -21,9 +21,11 @@ $page_type = "article";
   </fieldset>
 
 <div class="heading-greek">
-  <h1>Ancient Greek Vocabulary Lists</h1>
-  <h3>Ὁι τῆς Ἑλληνικῆς γλώττης λόγοι παιδευθῆναι</h3>
-  <i>To be taught the words of the Greek language</i>
+  <div class="hg-text">
+    <h1>Ancient Greek Vocabulary Lists</h1>
+    <p class="hg-greek" lang="grc">Ὁι τῆς Ἑλληνικῆς γλώττης λόγοι παιδευθῆναι</p>
+    <p class="hg-eng">To be taught the words of the Greek language</p>
+  </div>
 </div>
 
 

@@ -16,11 +16,13 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Programs for Studying Ancient Greek</h1>
-  <h3></h3>
-  <i></i>
-  <img alt="My computer at my desk, with a Bible study program open on the screen" src="/media/imgs/apps/heading.webp" width="320" height="320" onerror="this.onerror=null; this.src='/media/imgs/apps/heading.jpg'" width="320" height="320">
-  <i>My computer with a program for reading the Bible</i>
+  <div class="hg-text">
+    <h1>Programs for Studying Ancient Greek</h1>
+  </div>
+  <figure>
+    <img alt="My computer at my desk, with a Bible study program open on the screen" src="/media/imgs/apps/heading.webp" width="320" height="320" onerror="this.onerror=null; this.src='/media/imgs/apps/heading.jpg'" width="320" height="320">
+    <figcaption>My computer with a program for reading the Bible</figcaption>
+  </figure>
 </div>
 
 

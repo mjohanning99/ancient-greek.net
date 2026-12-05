@@ -16,11 +16,15 @@ $page_type = "article";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>Ancient Greek Journal</h1>
-  <h3>Ἱστολόγιον Κλεοφίλου</h3>
-  <i>Marvin’s Blog</i>
-  <img alt="Johannes Moreelse’s painting of Clio, Muse of History" src="/media/imgs/clio_muse_history.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/clio_muse_history.jpeg'" width="300" height="30">
-  <i>Clio, Muse of History — Johannes Moreelse, early 1600s</i>
+  <div class="hg-text">
+    <h1>Ancient Greek Journal</h1>
+    <p class="hg-greek" lang="grc">Ἱστολόγιον Κλεοφίλου</p>
+    <p class="hg-eng">Marvin’s Blog</p>
+  </div>
+  <figure>
+    <img alt="Johannes Moreelse’s painting of Clio, Muse of History" src="/media/imgs/clio_muse_history.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/clio_muse_history.jpeg'" width="300" height="30">
+    <figcaption>Clio, Muse of History — Johannes Moreelse, early 1600s</figcaption>
+  </figure>
 </div>
 
 

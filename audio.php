@@ -21,11 +21,15 @@ $page_type = "article";
   </fieldset>
 
 <div class="heading-greek">
-  <h1>Audio</h1>
-  <h3>Ἀκούε τοὺς λόγους τοὺς ἀρχαίους</h3>
-  <i>Listen to the ancient words</i>
-  <img alt="Screenshot of Audacity while editing a recording of Ancient Greek" src="/media/imgs/audio_editing.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/audio_editing.png'" width="400" height="400">
-  <i>A screenshot of my editing audio using Audacity</i>
+  <div class="hg-text">
+    <h1>Audio</h1>
+    <p class="hg-greek" lang="grc">Ἀκούε τοὺς λόγους τοὺς ἀρχαίους</p>
+    <p class="hg-eng">Listen to the ancient words</p>
+  </div>
+  <figure>
+    <img alt="Screenshot of Audacity while editing a recording of Ancient Greek" src="/media/imgs/audio_editing.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/audio_editing.png'" width="400" height="400">
+    <figcaption>A screenshot of my editing audio using Audacity</figcaption>
+  </figure>
 </div>
 
 

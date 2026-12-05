@@ -18,10 +18,14 @@ $page_item_name = "The Greek New Testament. A Reader’s Edition — Review";
   <?php include('header.php'); ?>
 
 <div class="heading-greek">
-  <h1>The Greek New Testament. A Reader’s Edition — Review</h1>
-  <h3>Τὴν Καινὴν Διαθήκην βοηθείᾳ γραμματικῇ ἀναγιγνωσκώμεθα!</h1>
-  <i>Let us read the New Testament with grammatical help!</i>
-  <img alt="The Greek New Testament: A Reader’s Edition, held open in one hand" src="/media/imgs/readers/gntreader1.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/readers/gntreader1.jpg'" width="400" height="400">
+  <div class="hg-text">
+    <h1>The Greek New Testament. A Reader’s Edition — Review</h1>
+    <p class="hg-greek" lang="grc">Τὴν Καινὴν Διαθήκην βοηθείᾳ γραμματικῇ ἀναγιγνωσκώμεθα!</p>
+    <p class="hg-eng">Let us read the New Testament with grammatical help!</p>
+  </div>
+  <figure>
+    <img alt="The Greek New Testament: A Reader’s Edition, held open in one hand" src="/media/imgs/readers/gntreader1.webp" width="400" height="400" onerror="this.onerror=null; this.src='/media/imgs/readers/gntreader1.jpg'" width="400" height="400">
+  </figure>
 </div>
 
 
