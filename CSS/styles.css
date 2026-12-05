@@ -1055,7 +1055,7 @@ p.blocktext:first-of-type::first-letter {
   flex-wrap: wrap;
   gap: 1.4rem;
   justify-content: center;
-  align-items: flex-start;
+  align-items: stretch;
 }
 
 .stack {
@@ -1124,7 +1124,7 @@ p.blocktext:first-of-type::first-letter {
   flex-wrap: wrap;
   gap: 1.4rem;
   justify-content: center;
-  align-items: flex-start;
+  align-items: stretch;
 }
 
 /* centred rows: cards keep their own height (they grow with their title);
