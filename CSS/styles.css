@@ -1234,7 +1234,7 @@ p.blocktext:first-of-type::first-letter {
 
 .spine-entry p {
   margin: 0.3rem 0 0 0.2rem;
-  color: var(--muted);
+  color: var(--fg);
   font-size: 0.95em;
 }
 
