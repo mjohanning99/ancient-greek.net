@@ -19,7 +19,7 @@ $page_type = "article";
       <img alt="" src="/media/icons/amphora.png">
         ΔΙΑΛΕΓΩΜΕΝ
       <img alt="" src="/media/icons/amphora.png">
-    <legend align="center">
+    </legend>
   </fieldset>
 
 <div class="heading-greek">

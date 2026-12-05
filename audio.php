@@ -19,7 +19,7 @@ $page_type = "article";
       <img alt="" src="/media/icons/vessel.png">
         ΑΚΟΥΕ ΕΜΑΥΤΟΥ
       <img alt="" src="/media/icons/vessel.png">
-    <legend align="center">
+    </legend>
   </fieldset>
 
 <div class="heading-greek">
