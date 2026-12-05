@@ -13,6 +13,8 @@
       <a href="/impressum.php">Impressum</a>
       <br>
       <a href="/privacy/privacy-policy.php">Privacy Policy</a>
+      <br>
+      <a href="/privacy/datenschutz.php">Datenschutzerklärung</a>
     </div>
 
     <div class="column-4">
