@@ -170,6 +170,15 @@
   font-display: swap;
 }
 
+/* nachtzug-initialen - decorative drop caps, latin only (OFL, see fonts/OFL-Nachtzug.txt) */
+@font-face {
+  font-family: 'Nachtzug Initialen';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/NachtzugInitialen-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
 /* grenze-gotisch-700 - latin-ext_latin */
 @font-face {
   font-family: 'Grenze Gotisch';
@@ -826,7 +835,7 @@ body {
   background-color: var(--bg);
   color: var(--fg);
   line-height: 1.65;
-  font-size: 17px;
+  font-size: 18px;
   max-width: var(--content-width);
   margin: 0 auto;
   padding: 0 1.25rem;
@@ -920,12 +929,17 @@ blockquote p {
   margin: 0.4em 0;
 }
 
-/* Drop cap: slightly softer, themed */
+/* Drop cap: decorated Nachtzug Initialen; Greek letters fall back to Antiqua */
 .article p:first-of-type::first-letter,
 p.blocktext:first-of-type::first-letter {
+  font-family: 'Nachtzug Initialen', 'Nachtzug Antiqua', serif;
+  font-size: 3.3em;
+  line-height: 0.9;
   color: var(--colour2);
-  border-color: var(--colour3);
-  border-radius: var(--radius);
+  border: none;
+  padding: 0;
+  margin-right: 0.15em;
+  margin-bottom: -0.1em;
 }
 
 /* Figures and tables breathe a little */
