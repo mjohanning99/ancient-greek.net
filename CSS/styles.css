@@ -337,72 +337,6 @@ li.menu {
   content: " ⇉";
 }
 
-ul.header {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
-
-li.header {
-  display: inline;
-}
-
-.header li:before {
-  content: "// ";
-  position: relative;
-  right: -1px;
-}
-
-.header li:first-of-type:before {
-  background: url(/media/icons/parthenon-3.png) right center no-repeat;
-  vertical-align: middle;
-  background-size: 20px auto;
-  padding-left: 20px;
-  padding-top: 5px;
-  margin-right: 2px;
-  content: "";
-}
-
-.header li:nth-of-type(2):before {
-  background: url(/media/icons/letter.png) right center no-repeat;
-  vertical-align: middle;
-  background-size: 20px auto;
-  padding-left: 20px;
-  padding-top: 5px;
-  margin-right: 2px;
-  content: "";
-}
-
-.header li:nth-of-type(3):before {
-  background: url(/media/icons/pillar.png) right center no-repeat;
-  vertical-align: middle;
-  background-size: 20px auto;
-  padding-left: 20px;
-  padding-top: 5px;
-  margin-right: 2px;
-  content: "";
-}
-
-.header li:nth-of-type(4):before {
-  background: url(/media/icons/greek.png) right center no-repeat;
-  vertical-align: middle;
-  background-size: 20px auto;
-  padding-left: 20px;
-  padding-top: 5px;
-  margin-right: 2px;
-  content: "";
-}
-
-.header li:nth-of-type(5):before {
-  background: url(/media/icons/book.png) right center no-repeat;
-  vertical-align: middle;
-  background-size: 20px auto;
-  padding-left: 20px;
-  padding-top: 5px;
-  margin-right: 2px;
-  content: "";
-}
-
 .split {
   height: 100%;
   width: 50%;
@@ -914,22 +848,91 @@ a.menu {
   transition: color var(--transition);
 }
 
-/* Header nav: flexbox bar with even spacing, no extra rule line */
-ul.header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem 1.5rem;
-  padding: 0.75rem 0 0.5rem;
+/* Masthead: centred wordmark, motto and nav over a double rule */
+.masthead {
+  text-align: center;
+  padding: 1.6rem 0 1rem;
+  border-bottom: 3px double var(--colour3);
 }
 
-/* Breadcrumb: quiet wayfinding line under the nav on nested pages */
+.masthead .wordmark {
+  display: inline-block;
+  font-family: 'Nachtzug Antiqua', serif;
+  font-variant: small-caps;
+  font-weight: 700;
+  font-size: 2.1rem;
+  letter-spacing: 0.05em;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.masthead .wordmark:hover {
+  color: var(--colour2);
+  text-decoration: none;
+}
+
+.masthead .motto {
+  margin: 0.3rem 0 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+}
+
+.masthead nav {
+  margin-top: 1rem;
+}
+
+/* Header nav: centred flexbox row under the wordmark */
+ul.header {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 2.2rem;
+}
+
+li.header {
+  display: inline-block;
+}
+
+.header li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.25rem 0;
+  font-variant: small-caps;
+  font-size: 1.05rem;
+  color: var(--colour4);
+  text-decoration: none;
+}
+
+.header li a:hover {
+  color: var(--colour2);
+  text-decoration: underline;
+}
+
+/* Current section: same double underline the headings use */
+.header li a[aria-current="page"] {
+  color: var(--colour2);
+  text-decoration: underline;
+  text-decoration-style: double;
+  text-underline-offset: 4px;
+}
+
+/* Nav icons: line art SVGs inheriting the link colour */
+.header li svg {
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+}
+
+/* Breadcrumb: quiet wayfinding line under the masthead on nested pages */
 nav.breadcrumb {
   font-size: 0.8em;
   color: var(--muted);
-  border-top: 1px solid var(--colour3);
-  margin-top: 0.5rem;
-  padding-top: 0.4rem;
+  margin-top: 0.8rem;
   padding-bottom: 0.25rem;
 }
 
@@ -951,27 +954,6 @@ nav.breadcrumb a:hover {
 
 nav.breadcrumb .sep {
   margin: 0 0.2em;
-}
-
-li.header {
-  display: inline-block;
-}
-
-.header li a {
-  padding: 0.25rem 0;
-}
-
-.header li a:hover {
-  color: var(--colour2);
-  text-decoration: underline;
-}
-
-/* Current section: same double underline the headings use */
-.header li a[aria-current="page"] {
-  color: var(--colour2);
-  text-decoration: underline;
-  text-decoration-style: double;
-  text-underline-offset: 4px;
 }
 
 /* Footer */
@@ -1305,8 +1287,20 @@ p.blocktext:first-of-type::first-letter {
     grid-template-columns: 1fr;
   }
 
+  .masthead {
+    padding-top: 1.2rem;
+  }
+
+  .masthead .wordmark {
+    font-size: 1.6rem;
+  }
+
+  .masthead .motto {
+    letter-spacing: 0.12em;
+  }
+
   ul.header {
-    gap: 0.25rem 1rem;
+    gap: 0.3rem 1.2rem;
     font-size: 0.95em;
   }
 
