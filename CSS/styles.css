@@ -60,16 +60,6 @@
   blockquote {
     background: #141311;
   }
-  .separator::before,
-  .separator::after {
-    border-bottom: 1px solid #8c7a5b;
-  }
-  .separator-styled {
-      border-color: #8c7a5b;
-  }
-  .separator-styled legend {
-    color: color-mix(in srgb, var(--muted) 80%, transparent);
-  }
 }
 
 /* Light mode */
@@ -80,16 +70,6 @@
 
   blockquote {
     background: #f4efe6;
-  }
-  .separator::before,
-  .separator::after {
-    border-bottom: 1px solid #b09a6e;
-  }
-  .separator-styled {
-      border-color: #b09a6e;
-  }
-  .separator-styled legend {
-    color: rgba(0, 0, 0, 0.8);
   }
 }
 
@@ -418,17 +398,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 10px;
 }
 
-.column-4 {
-  text-align: center;
-  float: left;
-  width: 25%;
-  padding: 10px;
-  font-size: 13px;
-}
 
-.column-4 a {
-  font-size: 13px;
-}
 
 p.blocktext {
   margin-left: auto;
@@ -497,16 +467,6 @@ p.indent {
   }
   [class*="chapter"] {
     padding: 0px;
-  }
-  @media (prefers-color-scheme: dark) {
-    .column-4 {
-      border-bottom: 2px dotted white;
-    }
-  }
-  @media (prefers-color-scheme: light) {
-    .column-4 {
-      border-bottom: 2px dotted black;
-    }
   }
 }
 
@@ -680,102 +640,60 @@ div.heading-greek {
   margin-top: 0px;
 }
 
-.separator {
+/* Motto separators: motto text between flat double rules, no box.
+   The old rounded fieldset box clashed with the masthead's double rule. */
+.separator,
+fieldset.separator-styled {
   display: flex;
   align-items: center;
-  text-align: center;
-}
-
-.separator::before,
-.separator::after {
-  content: '';
-  flex: 1;
-}
-
-.separator:not(:empty)::before {
-  margin-right: .25em;
-}
-
-.separator:not(:empty)::after {
-  margin-left: .25em;
-}
-
-.greek-font {
+  justify-content: center;
+  margin: 2.4rem 0;
   font-family: 'Nachtzug Antiqua', "Vollkorn";
+  color: var(--muted);
 }
 
-.separator-styled img {
-  padding-bottom: 0px;
+fieldset.separator-styled {
+  border: none;
+  padding: 0;
 }
 
-.separator img {
-  padding-bottom: 5px;
+/* empty separator fieldsets become plain double-rule dividers */
+fieldset.separator-styled:not(:has(legend)) {
+  height: 0;
+  border-top: 3px double var(--colour3);
 }
 
-img.no {
-  padding-bottom: 0px;
-}
-
-[class*="separator"] img {
-  width: 18px;
-}
-
-[class*="separator"] img:nth-of-type(1) {
-  padding-right: 2px;
-}
-
-[class*="separator"] img:nth-of-type(2) {
-  padding-left: 2px;
-}
-
-[class*="separator"] {
-  font-family: 'Nachtzug Antiqua', "Vollkorn";
-}
-
-.separator-styled {
-  border-left: none;
-  border-right: none;
+.separator,
+.separator-styled legend {
+  gap: 1rem;
+  letter-spacing: 0.22em;
+  font-size: 0.85em;
   text-align: center;
-  margin-top: 7px;
-}
-
-.separator-styled.double {
-  border-style: double;
-  border-top-width: 6px;
-  border-right-width: 0px;
-  border-bottom-width: 0px;
-  border-left-width: 0px;
 }
 
 .separator-styled legend {
-  padding-inline-start: 8px;
-  padding-inline-end: 8px;
-  background: transparent;
-  font-weight: normal;
-  margin-left: auto;
-  margin-right: auto;
-  font-family: 'Nachtzug Antiqua', "Vollkorn";
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
 }
 
-.separator-styled.radius {
-  border-bottom: none;
-  border-radius: 12px;
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
+/* the double rule on either side of the motto */
+.separator::before,
+.separator::after,
+.separator-styled legend::before,
+.separator-styled legend::after {
+  content: '';
+  flex: 1;
+  height: 5px;
+  border-top: 1px solid var(--colour3);
+  border-bottom: 1px solid var(--colour3);
 }
 
-.separator-styled.test {
-  border-top: none;
-  border-radius: 12px;
-  border-top-left-radius: 0;
-  border-top-right-radius: 0;
-}
-
-.separator-styled.footer {
-  border-top: none;
-  border-radius: 12px;
-  border-top-left-radius: 0;
-  border-top-right-radius: 0;
+/* the old icon PNGs clash with the flat rules */
+[class*="separator"] img {
+  display: none;
 }
 /* ------------------------------------------------------------------
    Modern base layer (added 2026) — keeps the classic look, improves
@@ -956,14 +874,37 @@ nav.breadcrumb .sep {
   margin: 0 0.2em;
 }
 
-/* Footer */
+/* Footer: mirrors the masthead with the same double rule on top */
 footer {
   margin-top: 3rem;
+  padding: 1.4rem 0 .6rem;
+  border-top: 3px double var(--colour3);
   color: var(--muted);
+  font-size: 0.85rem;
 }
 
 footer a {
   color: var(--colour4);
+}
+
+.footer-cols {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 3rem;
+  text-align: center;
+}
+
+.footer-cols > div {
+  min-width: 150px;
+}
+
+.footer-head {
+  font-variant: small-caps;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--fg);
+  margin-bottom: 0.3rem;
 }
 
 /* Blockquotes: themed accent instead of hard grey */
