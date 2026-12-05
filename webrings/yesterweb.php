@@ -5,6 +5,6 @@
   --mylinkcolor:var(--colour4);
   --linksize:11px;
   --link-decoration:underline;
-  --link-family:Merriweather;
+  --link-family:'Nachtzug Antiqua', serif;
 }
 </style>

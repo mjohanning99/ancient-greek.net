@@ -29,6 +29,7 @@
   --bg: #ffffff;       /* page white */
   --fg: #21201c;
   --muted: #6b675e;
+  --warn: #8f3a12;     /* vase red — warnings */
 }
 
 /* Colour varibles summer
@@ -52,6 +53,7 @@
     --bg: #1c1b19;
     --fg: #ece7df;
     --muted: #a39e94;
+    --warn: #e08a3c;
   }
 
   body {
@@ -186,15 +188,6 @@
   font-display: swap;
 }
 
-/* nachtzug-initialen - decorative drop caps, latin only (OFL, see fonts/OFL-Nachtzug.txt) */
-@font-face {
-  font-family: 'Nachtzug Initialen';
-  font-style: normal;
-  font-weight: 400;
-  src: url('fonts/NachtzugInitialen-Regular.woff2') format('woff2');
-  font-display: swap;
-}
-
 /* grenze-gotisch-700 - latin-ext_latin */
 @font-face {
   font-family: 'Grenze Gotisch';
@@ -260,10 +253,6 @@ a.menu {
   font-size: 20px;
 }
 
-a.menu a.list {
-  font-size: 18px;
-}
-
 a.menu i {
   font-family: 'Nachtzug Antiqua', serif;
 }
@@ -317,24 +306,6 @@ li.menu {
 
 .menu li:last-of-type::after {
   content: " ⇉";
-}
-
-.split {
-  height: 100%;
-  width: 50%;
-  position: absolute;
-  z-index: 1;
-  top: 0;
-  overflow-x: hidden;
-  padding-top: 20px;
-}
-
-td.head {
-	text-align: center;
-	color: #001433;
-	font-weight: bold;
-	font-style: italic;
-	font-size: 130%;
 }
 
 b.kapit {
@@ -482,11 +453,11 @@ p.indent {
   }
 
   .article figure:nth-child(odd) {
-    float: center;
+    float: none;
   }
 
   .article figure:nth-child(even) {
-    float: center;
+    float: none;
   }
 }
 
@@ -565,10 +536,12 @@ q::after {
   text-align: center;
 }
 
+/* Blockquotes: themed accent instead of hard grey */
 blockquote {
-  border-left: 10px solid #ccc;
-  margin: 1.5em 10px;
-  padding: 0.5em 10px;
+  border-left: 4px solid var(--colour3);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.75em 1.25em;
+  margin: 1.5em 0;
   quotes: "\201C""\201D""\2018""\2019";
 }
 
@@ -590,10 +563,6 @@ div.gallery img {
 div.desc {
   padding: 15px;
   text-align: center;
-}
-
-* {
-  box-sizing: border-box;
 }
 
 .responsive {
@@ -724,6 +693,12 @@ body {
 ::selection {
   background: var(--colour3);
   color: var(--bg);
+}
+
+/* Warnings (privacy notes): the palette's vase red instead of raw <font red> */
+b.warn,
+.warn {
+  color: var(--warn);
 }
 
 /* Focus visibility for keyboard users */
@@ -946,14 +921,6 @@ footer a {
     border-top: 0;
     padding-top: 0;
   }
-}
-
-/* Blockquotes: themed accent instead of hard grey */
-blockquote {
-  border-left: 4px solid var(--colour3);
-  border-radius: 0 var(--radius) var(--radius) 0;
-  padding: 0.75em 1.25em;
-  margin: 1.5em 0;
 }
 
 blockquote p {

@@ -24,7 +24,7 @@ $page_type = "article";
   <h1>Contact</h1>
   <h3>Ἐπιστολὴν τινά μοι πέμπε</h3>
   <i>Write me a letter or an email</i>
-  <img alt="Ilya Repin’s painting of the Zaporozhye Cossacks laughing as they write a letter to the Sultan" src="/media/imgs/cossacks_letter.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/cossacks_letter.jpg'" width="300" height="300">
+  <img alt="Ilya Repin’s painting of the Zaporozhye Cossacks laughing as they write a letter to the Sultan" src="/media/imgs/cossacks_letter.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/cossacks_letter.jpg'">
   <i>The Zaporozhye Cossacks Replying to the Sultan — 1878 – 1891, Ilya Repin</i>
 </div>
 
@@ -44,12 +44,12 @@ $page_type = "article";
     <h2>Important! Privacy statement must be read before attempting to contact me!</h2>
     <p>I am honoured that you wish to contact me, but, unfortunately with all the new data privacy laws having taken effect a few years ago, it has become — to the uninitiated — somewhat of a grey zone to allow people to contact you via email. I rather just have an email address or, perhaps, even simply a contact form here, but as I do not want to get entangled in any sort of legal trouble, I, instead, opt to simply give you my email, a link to our privacy statement and what the potential risks of contacting me via email are.</p>
 
-    <p><b><font color="red">Before you contact me, please read our Privacy Statement!!</b></font>
+    <p><b class="warn">Before you contact me, please read our Privacy Statement!!</b>
     <br>
-    <b><font color="red">By contacting me, you agree to our Privacy Statement!!</b></font></p>
+    <b class="warn">By contacting me, you agree to our Privacy Statement!!</b></p>
     <a href="/privacy/privacy-policy.php">Click this link to read our Privacy Statement!</a>
 
-    <p>I especially advice against sending personal information (such as your password, home address, credit card number or anything else you may not wish to become publicly available) via email, as emails are generally not encrypted and could thus easily be intercepted and evaluated by a third party; this may result in your data being compromised. I am not liable for any damages caused by intercepted and compromised data that was sent to my email address; therefore, <b><font color="red">do not include personal information in your emails unless you are fully aware of the risks.</font></b></p>
+    <p>I especially advice against sending personal information (such as your password, home address, credit card number or anything else you may not wish to become publicly available) via email, as emails are generally not encrypted and could thus easily be intercepted and evaluated by a third party; this may result in your data being compromised. I am not liable for any damages caused by intercepted and compromised data that was sent to my email address; therefore, <b class="warn">do not include personal information in your emails unless you are fully aware of the risks.</b></p>
   </div>
   <div class="column-2">
     <h2>Contact details</h2>

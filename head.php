@@ -32,7 +32,7 @@ $full_image_url = $site_url . $page_image;
 <meta name="description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
 <meta name="author" content="Marvin Johanning">
 <meta name="theme-color" content="#1c1b19" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <link rel="canonical" href="<?php echo $full_url; ?>">
 <?php if ($page_noindex): ?>
 <meta name="robots" content="noindex, follow">

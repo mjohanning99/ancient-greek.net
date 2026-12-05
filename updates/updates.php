@@ -24,7 +24,7 @@ $page_type = "article";
     <h1>Updates</h1>
     <h3>Αὐξανέτω ἡ ἀρχή</h3>
     <i>May the territory expand</i>
-    <img alt="Attic red-figure cup showing a rider on horseback" src="/media/imgs/atticredfigured.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/atticredfigured.jpg'" width="250" height="250">
+    <img alt="Attic red-figure cup showing a rider on horseback" src="/media/imgs/atticredfigured.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/atticredfigured.jpg'">
     <i>Rider, Attic red-figured cup — Middle of 5<sup>th</sup> century BC</i>
 </div>
 

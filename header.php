@@ -51,23 +51,40 @@ $crumb_segs = array_values(array_filter(
   fn ($s) => $s !== '' && $s !== 'index.php'
 ));
 array_pop($crumb_segs);
-if ($crumb_segs) {
+$crumb_title = isset($page_title)
+  ? preg_replace('/\s*—\s*ancient-greek\.net\s*$/', '', $page_title)
+  : '';
+if ($crumb_title === '') {
+  $crumb_title = ucfirst(preg_replace('/\.(php|html)$|[_-]/', ' ', basename($_SERVER['REQUEST_URI'])));
+}
+$crumb_label = fn ($seg) => $crumb_labels[strtolower($seg)] ?? ucfirst($seg);
+// Drop crumbs that only repeat the page title or the crumb before them,
+// so /updates/updates.php does not read "Agora › Updates › Updates".
+$norm_title = mb_strtolower($crumb_title);
+$has_crumb = (bool) $crumb_segs;
+$crumb_segs = array_values(array_filter(
+  $crumb_segs,
+  fn ($seg) => mb_strtolower($crumb_label($seg)) !== $norm_title
+));
+$crumb_prev = null;
+$crumb_trail = [];
+foreach ($crumb_segs as $crumb_seg) {
+  $label = $crumb_label($crumb_seg);
+  if ($label !== $crumb_prev) {
+    $crumb_trail[] = $crumb_seg;
+    $crumb_prev = $label;
+  }
+}
+if ($has_crumb) {
   echo '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/index.php">Agora</a>';
   $crumb_url = '';
-  foreach ($crumb_segs as $crumb_seg) {
+  foreach ($crumb_trail as $crumb_seg) {
     $crumb_url .= '/' . $crumb_seg;
-    $crumb_label = $crumb_labels[strtolower($crumb_seg)] ?? ucfirst($crumb_seg);
     $crumb_link = file_exists($_SERVER['DOCUMENT_ROOT'] . $crumb_url . '/index.php');
     echo ' <span class="sep">›</span> ';
     if ($crumb_link) echo '<a href="' . $crumb_url . '/index.php">';
-    echo htmlspecialchars($crumb_label);
+    echo htmlspecialchars($crumb_label($crumb_seg));
     if ($crumb_link) echo '</a>';
-  }
-  $crumb_title = isset($page_title)
-    ? preg_replace('/\s*—\s*ancient-greek\.net\s*$/', '', $page_title)
-    : '';
-  if ($crumb_title === '') {
-    $crumb_title = ucfirst(preg_replace('/\.(php|html)$|[_-]/', ' ', basename($_SERVER['REQUEST_URI'])));
   }
   echo ' <span class="sep">›</span> <span class="current">' . htmlspecialchars($crumb_title) . '</span></nav>' . "\n";
 }
