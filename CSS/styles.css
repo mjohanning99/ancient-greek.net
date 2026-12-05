@@ -1127,14 +1127,20 @@ p.blocktext:first-of-type::first-letter {
   gap: 1.4rem;
 }
 
-/* centred rows: a grid of fixed 300px tracks; every entry in a row
-   stretches to the row height, so a title that wraps keeps its neighbours
-   equal without letting them grow sideways */
+/* centred rows: a grid of fixed 300px tracks; each entry spans two grid rows
+   via subgrid, so every spine in a row grows to the tallest one while the
+   descriptions sit below at a uniform offset */
 .read-the-book .spine-entry,
 .shelf-stack > .shelf-section:only-child .spine-entry {
   max-width: 100%;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+}
+
+.read-the-book .spine-entry p,
+.shelf-stack > .shelf-section:only-child .spine-entry p {
+  margin-top: 0;
 }
 
 .read-the-book .spine,
@@ -1144,8 +1150,6 @@ p.blocktext:first-of-type::first-letter {
   justify-content: center;
   text-align: center;
   width: 100%;
-  /* fixed height, so a longer description below never changes the card size */
-  min-height: 3.5em;
   box-sizing: border-box;
 }
 
