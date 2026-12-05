@@ -26,18 +26,30 @@ $page_type = "article";
   <p class="blocktext">Composition is, of course, an integral part of learning a language and one that should not be ignored. I have, thus, taken up the habit of writing <q>letters</q> and other types of prose in Ancient Greek to help me work on this aspect of language learning. A lot of these will undoubtedly have countless grammatical errors, but it is a fun occupation which also helps me, although slowly, improve my grammar and even reading comprehension. Thus, you will be able to find those aforementioned prose works of mine here in the original Ancient Greek with both a transliteration and a translation.</p>
 </div>
 
-<div class="row">
-  <div class="column-2">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>Fictional</h2>
-    <h3><a href="letters/copper.php" class="menu">Ἐπιστολὴ αʹ — Περὶ τοῦ χαλκοῦ</h3></a>
-  </div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="letters/copper.php">Ἐπιστολὴ αʹ — Περὶ τοῦ χαλκοῦ</a>
+      </div>
+    </div>
+  </section>
 
-  <div class="column-2">
+  <section class="shelf-section">
     <h2>Others</h2>
-    <h3><a href="letters/language.php" class="menu">Ἐπιστολὴ βʹ — Περὶ τῶν γλωττῶν αʹ</h3></a>
-    <h3><a href="letters/language2.php" class="menu">Ἐπιστολὴ γʹ — Περὶ τῶν γλωττῶν βʹ</h3></a>
-    <h3><a href="letters/oldwords.php" class="menu">Ἐπιστολὴ εʹ — Περὶ τοῦ ἀκοῦσαι τοὺς λόγους τῶν παλαιῶν</h3></a>
-  </div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="letters/language.php">Ἐπιστολὴ βʹ — Περὶ τῶν γλωττῶν αʹ</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="letters/language2.php">Ἐπιστολὴ γʹ — Περὶ τῶν γλωττῶν βʹ</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="letters/oldwords.php">Ἐπιστολὴ εʹ — Περὶ τοῦ ἀκοῦσαι τοὺς λόγους τῶν παλαιῶν</a>
+      </div>
+    </div>
+  </section>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>

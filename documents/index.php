@@ -27,17 +27,18 @@ $page_type = "article";
   <p class="blocktext">This page contains, mainly, things which I wrote in and about the Ancient Greek language, such as my notes, interesting things to read and more. Unfortunately, due to the matter with <i>copyright</i>, I am unable to provide you with literally every resource that I have; but I will, nontheless, attempt to provide you with a decent selection of works which I find might be helpful for the aspiring learner or even for those who have already begun learning the language. </p>
 </div>
 
-<div class="row">
-  <div class="column-2">
-    <h2></h2>
-  </div>
-
-  <div class="column-2">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>Documents</h2>
-    <h3><a class="menu" href="/media/docs/GreekNotes_1.pdf">My Ancient Greek notes — Book #1</h3></a>
-
-    <h3><a class="menu" href="/media/docs/GreekNotes_2.pdf">My Ancient Greek notes — Book #2</h3></a>
-  </div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="/media/docs/GreekNotes_1.pdf">My Ancient Greek notes — Book #1</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="/media/docs/GreekNotes_2.pdf">My Ancient Greek notes — Book #2</a>
+      </div>
+    </div>
+  </section>
 </div>
 </body>
 

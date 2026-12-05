@@ -27,11 +27,15 @@ $page_type = "article";
 
 
 
-<div class="column-center">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>List of Articles</h2>
-    <div class="row">
-      <h3><a href="apocalypseanalysis.php">Apocalpyse of John — an amateur linguistic analysis</a></h3>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="apocalypseanalysis.php">Apocalpyse of John — an amateur linguistic analysis</a>
+      </div>
     </div>
+  </section>
 </div>
 </body>
 

@@ -26,18 +26,33 @@ $page_type = "article";
 </div>
 
 
-<div class="column-center">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>List of Articles</h2>
-    <div class="row">
-      <h3><a href="beginning.php">The Beginning of the Journey</a></h3>
-      <h3><a href="verbhell.php">Verb Hell</a></h3>
-      <h3><a href="verbhell2.php">Verb Hell the Second</a></h3>
-      <h3><a href="dictionarykeyboard.php">On Dictionaries and Keyboards</a></h3>
-      <h3><a href="unit4xenophon.php">Anabasis and Unit 4 of H&Q</a></h3>
-      <h3><a href="unit4cond.php">Unit 4 — Conditional sentence mess</a></h3>
-      <h3><a href="passivehell.php">The dismay of the Greek passive</a></h3>
-
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="beginning.php">The Beginning of the Journey</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="verbhell.php">Verb Hell</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="verbhell2.php">Verb Hell the Second</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="dictionarykeyboard.php">On Dictionaries and Keyboards</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="unit4xenophon.php">Anabasis and Unit 4 of H&Q</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="unit4cond.php">Unit 4 — Conditional sentence mess</a>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="passivehell.php">The dismay of the Greek passive</a>
+      </div>
     </div>
+  </section>
 </div>
 </body>
 

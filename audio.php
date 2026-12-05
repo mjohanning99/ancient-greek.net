@@ -41,11 +41,15 @@ $page_type = "article";
     ΚΑΤΑΛΑΒΟΥ ΤΟΥΣ ΛΟΓΟΥΣ
 </div>
 
-<div class="row">
-  <div class="column-center">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>The Gospel of John</h2>
-    <h3><a href="/media/audio/gospelofjohn/John_1.mp3" class="menu">Download audio for chapter 1</a>
-  </div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-others" href="/media/audio/gospelofjohn/John_1.mp3">Download audio for chapter 1</a>
+      </div>
+    </div>
+  </section>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>

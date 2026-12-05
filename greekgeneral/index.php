@@ -28,22 +28,24 @@ $page_type = "article";
   <p>If you wish to know more about the Ancient Greek language in general, such as my reasons for learning it, tips on how you yourself can pursue the goal of learning this language, pronunciation guides and more — then this site is for you. Below you will find a growing number of articles on the above-mentioned topics that, I hope, will help you in your path towards gaining a better understanding of the language.</p>
 </div>
 
-<div class="column-center">
-<h2>Articles</h2>
-  <div class="row">
-    <div class="column">
-      <h3><a href="greek.php" class="menu">Why study Ancient Greek?</a></h3>
-      <p>Some details regarding what the reasons for my learning Ancient Greek — and ancient languages in general — are.</p>
+<div class="shelf-stack">
+  <section class="shelf-section">
+    <h2>Articles</h2>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="greek.php">Why study Ancient Greek?</a>
+        <p>Some details regarding what the reasons for my learning Ancient Greek — and ancient languages in general — are.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="greekhow.php">How to study Ancient Greek?</a>
+        <p>Some information about my method of learning the language.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine denied bg-prose" href="#">The pronunciation of Ancient Greek (WIP)</a>
+        <p>Thoughts about the main methods of pronouncing Ancient Greek and how I, personally, do it.</p>
+      </div>
     </div>
-    <div class="column">
-      <h3><a href="greekhow.php" class="menu">How to study Ancient Greek?</a></h3>
-      <p>Some information about my method of learning the language.</p>
-    </div>
-    <div class="column">
-      <h3><a href="#" class="denied">The pronunciation of Ancient Greek</a> (WIP)</h3>
-      <p>Thoughts about the main methods of pronouncing Ancient Greek and how I, personally, do it.</p>
-    </div>
-  </div>
+  </section>
 </div>
 </body>
 

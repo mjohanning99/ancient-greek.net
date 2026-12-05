@@ -30,11 +30,15 @@ $page_type = "article";
   <p class="blocktext">Welcome to to my Christian-related writings. These will mostly be focussed upon the Greek New Testament, as well as the Septuaginta and will revolve around my analysis of various grammatical features of the language used in the above-mentioned books that I find worthy of discussion.</p>
 </div>
 
-<div class="column-center">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>Articles</h2>
-    <div class="row">
-      <h3><a class="menu" href="../2021/apocalypseanalysis.php">Apocalpyse of John — an amateur linguistic analysis</a></h3>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../2021/apocalypseanalysis.php">Apocalpyse of John — an amateur linguistic analysis</a>
+      </div>
     </div>
+  </section>
 </div>
 </body>
 
