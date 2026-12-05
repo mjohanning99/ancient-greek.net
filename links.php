@@ -41,7 +41,7 @@ $page_type = "article";
   </div>
 </div>
 
-<div class="shelf-stack">
+<div class="shelf-stack three">
   <section class="shelf-section">
     <h2>Reading Greek</h2>
     <div class="stack">

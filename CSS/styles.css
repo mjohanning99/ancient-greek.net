@@ -1104,6 +1104,10 @@ p.blocktext:first-of-type::first-letter {
   .shelf-stack {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .shelf-stack.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 /* a lone section on a page spans the full width and centres,
