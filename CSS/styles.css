@@ -1108,7 +1108,7 @@ p.blocktext:first-of-type::first-letter {
   width: auto;
   padding: 0;
   text-align: left;
-  max-width: 62rem;
+  max-width: 46rem;
   margin: 0 0 2.75rem;
 }
 
@@ -1116,47 +1116,27 @@ p.blocktext:first-of-type::first-letter {
   margin-top: 0;
 }
 
-/* entries become catalogue cards in a two-column grid */
-.row.catalogue .column {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  align-items: start;
+/* entries separated by dotted gold rules, like a shelf list */
+.row.catalogue .column h3 {
+  margin: 1.5rem 0 0.3rem;
+  padding-top: 1.1rem;
+  border-top: 1px dotted var(--colour3);
 }
 
-.row.catalogue .column h2 {
-  grid-column: 1 / -1;
+.row.catalogue .column h3:first-of-type {
+  margin-top: 0.75rem;
+  padding-top: 0;
+  border-top: 0;
 }
 
-.row.catalogue .entry {
-  border: 1px solid var(--colour3);
-  border-radius: 2px;
-  padding: 0.9rem 1.1rem;
-  background: rgba(176, 154, 110, 0.07);
-  transition: border-color var(--transition);
-}
-
-.row.catalogue .entry:hover {
-  border-color: var(--colour2);
-}
-
-.row.catalogue .entry h3 {
-  margin: 0 0 0.3rem;
-}
-
-.row.catalogue .entry p {
-  margin: 0;
+.row.catalogue .column p {
+  margin: 0.3rem 0 0;
+  max-width: 62ch;
   color: var(--muted);
 }
 
-@media only screen and (max-width: 768px) {
-  .row.catalogue .column {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* hide a section heading while it has no entries */
-.row.catalogue .column:not(:has(.entry)) {
+.row.catalogue .column:not(:has(h3)) {
   display: none;
 }
 
