@@ -565,22 +565,44 @@ div.desc {
   text-align: center;
 }
 
-.responsive {
-  padding: 0 6px;
-  float: left;
-  width: 24.9%;
+/* gallery rows: grid so every card in a row stretches to the same height */
+.gallery-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 0;
+  margin-bottom: 8px;
 }
 
-.responsive_2 {
-	padding: 0 6px;
-	float: left;
-	width: 49.9%;
+.gallery-row.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.gallery-row .responsive,
+.gallery-row .responsive_2 {
+  padding: 0 6px;
+  display: flex;
+}
+
+.gallery-row .gallery {
+  flex: 1;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-row .desc {
+  margin-top: auto;
+}
+
+@media only screen and (max-width: 900px) {
+  .gallery-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media only screen and (max-width: 500px) {
-  .responsive {
-    width: 49.999%;
-    margin: 6px 0;
+  .gallery-row {
+    grid-template-columns: 1fr;
   }
 }
 

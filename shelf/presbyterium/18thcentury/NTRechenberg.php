@@ -86,6 +86,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
     <p>Please also note that images in this section will be presented in a small gallery-like format; by clicking them, you can enlarge them and inspect them more closely.</p>
 
     <h3 id="book_title">Title page</h3>
+    <div class="gallery-row">
 		<div class="responsive">
 			<div class="gallery">
 				<a target="_blank" href="/media/imgs/NTRechenberg/IMG_0177.jpg">
@@ -121,6 +122,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
 				<div class="desc">Closeup of Bible quote on illustration.</div>
 			</div>
 		</div>
+    </div>
 
     <p>As the title page is generally that which the reader of a book sees first, we shall begin our examination of the book here. And, indeed, upon opening it, one immediately notices a rather nicely designed title with every other letter being coloured red, producing an interesting colour-alternating pattern. What I found rather interesting upon a somewhat closer inspection of the aforementioned coloured text, is that the black letters were not originally black; instead, it appears as if the text had originally been red — just as all the other letters — but was subsequently coloured black, presumably by hand after the printing of the book had finished. Why exactly it has been done this way is, unfortunately, beyond me, though I am guessing that it was impossible — or, at the very least, impractical —  for them to print an alternating colour pattern such as this one using the printing technology available at the time. </p>
     
@@ -158,6 +160,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
     <p>All in all, I find the illustration rather nice and the attention to detail — regarding the short Bible quotes upon which the illustration is based — remarkable.</p>
 
     <h3 id="book_preface">Prefaces and Prologues</h3>
+    <div class="gallery-row two">
 		<div class="responsive_2">
 			<div class="gallery">
 				<a target="_blank" href="/media/imgs/NTRechenberg/preface/preface_1.jpg">
@@ -175,6 +178,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
 				<div class="desc">The prologue of Paul the Apostle</div>
 			</div>
 		</div>
+    </div>
 
   <p>What follows is the preface written in Latin and a prologue written in Greek, with the latter being titled as follows: —</p>
 
@@ -199,6 +203,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
   <p>I would very much like to dwell on the topic of discussing the preface and prologue, but as the preface is written in Latin and the prologue, unfortunately, not entirely understandable to me, I have decided to move on to something that is, though but marginally, related to the prologue — the aforementioned map.</p>
 
   <h3 id="book_map">The Map</h3>
+  <div class="gallery-row">
 		<div class="responsive">
 			<div class="gallery">
 				<a target="_blank" href="/media/imgs/NTRechenberg/map/map_1.jpg">
@@ -234,6 +239,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
 				<div class="desc">Closeup of the map</div>
 			</div>
 		</div>
+    </div>
 
     <p>One thing that immediately struck me and that had me fascinated from the beginning was a fold-out map hidden within one of Paul’s prologues. I was shocked at how well-preserved it was, considering how often it must have been folded and unfolded over the years; though I do confess I was particularly careful whilst handling it, for it felt as if it would rip apart if I so much as looked at it from an angle it did not deem worthy enough. </p>
 
@@ -250,6 +256,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
     <p>I could probably continue adding remarks about this map and study it in details, but I fear it would simply make this already rather lengthy article even longer — why, even too long for what it is worth. Should I receive requests to cover this map in more detail, I shall; but for the time being, I will leave it at this.</p>
 
     <h3 id="book_testament">The New Testament</h3>
+    <div class="gallery-row two">
 		<div class="responsive_2">
 			<div class="gallery">
 				<a target="_blank" href="/media/imgs/NTRechenberg/nt/new_testament1.jpg">
@@ -267,6 +274,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
 				<div class="desc">Gospel of Matthew</div>
 			</div>
 		</div>
+    </div>
     <p>Why indeed, one may have already forgotten that the book we are currently discussing is a copy of the Greek New Testament; and as such, this is what makes up the bulk of the volume. Thus, we shall now briefly examine this particular edition of the New Testament, although I will not have much to remark about it — it is, quite simply put, an edition of the New Testament as most others and what makes it remarkable is what I have already discussed and what I shall — in later chapters — continue to discuss.</p>
 
     <p>The text of the New Testament itself is pretty unremarkable as far as I was able to tell; sure, there are some differences between this edition and the 28<sup>th</sup> edition of the Novum Testamentum Graece (NA 28) or the UBS 5; but unless you are attempting to do a philological or theological study on these texts, the difference between the two is negligible.</p>
@@ -276,6 +284,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
     <p>But as this is, as I have previous mentioned, simply an edition of the New Testament, there is not much more to say; therefore, let us now proceed to a more interesting part of this book.</p>
 
     <h3 id="book_notes">The Mystery of Notes and Squiggles</h3>
+    <div class="gallery-row">
 		<div class="responsive">
 			<div class="gallery">
 				<a target="_blank" href="/media/imgs/NTRechenberg/notes/notes1.jpg">
@@ -311,6 +320,7 @@ $page_item_name = "Adam Rechenberg’s New Testament";
 				<div class="desc">Back notes</div>
 			</div>
 		</div>
+    </div>
     <p>Another thing that I immediately noticed were a variety of strange and rather mysterious notes and squiggles in the front and back of the book. Unfortunately, I am unable to make up a large amount of what has been written down here, mostly due to the person‘s handwriting; I do, however, believe that the majority of notes are actually German.</p>
 
     <p>Front notes #2, for example, quite clearly shows the name of a man which I believe to be either <i>Christophernis</i> or <i>Christophonis Adamus Halbmeyer</i> which is most certainly a German — though perhaps Dutch as well — name. He even appears to have erased part of his name after realising it wouldn’t fit on the page entirely, as you can see a very faint black writing reading <q>Ada</q> directly behind his first name. He must have erased it and continued to write his name on the line beneath.</p>
