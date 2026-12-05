@@ -33,29 +33,31 @@ $page_item_name = "The Gospel of John — A Modern Translation";
   <i style="font-variant: small-caps;"><u>ISBN</u>: 978-3-XXXX-XXXX-X (TBD)</i>
 </div>
 
-<div class="column-center">
-  <div class="row">
-    <div class="column">
-      <div class="article">
+<div class="article">
         <h2 style="text-align: center;">Translation of the Gospel of John</h2>
 				<p class="blocktext">After having finished my translation of John’s Revelation — though the John of the Revelation does not appear to be the same John as that of the Gospel — I decided that my next translation should be John’s Gospel (or, more accurately, the Gospel according to John, <i>Τὸ εὐαγγέλιον κατὰ Ἰωάννην</i>). The reason for my having chosen this particular book over any of the other ones is rather simple one — and quite literally: it is simply one of the simplest to read books in the New Testament (language- and grammar-wise). And as my Greek proficiency has yet to increase to the point at which I will be able to easily read and translate books such as Hebrews, I decided it would be a good place to continue my endeavour of translating the entirety of the New Testament.</p>
       </div>
-    </div>
-    <div class="column">
-      <div class="article">
+
+<div class="article">
         <h2>Obtaining your copy</h2>
 				<p>The translation is currently still a work in progress. A copy cannot be obtained at present.</p>
       </div>
-    </div>
-  <div class="column">
-    <h2>Read the book</h2>
-    <a href="/media/books/gospelofjohn/preview.pdf">Preview of the book</a>
-    <p class="tab">A preview of the e-book / printed book.</p>
 
-    <a href="/translations/GNT/gospels/john/index.php">Read online</a>
-    <p class="tab">Read the HTML version of book online for free.</p>
-  </div>
-  </div>
+<div class="shelf-stack">
+  <section class="shelf-section">
+    <h2>Read the book</h2>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="/translations/GNT/gospels/john/index.php">Read online</a>
+        <p>Read the HTML version of the book online for free.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="/media/books/gospelofjohn/preview.pdf">Preview of the book</a>
+        <p>A preview of the e-book and the printed book.</p>
+      </div>
+    </div>
+  </section>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>

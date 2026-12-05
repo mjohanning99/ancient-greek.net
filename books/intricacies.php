@@ -38,28 +38,28 @@ $page_item_name = "The Intricacies of Ancient Egyptian Hieroglpyhics";
 </p>
 </div>
 
-<div class="column-center">
-  <div class="row">
-    <div class="column">
-      <div class="article">
+<div class="article">
         <h2 style="text-align: center;">The Intricacies of Ancient Egyptian Hieroglpyhics</h2>
           <p>This is the first book I have ever published. I started working on it in late 2018 and finally published in in March 2020, shortly after the beginning of the COVID-19 pandemic. It describes how to read Ancient Egyptian hieroglyphs in a way so that even people who are not linguists can pick up the book and know the basics of this writing system in a rather short period of time.</p>
       </div>
-    </div>
-    <div class="column">
-      <div class="article">
+
+<div class="article">
         <h2>Obtaining your copy</h2>
         <p>At present, there are merely two ways of obtaining your own copy; you can either download the PDF from this website or get the book using its ISBN. The latter may, however, prove difficult. I am planning on re-publishing this book but under a different publisher so that it can be distributed internationally as well.</p>
       </div>
-    </div>
-    <div class="column">
-      <h2 style="text-align: center;">Read the book</h2>
-      <a href="/media/books/intricacies/intricacies.pdf">PDF e-book</a>
-      <p class="tab">The e-book in PDF format (preferred e-book format)</p>
-    </div>
-  </div>
-</div>
 
+<div class="shelf-stack">
+  <section class="shelf-section">
+    <h2>Read the book</h2>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="/media/books/intricacies/intricacies.pdf">PDF e-book</a>
+        <p>The e-book in PDF format (preferred e-book format).</p>
+      </div>
+    </div>
+  </section>
+</div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>

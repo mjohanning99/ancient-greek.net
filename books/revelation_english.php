@@ -38,10 +38,7 @@ $page_item_name = "The Apocalypse of John — A Modern Translation — English-o
   <p class="blocktext">The Revelation of John (or Apocalypse) is one of the most fascinating books of the entire New Testament; it is filled to the brim with colourful and powerful imagery and is as suspenseful as any modern story about the end of the world. This new and modern translation aims to turn the Revelation into a novel closely following the original scripture. Inline notes and comments ensure that the reader understands the context of a passage all the while clearly marking which parts of the translation are the translator's comments and suggestions. This way, the book can be read either more fluently or, if so desired, in a more literal translation. It is perfect for those who have yet to start studying the Bible and wish to start by reading the most interesting book the Bible has to offer.</p>
 </div>
 
-<div class="column-center">
-  <div class="row">
-    <div class="column">
-      <div class="article">
+<div class="article">
         <h2 style="text-align: center;">English-only edition of John’s Revelation</h2>
           <p>As you are surely aware, I published my first translation — the one which included the original text and illustrations after every chapter — of John’s Revelation (or Apocalypse) in the summer of last year. I had planned on selling it internationally, as my publisher was offering at the time, but was surprised to find out that international distribution was only offered for paperbacks. Additionally, the book’s rather steep price of €25.99 must have surely deterred many people from buying it.</p>
 
@@ -49,27 +46,32 @@ $page_item_name = "The Apocalypse of John — A Modern Translation — English-o
 
           <p>The new design and typesetting has been created to ensure that the book look and feel is more akin to that of a contemporary novel; I have, therefore, also decided to leave out line and verse numbers entirely. I want people to read this translation as if it <i>were</i> just another contemporary novel, albeit one with is, at times, somewhat strangely worded.</p>
       </div>
-    </div>
-    <div class="column">
-      <div class="article">
+
+<div class="article">
         <h2>Obtaining your copy</h2>
         <p>The book can be bought in most major countries in the world, especially those that have Amazon. Simply look for the ISBN stated above on Amazon and you should be able to find the book there. The prices may differ, but should be around $10. On Amazon, you should also be able to find the Kindle e-book for roughly half the price of the paperback; it has been very nicely formatted by my publisher and is easily readable on a Kindle device. </p>
       </div>
-    </div>
-    <div class="column">
-      <h2 style="text-align: center;">Read the book</h2>
-      <a href="/media/books/revelation/revelation_eng.pdf">PDF e-book</a>
-      <p class="tab">The e-book in PDF format (preferred e-book format)</p>
 
-      <a href="/media/books/revelation/revelation_eng.epub">EPUB e-book</a>
-      <p class="tab">The e-book in EPUB format (not preferred, formatting issues)</p>
-
-      <a href="/translations/GNT/apocalypse/index.php">Read online</a>
-      <p class="tab">Read the HTML version of book online for free.</p>
+<div class="shelf-stack">
+  <section class="shelf-section">
+    <h2>Read the book</h2>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="/translations/GNT/apocalypse/index.php">Read online</a>
+        <p>Read the HTML version of the book online for free.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="/media/books/revelation/revelation_eng.pdf">PDF e-book</a>
+        <p>The e-book in PDF format (preferred e-book format).</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-others" href="/media/books/revelation/revelation_eng.epub">EPUB e-book</a>
+        <p>The e-book in EPUB format (not preferred, formatting issues).</p>
+      </div>
     </div>
-  </div>
+  </section>
 </div>
-
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>
