@@ -18,13 +18,16 @@
 :root {
 } */
 
-/* Colour variables dark */
+/* Colour variables light (default) */
 :root {
-  --colour1: #0e1a40; 
-  --colour2: #946b2d; 
-  --colour3: #4e587b; 
-  --colour4: #5d5d5d;
-  --colour5: #0e1a40; 
+  --colour1: #14213d;  /* deep Attic blue — menu links */
+  --colour2: #8a5a1e;  /* aged bronze — headings */
+  --colour3: #b09a6e;  /* muted gold — borders, drop caps */
+  --colour4: #7a3b2e;  /* terracotta — links */
+  --colour5: #14213d;  /* drop caps */
+  --bg: #fdfbf7;       /* warm parchment */
+  --fg: #21201c;
+  --muted: #6b675e;
 }
 
 /* Colour varibles summer
@@ -39,54 +42,54 @@
 /* Dark mode */
 @media (prefers-color-scheme: dark) {
   :root {
-    --colour1: #c56000;
+    --colour1: #e08a3c;
     --colour2: #ffcc80;
-    --colour3: #ffcc80;
+    --colour3: #8c7a5b;
     --colour4: #ffc046;
-    --colour5: #c56000;
-
-    background: #242424;
-    color: #F5F5F5;
+    --colour5: #e08a3c;
+    --bg: #1c1b19;
+    --fg: #ece7df;
+    --muted: #a39e94;
   }
-  
+
   body {
-    background-color: #242424;
-    color: #F5F5F5; 
+    background-color: var(--bg);
+    color: var(--fg);
   }
 
   blockquote {
-    background: #000000;
+    background: #141311;
   }
   .separator::before,
   .separator::after {
-    border-bottom: 1px solid white;
+    border-bottom: 1px solid #8c7a5b;
   }
   .separator-styled {
-      border-color: solid white;
+      border-color: #8c7a5b;
   }
   .separator-styled legend {
-    color: white;
+    color: var(--colour2);
   }
 }
 
 /* Light mode */
 @media (prefers-color-scheme: light) {
   body {
-    background-color: white;
+    background-color: var(--bg);
   }
 
   blockquote {
-    background: #f9f9f9;
+    background: #f4efe6;
   }
   .separator::before,
   .separator::after {
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid #b09a6e;
   }
   .separator-styled {
-      border-color: #000;
+      border-color: #b09a6e;
   }
   .separator-styled legend {
-    color: #000;
+    color: var(--colour2);
   }
 }
 
@@ -786,4 +789,197 @@ img.no {
   border-radius: 12px;
   border-top-left-radius: 0;
   border-top-right-radius: 0;
+}
+/* ------------------------------------------------------------------
+   Modern base layer (added 2026) — keeps the classic look, improves
+   readability, spacing and interactivity.
+------------------------------------------------------------------- */
+
+:root {
+  --content-width: 1100px;
+  --radius: 6px;
+  --transition: 150ms ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  line-height: 1.65;
+  font-size: 17px;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+::selection {
+  background: var(--colour3);
+  color: var(--bg);
+}
+
+/* Focus visibility for keyboard users */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--colour2);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Headings: a bit more air, softer double underline */
+h1 {
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+h2 {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  margin-top: 1.75em;
+}
+
+h3 {
+  line-height: 1.3;
+}
+
+/* Links: gentle hover, no layout shift */
+a {
+  transition: color var(--transition), opacity var(--transition);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-decoration-style: double;
+  opacity: 0.85;
+}
+
+a.menu {
+  transition: color var(--transition);
+}
+
+a.menu:hover {
+  text-decoration-style: solid;
+  opacity: 1;
+}
+
+/* Header nav: flexbox bar with even spacing and hover states */
+ul.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--colour3);
+  margin-bottom: 1rem;
+}
+
+li.header {
+  display: inline-block;
+}
+
+.header li a {
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.header li a:hover {
+  border-bottom-color: var(--colour2);
+  text-decoration: none;
+  opacity: 1;
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  color: var(--muted);
+}
+
+footer a {
+  color: var(--colour4);
+}
+
+/* Blockquotes: themed accent instead of hard grey */
+blockquote {
+  border-left: 4px solid var(--colour3);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.75em 1.25em;
+  margin: 1.5em 0;
+}
+
+blockquote p {
+  margin: 0.4em 0;
+}
+
+/* Drop cap: slightly softer, themed */
+.article p:first-of-type::first-letter,
+p.blocktext:first-of-type::first-letter {
+  color: var(--colour2);
+  border-color: var(--colour3);
+  border-radius: var(--radius);
+}
+
+/* Figures and tables breathe a little */
+.article figure {
+  border-radius: var(--radius);
+}
+
+.article img {
+  border-radius: var(--radius);
+}
+
+/* Tables: readable and theme-aware */
+.article table {
+  border-collapse: collapse;
+  margin: 1.5em auto;
+  max-width: 100%;
+}
+
+.article th,
+.article td {
+  padding: 0.4em 0.9em;
+  border-bottom: 1px solid var(--colour3);
+}
+
+.article th {
+  font-variant: small-caps;
+  color: var(--colour2);
+}
+
+/* Columns: keep the float layout but tidy the gutters */
+.column,
+.column-2 {
+  padding: 10px 16px;
+}
+
+/* Responsive: single column earlier and cleaner */
+@media only screen and (max-width: 768px) {
+  body {
+    padding: 0 1rem;
+  }
+
+  ul.header {
+    gap: 0.25rem 1rem;
+    font-size: 0.95em;
+  }
+
+  .article figure {
+    width: 100%;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  a,
+  .header li a {
+    transition: none;
+  }
 }
