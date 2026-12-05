@@ -20,15 +20,14 @@
 
 /* Colour variables light (default) */
 :root {
-  --colour1: #1f5c74;  /* deep Aegean blue — menu links */
+  --colour1: #14213d;  /* deep Attic blue — menu links */
   --colour2: #8a5a1e;  /* aged bronze — headings */
   --colour3: #b09a6e;  /* muted gold — borders, drop caps */
-  --colour4: #1f5c74;  /* Aegean blue — links */
+  --colour4: #7a3b2e;  /* terracotta — links */
   --colour5: #14213d;  /* drop caps */
   --bg: #fdfbf7;       /* warm parchment */
   --fg: #21201c;
   --muted: #6b675e;
-  --accent-warm: #a34a2a; /* terracotta — hover flash */
 }
 
 /* Colour varibles summer
@@ -288,7 +287,6 @@ a.menu i {
 }
 
 a:hover {
-  color: var(--accent-warm);
   text-decoration: none;
 }
 
@@ -971,7 +969,7 @@ li.header {
 }
 
 .header li a:hover {
-  color: var(--accent-warm);
+  color: var(--colour2);
   text-decoration: underline;
 }
 
