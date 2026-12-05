@@ -17,9 +17,7 @@ $page_noindex = true;
 
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <?php echo ag_icon('temple'); ?>
         RECHTLICHES
-      <?php echo ag_icon('temple'); ?>
     </legend>
   </fieldset>
 

@@ -8,14 +8,12 @@ elseif (str_starts_with($req_path, '/about')) $nav_current = 'about';
 elseif (str_starts_with($req_path, '/updates')) $nav_current = 'updates';
 elseif (str_starts_with($req_path, '/projects')) $nav_current = 'projects';
 
-// Line-art nav icons from the shared hand-drawn set (icons.php).
-require_once __DIR__ . '/icons.php';
 $nav_links = [
-  ['href' => '/index.php', 'label' => 'Agora', 'key' => 'agora', 'icon' => ag_icon('temple')],
-  ['href' => '/contact.php', 'label' => 'Contact', 'key' => 'contact', 'icon' => ag_icon('letter')],
-  ['href' => '/about.php', 'label' => 'About', 'key' => 'about', 'icon' => ag_icon('column')],
-  ['href' => '/updates/updates.php', 'label' => 'Updates', 'key' => 'updates', 'icon' => ag_icon('kylix')],
-  ['href' => '/projects.php', 'label' => 'Current projects', 'key' => 'projects', 'icon' => ag_icon('book')],
+  ['href' => '/index.php', 'label' => 'Agora', 'key' => 'agora'],
+  ['href' => '/contact.php', 'label' => 'Contact', 'key' => 'contact'],
+  ['href' => '/about.php', 'label' => 'About', 'key' => 'about'],
+  ['href' => '/updates/updates.php', 'label' => 'Updates', 'key' => 'updates'],
+  ['href' => '/projects.php', 'label' => 'Current projects', 'key' => 'projects'],
 ];
 ?>
 <header class="masthead">
@@ -24,7 +22,7 @@ $nav_links = [
 <nav aria-label="Main navigation">
 <ul class="header">
 <?php foreach ($nav_links as $nav_link): ?>
-  <li class="header"><a href="<?php echo $nav_link['href']; ?>"<?php if ($nav_current === $nav_link['key']) echo ' aria-current="page"'; ?>><?php echo $nav_link['icon']; ?><span><?php echo $nav_link['label']; ?></span></a></li>
+  <li class="header"><a href="<?php echo $nav_link['href']; ?>"<?php if ($nav_current === $nav_link['key']) echo ' aria-current="page"'; ?>><span><?php echo $nav_link['label']; ?></span></a></li>
 <?php endforeach; ?>
 </ul>
 </nav>

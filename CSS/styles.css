@@ -691,24 +691,7 @@ fieldset.separator-styled:not(:has(legend)) {
   border-bottom: 1px solid var(--colour3);
 }
 
-/* hand-drawn icon set (icons.php): inline SVGs in palette colours.
-   i1 outline terracotta, i2 accent sienna, i3 detail tan. */
-.ag-icon {
-  width: 1.35em;
-  height: 1.35em;
-  vertical-align: -0.25em;
-  flex: none;
-}
-.ag-icon .i1 { stroke: var(--colour4); }
-.ag-icon .i2 { stroke: var(--colour2); }
-.ag-icon .i3 { stroke: var(--colour3); }
 
-.separator .ag-icon,
-.separator-styled legend .ag-icon {
-  width: 22px;
-  height: 22px;
-  vertical-align: middle;
-}
 /* ------------------------------------------------------------------
    Modern base layer (added 2026) — keeps the classic look, improves
    readability, spacing and interactivity.
