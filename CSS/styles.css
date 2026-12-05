@@ -842,7 +842,7 @@ li.header {
     align-items: center;
   }
   ul.header {
-    justify-content: center;
+    justify-content: space-between;
   }
 }
 
