@@ -959,13 +959,16 @@ blockquote p {
 .article > p:first-child::first-letter,
 p.blocktext:first-of-type::first-letter {
   font-family: 'Nachtzug Initialen', 'Nachtzug Antiqua', serif;
-  font-size: 3.3em;
-  line-height: 0.9;
+  /* drop cap hangs slightly above and below the text block, text flush
+     against it, after the manner of hexaitos.com */
+  font-size: 3.5em;
+  line-height: 0.8;
   color: var(--colour2);
   border: none;
   padding: 0;
-  margin-right: 0.15em;
-  margin-bottom: -0.1em;
+  margin-top: -0.2em;
+  margin-right: 0.05em;
+  margin-bottom: -0.15em;
 }
 
 /* Legal pages (impressum, privacy): reference layout, no drop cap, left-aligned headings */
