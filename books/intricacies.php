@@ -48,18 +48,15 @@ $page_item_name = "The Intricacies of Ancient Egyptian Hieroglpyhics";
         <p>At present, there are merely two ways of obtaining your own copy; you can either download the PDF from this website or get the book using its ISBN. The latter may, however, prove difficult. I am planning on re-publishing this book but under a different publisher so that it can be distributed internationally as well.</p>
       </div>
 
-<div class="shelf-stack">
-  <section class="shelf-section">
-    <h2>Read the book</h2>
-    <div class="shelfline"></div>
-    <div class="stack">
+<section class="read-the-book">
+  <h2>Read the book</h2>
+  <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-textbooks" href="/media/books/intricacies/intricacies.pdf">PDF e-book</a>
         <p>The e-book in PDF format (preferred e-book format).</p>
       </div>
-    </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>

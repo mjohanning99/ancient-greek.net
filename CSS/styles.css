@@ -542,7 +542,7 @@ p.indent {
   float: left;
 }
 
-.article p:first-of-type::first-letter, p.blocktext:first-of-type::first-letter {
+.article > p:first-child::first-letter, p.blocktext:first-of-type::first-letter {
   float: left;
   line-height: 35px;
   font-size: 55px;
@@ -996,8 +996,9 @@ blockquote p {
   margin: 0.4em 0;
 }
 
-/* Drop cap: decorated Nachtzug Initialen; Greek letters fall back to Antiqua */
-.article p:first-of-type::first-letter,
+/* Drop cap: decorated Nachtzug Initialen; Greek letters fall back to Antiqua.
+   Only opening paragraphs of an article get one, never a later section's first paragraph. */
+.article > p:first-child::first-letter,
 p.blocktext:first-of-type::first-letter {
   font-family: 'Nachtzug Initialen', 'Nachtzug Antiqua', serif;
   font-size: 3.3em;
@@ -1010,7 +1011,8 @@ p.blocktext:first-of-type::first-letter {
 }
 
 /* Legal pages (impressum, privacy): reference layout, no drop cap, left-aligned headings */
-.article.legal p:first-of-type::first-letter {
+.article.legal > p:first-child::first-letter,
+.article.legal p.blocktext:first-of-type::first-letter {
   float: none;
   font-family: inherit;
   font-size: inherit;
@@ -1098,20 +1100,72 @@ p.blocktext:first-of-type::first-letter {
 }
 
 .spine-entry .spine {
+  position: relative;
   display: inline-block;
-  padding: 0.4rem 1.4rem 0.4rem 0.9rem;
-  border-radius: 2px 3px 3px 2px;
-  border-left: 5px solid rgba(253, 251, 247, 0.7);
+  padding: 0.55rem 1.7rem 0.55rem 1.2rem;
+  border-radius: 2px 5px 5px 2px;
+  border-left: 6px solid rgba(253, 251, 247, 0.7);
   color: var(--bg);
   font-variant: small-caps;
   font-size: 1.05rem;
   text-decoration: none;
+  /* round the spine, catch the light, and add the raised bands near each end */
+  background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, 0.18)),
+    linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0) 18%);
+  box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.25);
   transition: transform var(--transition);
+}
+
+.spine-entry .spine::before,
+.spine-entry .spine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(253, 251, 247, 0.4);
+}
+
+.spine-entry .spine::before {
+  left: 10px;
+}
+
+.spine-entry .spine::after {
+  right: 9px;
 }
 
 .spine-entry .spine:hover {
   transform: translateX(4px);
   text-decoration: none;
+}
+
+/* centred "Read the book" block on the book pages */
+.read-the-book {
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+}
+
+.read-the-book h2 {
+  margin-bottom: 1.4rem;
+}
+
+.read-the-book .stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  justify-content: center;
+}
+
+.read-the-book .spine-entry {
+  max-width: 360px;
+}
+
+/* narrow chip grid for a lone small group (e.g. chapters 21 & 22) */
+.chapter.narrow {
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .spine-entry .spine.denied {

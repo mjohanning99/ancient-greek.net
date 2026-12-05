@@ -94,8 +94,8 @@ $page_type = "article";
 
     <div class="row">
       <div class="column-center">
-        <h2>Chapters 21 & 22</h2>
-        <div class="chapter">
+        <h2 align="center">Chapters 21 & 22</h2>
+        <div class="chapter narrow">
         <h3><a href="chapters/chapter21.php" class="menu">Chapter 21</a></h3>
         <h3><a href="chapters/chapter22.php" class="menu">Chapter 22</a></h3>
         </div>

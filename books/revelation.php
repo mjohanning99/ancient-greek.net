@@ -51,11 +51,9 @@ $page_item_name = "The Apocalypse of John — A Modern Translation";
         <p>If the book is not available in your country, then I encourage you to send an email to orders@ancient-greek.net (by doing so you agree to our <a href="/privacy/privacy-policy.php">Privacy Policy</a>). I will create a personal offer for you depending on your location and preferred mode of shipping.
       </div>
 
-<div class="shelf-stack">
-  <section class="shelf-section">
-    <h2>Read the book</h2>
-    <div class="shelfline"></div>
-    <div class="stack">
+<section class="read-the-book">
+  <h2>Read the book</h2>
+  <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="/translations/GNT/apocalypse/index.php">Read online</a>
         <p>Read the HTML version of the book online for free.</p>
@@ -68,9 +66,8 @@ $page_item_name = "The Apocalypse of John — A Modern Translation";
         <a class="spine bg-others" href="/media/books/revelation/revelation.epub">EPUB e-book</a>
         <p>The e-book in EPUB format (not preferred, formatting issues).</p>
       </div>
-    </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>

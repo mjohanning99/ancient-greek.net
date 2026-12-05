@@ -43,11 +43,9 @@ $page_item_name = "The Gospel of John — A Modern Translation";
 				<p>The translation is currently still a work in progress. A copy cannot be obtained at present.</p>
       </div>
 
-<div class="shelf-stack">
-  <section class="shelf-section">
-    <h2>Read the book</h2>
-    <div class="shelfline"></div>
-    <div class="stack">
+<section class="read-the-book">
+  <h2>Read the book</h2>
+  <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="/translations/GNT/gospels/john/index.php">Read online</a>
         <p>Read the HTML version of the book online for free.</p>
@@ -56,9 +54,8 @@ $page_item_name = "The Gospel of John — A Modern Translation";
         <a class="spine bg-textbooks" href="/media/books/gospelofjohn/preview.pdf">Preview of the book</a>
         <p>A preview of the e-book and the printed book.</p>
       </div>
-    </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>

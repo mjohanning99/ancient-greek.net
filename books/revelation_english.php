@@ -52,11 +52,9 @@ $page_item_name = "The Apocalypse of John — A Modern Translation — English-o
         <p>The book can be bought in most major countries in the world, especially those that have Amazon. Simply look for the ISBN stated above on Amazon and you should be able to find the book there. The prices may differ, but should be around $10. On Amazon, you should also be able to find the Kindle e-book for roughly half the price of the paperback; it has been very nicely formatted by my publisher and is easily readable on a Kindle device. </p>
       </div>
 
-<div class="shelf-stack">
-  <section class="shelf-section">
-    <h2>Read the book</h2>
-    <div class="shelfline"></div>
-    <div class="stack">
+<section class="read-the-book">
+  <h2>Read the book</h2>
+  <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="/translations/GNT/apocalypse/index.php">Read online</a>
         <p>Read the HTML version of the book online for free.</p>
@@ -69,9 +67,8 @@ $page_item_name = "The Apocalypse of John — A Modern Translation — English-o
         <a class="spine bg-others" href="/media/books/revelation/revelation_eng.epub">EPUB e-book</a>
         <p>The e-book in EPUB format (not preferred, formatting issues).</p>
       </div>
-    </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>
