@@ -68,7 +68,7 @@
       border-color: #8c7a5b;
   }
   .separator-styled legend {
-    color: var(--colour2);
+    color: color-mix(in srgb, var(--muted) 80%, transparent);
   }
 }
 
@@ -89,7 +89,7 @@
       border-color: #b09a6e;
   }
   .separator-styled legend {
-    color: var(--colour2);
+    color: color-mix(in srgb, var(--muted) 80%, transparent);
   }
 }
 
