@@ -930,6 +930,27 @@ ul.header {
   padding: 0.75rem 0 0.5rem;
 }
 
+/* Breadcrumb: quiet wayfinding line under the nav on nested pages */
+nav.breadcrumb {
+  font-size: 0.8em;
+  color: var(--muted);
+  margin-top: -0.5rem;
+  padding-bottom: 0.25rem;
+}
+
+nav.breadcrumb a {
+  color: var(--colour4);
+  text-decoration: none;
+}
+
+nav.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+nav.breadcrumb .sep {
+  margin: 0 0.2em;
+}
+
 li.header {
   display: inline-block;
 }
