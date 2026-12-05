@@ -32,7 +32,7 @@ $page_type = "article";
 
 <div align="center">
     <div class="row">
-      <div class="column-2">
+      <div class="column-full">
         <h2 align="center">Chapters 1 – 10</h2>
         <div class="row">
           <div class="chapter">
@@ -52,7 +52,7 @@ $page_type = "article";
         </div>
       </div>
 
-      <div class="column-2">
+      <div class="column-full">
         <h2 align="center">Chapters 11 – 20</h2>
         <div class="row">
           <div class="chapter">

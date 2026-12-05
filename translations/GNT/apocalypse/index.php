@@ -26,7 +26,7 @@ $page_type = "article";
 
   <div class="column-center">
     <div class="row">
-      <div class="column-2">
+      <div class="column-full">
         <h2>The Apocalypse</h2>
           <div class="article">
             <p class="blocktext">The Apocalypse — an Ancient Greek word meaning <i>Revelation</i> — of John is probably one of the most suspenseful — if not the most suspenseful — book of the New Testament. It is filled to the brim with rather outworldly experiences and visions and includes many extraordinary figures and events, such as a dragon with seven heads and the Second Coming. </p>
@@ -39,7 +39,7 @@ $page_type = "article";
           </div>
         </div>
 
-      <div class="column-2">
+      <div class="column-full">
         <h2>Get the book!</h2>
           <div class="article">
             <p>My translation of the Apocalypse of John has now been compiled into a book containing twenty-two full-page and full-colour illustrations, the original Greek text and my translation on opposite pages with aligned paragraphs — so that you can always and quickly refer to the original text without being lost — and a detailled introduction to John’s language. More information can be found <a href="/books/revelation.php">here</a>.
@@ -51,7 +51,7 @@ $page_type = "article";
 
 <div align="center">
     <div class="row">
-      <div class="column-2">
+      <div class="column-full">
         <h2 align="center">Chapters 1 – 10</h2>
         <div class="row">
           <div class="chapter">
@@ -71,7 +71,7 @@ $page_type = "article";
         </div>
       </div>
 
-      <div class="column-2">
+      <div class="column-full">
         <h2 align="center">Chapters 11 – 20</h2>
         <div class="row">
           <div class="chapter">
