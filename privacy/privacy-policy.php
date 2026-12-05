@@ -34,12 +34,14 @@ $page_noindex = true;
 
 <h3>1. Controller</h3>
 <p>The controller responsible for data processing on this website is:</p>
-<p>Marvin Johanning<br>
+<div class="vcard">
+Marvin Johanning<br>
 Heeper Str. 214<br>
 33607 Bielefeld<br>
-Germany</p>
-<p>E-Mail: info [at] marvinjohanning [dot] de<br>
-Telephone: 0049 521 54383863</p>
+Germany<br>
+E-Mail: info [at] marvinjohanning [dot] de<br>
+Telephone: 0049 521 54383863
+</div>
 <p>As a small private website, we are not required to appoint a data protection officer, and we have not done so. For any questions regarding data protection, please use the contact details above.</p>
 
 <h3>2. Hosting and server log files</h3>

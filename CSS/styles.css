@@ -1027,6 +1027,23 @@ p.blocktext:first-of-type::first-letter {
   text-align: left;
 }
 
+/* Address/contact card on legal pages: flat tinted block, no prose indent */
+.article.legal .vcard {
+  background: color-mix(in srgb, var(--colour3) 12%, var(--bg));
+  border: 1px solid var(--colour3);
+  border-radius: var(--radius);
+  padding: 0.75em 1.1em;
+  margin: 1em 0 1.25em;
+  max-width: 800px;
+  text-align: left;
+}
+
+/* Closing notes (e.g. language links, changelog) read as prose endings, not indented prose */
+.article.legal > p:last-child {
+  text-indent: 0;
+  margin-top: 1.5em;
+}
+
 /* Figures and tables breathe a little */
 .article figure {
   border-radius: var(--radius);

@@ -30,20 +30,25 @@ $page_noindex = true;
 
 <div class="article legal">
 
-<p>Marvin Johanning<br />
+<div class="vcard">
+Marvin Johanning<br />
 Heeper Str. 214<br />
 33607 Bielefeld<br />
-Deutschland</p>
+Deutschland
+</div>
 
 <h2>Kontakt</h2>
-<p>Telefon: 0049 521 54383863
-<br>
-E-Mail: info [at] marvinjohanning [dot] de</p>
+<div class="vcard">
+Telefon: 0049 521 54383863<br />
+E-Mail: info [at] marvinjohanning [dot] de
+</div>
 
 <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
-<p>Marvin Johanning<br />
+<div class="vcard">
+Marvin Johanning<br />
 Heeper Str. 214<br />
-33607 Bielefeld</p>
+33607 Bielefeld
+</div>
 
 <h3>Haftung für Inhalte</h3>
 <p>Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Wir sind jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen richten sich nach diesen Gesetzen; an diese Verpflichtungen erinnern wir hier nicht gesondert.</p>

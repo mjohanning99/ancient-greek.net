@@ -34,12 +34,14 @@ $page_noindex = true;
 
 <h3>1. Verantwortlicher</h3>
 <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:</p>
-<p>Marvin Johanning<br>
+<div class="vcard">
+Marvin Johanning<br>
 Heeper Str. 214<br>
 33607 Bielefeld<br>
-Deutschland</p>
-<p>E-Mail: info [at] marvinjohanning [dot] de<br>
-Telefon: 0049 521 54383863</p>
+Deutschland<br>
+E-Mail: info [at] marvinjohanning [dot] de<br>
+Telefon: 0049 521 54383863
+</div>
 <p>Als kleine private Website sind wir nicht verpflichtet, einen Datenschutzbeauftragten zu bestellen, und haben dies auch nicht getan. Für Fragen zum Datenschutz nutzen Sie bitte die oben genannten Kontaktmöglichkeiten.</p>
 
 <h3>2. Hosting und Server-Logfiles</h3>
