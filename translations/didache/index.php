@@ -30,9 +30,11 @@ $page_type = "article";
 
 <div align="center">
     <h2>Chapters</h2>
-    <h3><a href="chapters/chapter1.php" class="menu">Chapter 1</a></h3>
-    <h3><a href="chapters/chapter2.php" class="menu">Chapter 2</a></h3>
-    <h3><a href="chapters/chapter3.php" class="menu">Chapter 3</a></h3>
+    <div class="chapter three">
+      <h3><a href="chapters/chapter1.php" class="menu">Chapter 1</a></h3>
+      <h3><a href="chapters/chapter2.php" class="menu">Chapter 2</a></h3>
+      <h3><a href="chapters/chapter3.php" class="menu">Chapter 3</a></h3>
+    </div>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
