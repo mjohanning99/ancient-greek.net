@@ -457,7 +457,9 @@ img.thumbnail {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Nachtzug Grotesk', 'Nachtzug Antiqua', serif;
+  /* Antiqua (not Grotesk): Grotesk lacks polytonic Greek, headings would mix fonts */
+  font-family: 'Nachtzug Antiqua', serif;
+  font-variant: small-caps;
 }
 
 .column {
