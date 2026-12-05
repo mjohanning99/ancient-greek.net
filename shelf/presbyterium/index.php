@@ -47,7 +47,7 @@ $page_type = "article";
     <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
-        <a class="spine new bg-textbooks" href="18thcentury/NTRechenberg.php">Novum Testamentum Graece — Adam Rechenberg, 1736</a>
+        <a class="spine bg-textbooks" href="18thcentury/NTRechenberg.php">Novum Testamentum Graece — Adam Rechenberg, 1736</a>
         <p>A small edition of the Greek New Testament published by the German theologist Adam Rechenberg.</p>
       </div>
     </div>

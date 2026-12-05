@@ -132,7 +132,7 @@ $page_type = "article";
         <p>My own translation of the Revelation of John with illustrations and notes.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine new bg-textbooks" href="books/revelation_english.php">John's Revelation: A Modern Annotated Translation</a>
+        <a class="spine bg-textbooks" href="books/revelation_english.php">John's Revelation: A Modern Annotated Translation</a>
         <p>The English-only edition of my translation, containing nothing but the English text.</p>
       </div>
       <div class="spine-entry">
@@ -155,7 +155,7 @@ $page_type = "article";
         <p>A version of Wordle using words from the Greek New Testament. Made by <a href="https://github.com/jtauber/gnt-wordle">James K. Tauber</a>.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine new bg-others" href="audio.php">Audio</a>
+        <a class="spine bg-others" href="audio.php">Audio</a>
         <p>Do you want to listen to spoken Ancient Greek? Then this is where you should look! Download free audio books.</p>
       </div>
       <div class="spine-entry">

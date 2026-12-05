@@ -353,15 +353,6 @@ li.header {
   right: -1px;
 }
 
-h3.new::after {
-  background: url(/media/icons/new.png) right center no-repeat;
-  vertical-align: middle;
-  background-size: 20px auto;
-  padding-left: 25px;
-  content: "";
-  padding-top: 5px;
-}
-
 .header li:first-of-type:before {
   background: url(/media/icons/parthenon-3.png) right center no-repeat;
   vertical-align: middle;
@@ -1085,10 +1076,24 @@ p.blocktext:first-of-type::first-letter {
   margin: 0.25rem 0 1.1rem;
 }
 
+/* sections sit side by side on wide screens, spines stack in one column */
+.shelf-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 3rem;
+  align-items: start;
+}
+
+@media only screen and (min-width: 900px) {
+  .shelf-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .stack {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.1rem 3rem;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
   align-items: start;
 }
 
@@ -1112,15 +1117,6 @@ p.blocktext:first-of-type::first-letter {
 .spine-entry .spine.denied {
   text-decoration: line-through;
   opacity: 0.75;
-}
-
-.spine-entry a.new::after {
-  content: "";
-  background: url(/media/icons/new.png) right center no-repeat;
-  background-size: 20px auto;
-  padding-left: 25px;
-  padding-top: 5px;
-  vertical-align: middle;
 }
 
 .spine-entry p {
