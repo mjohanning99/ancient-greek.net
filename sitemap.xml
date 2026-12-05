@@ -511,6 +511,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ancient-greek.net/updates/archive/2022.php</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ancient-greek.net/updates/archive/2021.php</loc>
     <lastmod>2024-10-25</lastmod>
     <priority>0.7</priority>
