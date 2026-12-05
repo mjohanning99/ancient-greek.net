@@ -1055,6 +1055,7 @@ p.blocktext:first-of-type::first-letter {
   flex-wrap: wrap;
   gap: 1.4rem;
   justify-content: center;
+  align-items: stretch;
 }
 
 .stack {
@@ -1123,13 +1124,18 @@ p.blocktext:first-of-type::first-letter {
   flex-wrap: wrap;
   gap: 1.4rem;
   justify-content: center;
+  align-items: stretch;
 }
 
-/* centred rows: every spine the same size so long titles wrap, not grow */
+/* centred rows: the entries are the flex items of the wrapping row and
+   stretch to the row height; the spine then grows inside its entry, so a
+   title that wraps to two lines makes its neighbours grow to match */
 .read-the-book .spine-entry,
 .shelf-stack > .shelf-section:only-child .spine-entry {
   width: 300px;
   max-width: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .read-the-book .spine,
@@ -1139,8 +1145,7 @@ p.blocktext:first-of-type::first-letter {
   justify-content: center;
   text-align: center;
   width: 100%;
-  /* every spine in a centred row is the same height, tall titles wrap */
-  min-height: 4.4rem;
+  flex: auto;
   box-sizing: border-box;
 }
 
