@@ -44,6 +44,26 @@ $page_type = "article";
   <p>Ἐστι σήμερον ἡ τοῦ ἡλίου ἡμέρα καὶ ἀληῶς ἔλαμπον τῷ οὐρανῷ ὁ ἥλιος ὅλην τὴν ἡμέραν. Τῇ μεσημβρίᾳ μὲν ὤπτων κρέας καὶ μετὰ τὸ ὀπτῆσαι πτυχθήσεται τὸ κρέας καὶ πολλὰ λάχανα ἐν σίτῳ. Ἔδει με καὶ δὲ τὰ ἱμάτια μου καθαρίζειν. Μετὰ ταῦτα ἐκάθισα καὶ κινηματογράφον βλέπων οὔσκι τι ἔπινον. Νῦν μετὰ τοῦ φίλου μου λαλῶ καὶ τοὺς λόγους τούτους γράφω. Θέλω καθ’ ἡμέραν λόγους τινὰς περὶ τῶν ἐμῶν ἡμέρων Ἑλληνιστὶ γράψαι.</p>
 </div>
 
+<div class="shelf-stack">
+  <section class="shelf-section">
+    <h2>Earlier writings</h2>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="2020/index.php">2020 — Musings and Articles</a>
+        <p>My learning diary from 2020: my first steps with Hansen and Quinn, verb hell and more.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="2021/index.php">2021 — Musings and Articles</a>
+        <p>My articles from 2021, including an amateur linguistic analysis of the Apocalypse of John.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="christianity/index.php">On Christianity</a>
+        <p>My writings about the Greek New Testament and the Septuaginta, mostly on their grammar.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
 </body>
 
 <footer>
