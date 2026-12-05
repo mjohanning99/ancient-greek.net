@@ -16,9 +16,9 @@ $page_type = "article";
   <?php include('header.php'); ?>
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <img alt="" src="/media/icons/grapes.png">
+      <?php ag_icon('grapes') ?>
         ΛΕΓΩ ΠΕΡΙ ΕΜΑΥΤΟΥ
-      <img alt="" src="/media/icons/grapes.png">
+      <?php ag_icon('grapes') ?>
     </legend>
   </fieldset>
 
@@ -58,9 +58,9 @@ $page_type = "article";
 </div>
 
 <div class="separator">
-  <img alt="" class="no" src="/media/icons/pottery.png">
+  <?php ag_icon('pottery') ?>
     Η ΑΡΧΗ ΜΟΥ
-  <img alt="" class="no" src="/media/icons/pottery.png">
+  <?php ag_icon('pottery') ?>
 </div>
 
 <div class="article">

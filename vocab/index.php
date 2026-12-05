@@ -16,9 +16,9 @@ $page_type = "article";
   <?php include('../header.php'); ?>
   <fieldset class="separator-styled radius">
     <legend align="center">
-    <img alt="" src="/media/icons/uvas.png">
+    <?php ag_icon('grapes') ?>
       ΤΟΥΣ ΛΟΓΟΥΣ ΜΑΝΘΑΝΩΜΕΝ 
-    <img alt="" src="/media/icons/uvas.png">
+    <?php ag_icon('grapes') ?>
     </legend>
   </fieldset>
 

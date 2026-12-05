@@ -16,9 +16,9 @@ $page_type = "article";
   <?php include('header.php'); ?>
   <fieldset class="separator-styled radius">
     <legend>
-      <img alt="" src="/media/icons/lyre.png">
+      <?php ag_icon('lyre') ?>
         ΕΙΣΕΛΘΕ ΕΙΣ ΑΛΛΑΣ ΑΡΧΑΣ
-      <img alt="" src="/media/icons/lyre.png">
+      <?php ag_icon('lyre') ?>
     </legend>
   </fieldset>
 

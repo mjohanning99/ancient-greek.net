@@ -17,9 +17,9 @@ $page_noindex = true;
 
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <img alt="" src="/media/icons/parthenon-3.png">
+      <?php ag_icon('temple') ?>
         RECHTLICHES
-      <img alt="" src="/media/icons/parthenon-3.png">
+      <?php ag_icon('temple') ?>
     </legend>
   </fieldset>
 

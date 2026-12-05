@@ -19,9 +19,9 @@ $page_item_name = "The Gospel of John — A Modern Translation";
 
   <fieldset class="separator-styled radius">
   <legend align="center">
-    <img alt="" src="/media/icons/olympic-games.png">
+    <?php ag_icon('laurel') ?>
       ΤΗΝ ΜΕΤΑΦΡΑΣΙΝ ΜΟΥ ΑΝΑΓΙΓΝΩΣΚΩΜΕΝ
-    <img alt="" src="/media/icons/olympic-games.png">
+    <?php ag_icon('laurel') ?>
   </legend>
 </fieldset>
 

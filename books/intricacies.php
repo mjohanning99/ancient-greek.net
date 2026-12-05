@@ -19,9 +19,9 @@ $page_item_name = "The Intricacies of Ancient Egyptian Hieroglpyhics";
 
 <fieldset class="separator-styled radius">
   <legend align="center">
-    <img alt="" src="/media/icons/olympic-games.png">
+    <?php ag_icon('laurel') ?>
       ΤΗΝ ΤΗΣ ΑΙΓΥΠΤΟΥ ΓΛΩΤΤΑΝ ΜΑΝΘΑΝΩΜΕΝ
-    <img alt="" src="/media/icons/olympic-games.png">
+    <?php ag_icon('laurel') ?>
   </legend>
 </fieldset>
 

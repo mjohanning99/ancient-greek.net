@@ -691,9 +691,23 @@ fieldset.separator-styled:not(:has(legend)) {
   border-bottom: 1px solid var(--colour3);
 }
 
-/* the old icon PNGs clash with the flat rules */
-[class*="separator"] img {
-  display: none;
+/* hand-drawn icon set (icons.php): inline SVGs in palette colours.
+   i1 outline terracotta, i2 accent sienna, i3 detail tan. */
+.icon {
+  width: 1.35em;
+  height: 1.35em;
+  vertical-align: -0.25em;
+  flex: none;
+}
+.icon .i1 { stroke: var(--colour4); }
+.icon .i2 { stroke: var(--colour2); }
+.icon .i3 { stroke: var(--colour3); }
+
+.separator .icon,
+.separator-styled legend .icon {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
 }
 /* ------------------------------------------------------------------
    Modern base layer (added 2026) — keeps the classic look, improves
@@ -880,7 +894,7 @@ footer {
   padding: 1.4rem 0 .6rem;
   border-top: 3px double var(--colour3);
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: 11px;
 }
 
 footer a {
@@ -903,8 +917,22 @@ footer a {
   font-variant: small-caps;
   font-weight: 700;
   letter-spacing: 0.08em;
+  font-size: 13px;
   color: var(--fg);
   margin-bottom: 0.3rem;
+}
+
+/* stacked footer columns on small screens: hairline between the parts */
+@media only screen and (max-width: 600px) {
+  .footer-cols > div {
+    flex: 1 1 100%;
+    border-top: 1px solid var(--colour3);
+    padding-top: 1rem;
+  }
+  .footer-cols > div:first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
 }
 
 /* Blockquotes: themed accent instead of hard grey */

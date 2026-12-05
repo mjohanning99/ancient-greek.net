@@ -16,9 +16,9 @@ $page_type = "article";
   <?php include('header.php'); ?>
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <img alt="" src="/media/icons/vessel.png">
+      <?php ag_icon('vessel') ?>
         ΑΚΟΥΕ ΕΜΑΥΤΟΥ
-      <img alt="" src="/media/icons/vessel.png">
+      <?php ag_icon('vessel') ?>
     </legend>
   </fieldset>
 
@@ -40,9 +40,9 @@ $page_type = "article";
 </div>
 
 <div class="separator">
-  <img alt="" class="no" src="/media/icons/hieroglyphs.png">
+  <?php ag_icon('hieroglyphs') ?>
     ΚΑΤΑΛΑΒΟΥ ΤΟΥΣ ΛΟΓΟΥΣ
-  <img alt="" class="no" src="/media/icons/hieroglyphs.png">
+  <?php ag_icon('hieroglyphs') ?>
 </div>
 
 <div class="row">
