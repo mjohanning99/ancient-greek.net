@@ -869,7 +869,7 @@ body {
   background-color: var(--bg);
   color: var(--fg);
   line-height: 1.5;
-  font-size: 19px;
+  font-size: 18.5px;
   /* standard + discretionary + historical ligatures, inherited everywhere */
   font-feature-settings: "liga" 1, "dlig" 1, "hlig" 1;
   max-width: var(--content-width);
