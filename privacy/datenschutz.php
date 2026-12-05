@@ -88,6 +88,5 @@ Kennedydamm 24, 40476 Düsseldorf, Deutschland</p>
 </div>
 </body>
 
-<footer>
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </html>

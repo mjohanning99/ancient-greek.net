@@ -49,7 +49,5 @@ $page_item_name = "Nestle-Aland’s Novum Testamentum Graece — Review";
   </div>
 </body>
 
-<footer>
   <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</footer>
 </html>

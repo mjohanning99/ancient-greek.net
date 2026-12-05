@@ -79,7 +79,5 @@ $page_item_name = "Gerhard Fink’s Die Griechische Sprache";
   </div>
 </body>
 
-<footer>
   <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</footer>
 </html>

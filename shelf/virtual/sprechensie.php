@@ -108,7 +108,5 @@ $page_item_name = "Sprechen Sie Attisch? — A Review";
 
 </body>
 
-<footer>
   <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</footer>
 </html>

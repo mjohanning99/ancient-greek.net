@@ -82,7 +82,5 @@ $page_item_name = "The Greek New Testament. A Reader’s Edition — Review";
   </div>
 </body>
 
-<footer>
   <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</footer>
 </html>

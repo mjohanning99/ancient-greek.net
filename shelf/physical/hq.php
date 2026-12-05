@@ -50,7 +50,5 @@ $page_item_name = "Hansen and Quinn’s Greek, An Intensive Course";
   </div>
 </body>
 
-<footer>
   <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</footer>
 </html>

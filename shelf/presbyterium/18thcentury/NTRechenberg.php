@@ -353,7 +353,5 @@ $page_item_name = "Adam Rechenberg’s New Testament";
   </div>
 </body>
 
-<footer>
   <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</footer>
 </html>
