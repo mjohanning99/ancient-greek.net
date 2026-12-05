@@ -153,6 +153,23 @@
   font-display: swap;
 }
 
+/* nachtzug-antiqua - the site's serif, latin + greek (OFL, see fonts/OFL-Nachtzug.txt) */
+@font-face {
+  font-family: 'Nachtzug Antiqua';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/NachtzugAntiqua-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nachtzug Antiqua';
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/NachtzugAntiqua-Bold.ttf') format('truetype');
+  font-display: swap;
+}
+
 /* grenze-gotisch-700 - latin-ext_latin */
 @font-face {
   font-family: 'Grenze Gotisch';
@@ -198,14 +215,14 @@ a {
   color: var(--colour4);
   text-decoration: underline;
   font-variant: small-caps;
-  font-family: serif;
+  font-family: 'Nachtzug Antiqua', serif;
   font-size: 18px;
 }
 
 a.denied {
   color: var(--colour1);
   text-decoration: line-through;
-  font-family: serif;
+  font-family: 'Nachtzug Antiqua', serif;
   font-variant: small-caps;
   cursor: not-allowed;
   font-size: 20px;
@@ -213,7 +230,7 @@ a.denied {
 
 a.menu {
   color: var(--colour1);
-  font-family: serif;
+  font-family: 'Nachtzug Antiqua', serif;
   font-variant: small-caps;
   font-size: 20px;
 }
@@ -223,7 +240,7 @@ a.menu a.list {
 }
 
 a.menu i {
-  font-family: serif;
+  font-family: 'Nachtzug Antiqua', serif;
 }
 
 a:hover {
@@ -391,13 +408,13 @@ img.thumbnail {
 }
 
 * {
-  font-family: Merriweather, Merriweather Sans; 
+  font-family: 'Nachtzug Antiqua', Merriweather, Merriweather Sans; 
   box-sizing: border-box;
   /* cursor: url('/media/icons/quill.png'), auto; */
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: serif;
+  font-family: 'Nachtzug Antiqua', serif;
 }
 
 .column {
@@ -493,7 +510,7 @@ p.indent {
   float: left;
   line-height: 35px;
   font-size: 55px;
-  font-family: Merriweather;
+  font-family: 'Nachtzug Antiqua', Merriweather;
   color: var(--colour5);
   border: solid var(--colour3);
   padding-top: 7px;
@@ -592,7 +609,7 @@ a.footnote {
 
 q {
   quotes: "“" "”" "‘" "’";
-  font-family: Merriweather;
+  font-family: 'Nachtzug Antiqua', Merriweather;
 }
 
 q::before {
@@ -714,7 +731,7 @@ div.heading-greek {
 }
 
 .greek-font {
-  font-family: "Vollkorn";
+  font-family: 'Nachtzug Antiqua', "Vollkorn";
 }
 
 .separator-styled img {
@@ -742,7 +759,7 @@ img.no {
 }
 
 [class*="separator"] {
-  font-family: "Vollkorn";
+  font-family: 'Nachtzug Antiqua', "Vollkorn";
 }
 
 .separator-styled {
@@ -767,7 +784,7 @@ img.no {
   font-weight: normal;
   margin-left: auto;
   margin-right: auto;
-  font-family: "Vollkorn";
+  font-family: 'Nachtzug Antiqua', "Vollkorn";
 }
 
 .separator-styled.radius {
@@ -844,37 +861,28 @@ h3 {
   line-height: 1.3;
 }
 
-/* Links: gentle hover, no layout shift */
+/* Links: gentle hover — same underline, just a warmer colour */
 a {
-  transition: color var(--transition), opacity var(--transition);
+  transition: color var(--transition);
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
 }
 
 a:hover {
-  text-decoration: underline;
-  text-decoration-style: double;
-  opacity: 0.85;
+  color: var(--colour2);
 }
 
 a.menu {
   transition: color var(--transition);
 }
 
-a.menu:hover {
-  text-decoration-style: solid;
-  opacity: 1;
-}
-
-/* Header nav: flexbox bar with even spacing and hover states */
+/* Header nav: flexbox bar with even spacing, no extra rule line */
 ul.header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.25rem 1.5rem;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--colour3);
-  margin-bottom: 1rem;
+  padding: 0.75rem 0 0.5rem;
 }
 
 li.header {
@@ -883,14 +891,11 @@ li.header {
 
 .header li a {
   padding: 0.25rem 0;
-  border-bottom: 2px solid transparent;
-  transition: border-color var(--transition), color var(--transition);
 }
 
 .header li a:hover {
-  border-bottom-color: var(--colour2);
-  text-decoration: none;
-  opacity: 1;
+  color: var(--colour2);
+  text-decoration: underline;
 }
 
 /* Footer */
