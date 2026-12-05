@@ -30,7 +30,6 @@ $page_type = "article";
 <div class="shelf-stack">
   <section class="shelf-section">
     <h2>Textbooks</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-textbooks" href="hq.php">Hansen &amp; Quinn's <i>Greek, An Intensive Course</i></a>
@@ -49,7 +48,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>Prose / poetry books (stuff to read)</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="itathenaze.php">Italian Athenaze</a>

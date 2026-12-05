@@ -31,7 +31,6 @@ $page_type = "article";
 <div class="shelf-stack">
   <section class="shelf-section">
     <h2>Reading</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine denied bg-textbooks" href="#">Attikos</a>

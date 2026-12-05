@@ -31,7 +31,6 @@ $page_type = "article";
 <div class="shelf-stack">
   <section class="shelf-section">
     <h2>Prose / poetry books (stuff to read)</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="histories.php">Herodotus' Histories</a>
@@ -42,7 +41,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>Others</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-others" href="sprechensie.php">Sprechen Sie Attisch?</a>

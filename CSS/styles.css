@@ -1073,10 +1073,7 @@ p.blocktext:first-of-type::first-letter {
   margin-top: 0;
 }
 
-.shelfline {
-  border-bottom: 3px solid var(--colour3);
-  margin: 0.25rem 0 1.1rem;
-}
+
 
 /* sections sit side by side on wide screens, spines stack in one column */
 .shelf-stack {
@@ -1099,9 +1096,7 @@ p.blocktext:first-of-type::first-letter {
   text-align: center;
 }
 
-.shelf-stack > .shelf-section:only-child .shelfline {
-  display: none;
-}
+
 
 .shelf-stack > .shelf-section:only-child .stack {
   display: flex;
@@ -1119,7 +1114,8 @@ p.blocktext:first-of-type::first-letter {
 
 .spine-entry .spine {
   position: relative;
-  display: inline-block;
+  display: block;
+  width: 90%;
   padding: 0.55rem 1.7rem 0.55rem 1.2rem;
   border-radius: 2px 5px 5px 2px;
   border-left: 6px solid rgba(253, 251, 247, 0.7);
@@ -1128,6 +1124,12 @@ p.blocktext:first-of-type::first-letter {
   font-size: 1.05rem;
   text-decoration: none;
   transition: transform var(--transition);
+}
+
+@media only screen and (max-width: 768px) {
+  .spine-entry .spine {
+    width: 100%;
+  }
 }
 
 /* flat raised bands near each end, like a bound spine */

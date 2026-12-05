@@ -49,7 +49,6 @@ $page_type = "article";
 <div class="shelf-stack">
   <section class="shelf-section">
     <h2>Website information</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-textbooks" href="about.php">About ancient-greek.net</a>
@@ -72,7 +71,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>My shelf</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="shelf/physical/index.php">My physical shelf</a>
@@ -95,7 +93,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>Articles, blogs etc.</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-others" href="journal/index.php">Histologion</a>
@@ -110,7 +107,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>Greek general</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="greekgeneral/index.php">General information about Greek</a>
@@ -125,7 +121,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>My books</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-textbooks" href="books/revelation.php">The Apocalypse of John: A Modern Translation</a>
@@ -148,7 +143,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>Texts and miscellaneous</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-others" href="wordle/index.html">Ancient Greek Wordle</a>

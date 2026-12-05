@@ -33,7 +33,6 @@ $page_type = "article";
 <div class="shelf-stack">
   <section class="shelf-section">
     <h2>19th century</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine denied bg-prose" href="#">Novum Testamentum Graece — Henrico Augusto Schott, 1825</a>
@@ -44,7 +43,6 @@ $page_type = "article";
 
   <section class="shelf-section">
     <h2>18th century</h2>
-    <div class="shelfline"></div>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-textbooks" href="18thcentury/NTRechenberg.php">Novum Testamentum Graece — Adam Rechenberg, 1736</a>
