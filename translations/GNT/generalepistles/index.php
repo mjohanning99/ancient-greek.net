@@ -30,19 +30,13 @@ $page_type = "article";
 
 <div class="column-center">
     <h2>The seven catholic epistles</h2>
-    <div class="row">
-      <div class="chapter">
-        <h3><a class="denied">Epistle of James</a></h3>
-        <h3><a class="denied">First Epistle of Peter</a></h3>
-        <h3><a class="denied">First Epistle of John</a></h3>
-      </div>
-      <div class="chapter">
-        <h3><a class="denied">Second Epistle of Peter</a></h3>
-        <h3><a class="denied">Second Epistle of John</a></h3>
-        <h3><a class="denied">Third Epistle of John</a></h3>
-      </div>
-      <div class="chapter"><h3 align="center"><a class="denied">Epistle of Jude</a></h3></div>
-    </div>
+    <div class="chapter">
+  <h3><a class="denied">Epistle of James</a></h3>
+  <h3><a class="denied">First Epistle of Peter</a></h3>
+  <h3><a class="denied">First Epistle of John</a></h3>
+  <h3><a class="denied">Second Epistle of Peter</a></h3>
+  <h3><a class="denied">Second Epistle of John</a></h3>
+  <h3><a class="denied">Third Epistle of John</a></h3>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>

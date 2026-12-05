@@ -470,13 +470,6 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
 }
 
-/* rows and chip groups inside column-center must span the full width,
-   otherwise the centred flex column shrinks them to their content */
-.column-center > .row,
-.column-center > .chapter {
-  width: 100%;
-}
-
 .chapter {
   text-align: justify;
   float: left;
@@ -488,12 +481,6 @@ h1, h2, h3, h4, h5, h6 {
   text-align: justify;
   float: left;
   width: 50%;
-  padding: 10px;
-}
-
-/* full-width, non-floating column for chip groups inside column-center */
-.column-full {
-  width: 100%;
   padding: 10px;
 }
 
@@ -1093,20 +1080,22 @@ p.blocktext:first-of-type::first-letter {
 
 /* sections sit side by side on wide screens, spines stack in one column */
 .shelf-stack {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 0 3rem;
-  align-items: flex-start;
+  align-items: start;
 }
 
-.shelf-stack > .shelf-section {
-  flex: 1 1 26rem;
+@media only screen and (min-width: 900px) {
+  .shelf-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* a lone section on a page spans the full width and centres,
    like the "Read the book" block on the book pages */
 .shelf-stack > .shelf-section:only-child {
-  flex: 1 1 100%;
+  grid-column: 1 / -1;
   text-align: center;
 }
 
@@ -1122,10 +1111,10 @@ p.blocktext:first-of-type::first-letter {
 }
 
 .stack {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 1.1rem;
-  align-items: flex-start;
+  align-items: start;
 }
 
 .spine-entry .spine {
@@ -1227,7 +1216,7 @@ p.blocktext:first-of-type::first-letter {
 }
 
 /* Chapter / book indexes: chips that echo the book-spine look.
-   float/width unset: the old float:left layout must not leak into the flex row. */
+   float/width unset: the old float:left layout must not leak into the grid. */
 .chapter {
   display: flex;
   flex-wrap: wrap;
@@ -1239,12 +1228,17 @@ p.blocktext:first-of-type::first-letter {
 
 .chapter h3 {
   margin: 0;
-  flex: auto;
+  flex: 1 1 110px;
+  display: flex;
 }
 
 .chapter h3 a {
-  display: block;
-  padding: 0.45rem 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 0.45rem 0.4rem;
+  white-space: nowrap;
   border: 1px solid var(--colour3);
   border-left: 5px solid var(--colour2);
   border-radius: 2px 3px 3px 2px;
@@ -1263,6 +1257,15 @@ p.blocktext:first-of-type::first-letter {
 
 .chapter h3 a.denied {
   opacity: 0.6;
+}
+
+@media only screen and (max-width: 768px) {
+  .chapter h3 {
+    flex: 1 1 45%;
+  }
+  .chapter h3 a {
+    white-space: normal;
+  }
 }
 
 .bg-textbooks { background: var(--colour2); }

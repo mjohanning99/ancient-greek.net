@@ -31,56 +31,38 @@ $page_type = "article";
 </div>
 
 <div align="center">
-    <div class="row">
-      <div class="column-full">
-        <h2 align="center">Chapters 1 – 10</h2>
-        <div class="row">
-          <div class="chapter">
-            <h3><a href="chapters/chapter1.php" class="menu">Chapter 1</a>
-            <h3><a href="chapters/chapter2.php" class="menu">Chapter 2</a>
-            <h3><a href="chapters/chapter3.php" class="menu">Chapter 3</a>
-            <h3><a href="chapters/chapter4.php" class="menu">Chapter 4</a>
-            <h3><a class="denied">Chapter 5</a>
-          </div>
-          <div class="chapter">
-            <h3><a class="denied">Chapter 6</a>
-            <h3><a class="denied">Chapter 7</a>
-            <h3><a class="denied">Chapter 8</a>
-            <h3><a class="denied">Chapter 9</a>
-            <h3><a class="denied">Chapter 10</a>
-          </div>
-        </div>
-      </div>
+    <h2 align="center">Chapters 1 – 10</h2>
+<div class="chapter">
+  <h3><a href="chapters/chapter1.php" class="menu">Chapter 1</a></h3>
+  <h3><a href="chapters/chapter2.php" class="menu">Chapter 2</a></h3>
+  <h3><a href="chapters/chapter3.php" class="menu">Chapter 3</a></h3>
+  <h3><a href="chapters/chapter4.php" class="menu">Chapter 4</a></h3>
+  <h3><a class="denied">Chapter 5</a></h3>
+  <h3><a class="denied">Chapter 6</a></h3>
+  <h3><a class="denied">Chapter 7</a></h3>
+  <h3><a class="denied">Chapter 8</a></h3>
+  <h3><a class="denied">Chapter 9</a></h3>
+  <h3><a class="denied">Chapter 10</a></h3>
+</div>
 
-      <div class="column-full">
-        <h2 align="center">Chapters 11 – 20</h2>
-        <div class="row">
-          <div class="chapter">
-            <h3><a class="denied">Chapter 11</a>
-            <h3><a class="denied">Chapter 12</a>
-            <h3><a class="denied">Chapter 13</a>
-            <h3><a class="denied">Chapter 14</a>
-            <h3><a class="denied">Chapter 15</a>
-          </div>
-          <div class="chapter">
-            <h3><a class="denied">Chapter 16</a>
-            <h3><a class="denied">Chapter 17</a>
-            <h3><a class="denied">Chapter 18</a>
-            <h3><a class="denied">Chapter 19</a>
-            <h3><a class="denied">Chapter 20</a>
-          </div>
-        </div>
-      </div>
-    </div>
+<h2 align="center">Chapters 11 – 20</h2>
+<div class="chapter">
+  <h3><a class="denied">Chapter 11</a></h3>
+  <h3><a class="denied">Chapter 12</a></h3>
+  <h3><a class="denied">Chapter 13</a></h3>
+  <h3><a class="denied">Chapter 14</a></h3>
+  <h3><a class="denied">Chapter 15</a></h3>
+  <h3><a class="denied">Chapter 16</a></h3>
+  <h3><a class="denied">Chapter 17</a></h3>
+  <h3><a class="denied">Chapter 18</a></h3>
+  <h3><a class="denied">Chapter 19</a></h3>
+  <h3><a class="denied">Chapter 20</a></h3>
+</div>
 
-    <div class="row">
-      <div class="column-center">
-        <h2>Chapter 21</h2>
-        <div class="chapter">
-        <h3><a class="denied">Chapter 21</a></h3>
-        </div>
-      </div>
-    </div>
+<h2>Chapter 21</h2>
+<div class="chapter">
+  <h3><a class="denied">Chapter 21</a></h3>
+</div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>
