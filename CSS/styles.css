@@ -1185,6 +1185,8 @@ p.blocktext:first-of-type::first-letter {
   justify-content: center;
   text-align: center;
   width: 100%;
+  /* every spine in a centred row is the same height, tall titles wrap */
+  min-height: 4.4rem;
   box-sizing: border-box;
 }
 
