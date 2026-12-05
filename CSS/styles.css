@@ -978,6 +978,22 @@ p.blocktext:first-of-type::first-letter {
   margin-bottom: -0.1em;
 }
 
+/* Legal pages (impressum, privacy): reference layout, no drop cap, left-aligned headings */
+.article.legal p:first-of-type::first-letter {
+  float: none;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+}
+
+.article.legal h2,
+.article.legal h3,
+.article.legal h4 {
+  text-align: left;
+}
+
 /* Figures and tables breathe a little */
 .article figure {
   border-radius: var(--radius);

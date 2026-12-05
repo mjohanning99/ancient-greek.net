@@ -1,5 +1,35 @@
+<?php
+$page_title = "Privacy Policy — ancient-greek.net";
+$page_description = "Privacy policy for ancient-greek.net: what data is processed, for what purpose, and your rights under the GDPR.";
+$page_canonical = "/privacy/privacy-policy.php";
+$page_type = "article";
+$page_noindex = true;
+?>
+<!DOCTYPE html>
+<html lang="en">
 
-<h2>Privacy Policy</h2>
+<head>
+  <?php include($_SERVER['DOCUMENT_ROOT'].'/head.php'); ?>
+</head>
+
+<body>
+  <?php include($_SERVER['DOCUMENT_ROOT'].'/header.php'); ?>
+
+  <fieldset class="separator-styled radius">
+    <legend align="center">
+      <img alt="" src="/media/icons/parthenon-3.png">
+        ΔΙΚΑΙΟΝ ΠΡΟΣΤΑΣΙΟΝ
+      <img alt="" src="/media/icons/parthenon-3.png">
+    </legend>
+  </fieldset>
+
+<div class="heading-greek">
+  <h1>Privacy Policy</h1>
+</div>
+
+<div class="article legal">
+
+
 
 <p>Personal data (usually referred to just as "data" below) will only be processed by us to the extent necessary and for the purpose of providing a functional and user-friendly website, including its contents, and the services offered there.</p>
 <p>Per Art. 4 No. 1 of Regulation (EU) 2016/679, i.e. the General Data Protection Regulation (hereinafter referred to as the "GDPR"), "processing" refers to any operation or set of operations such as collection, recording, organization, structuring, storage, adaptation, alteration, retrieval, consultation, use, disclosure by transmission, dissemination, or otherwise making available, alignment, or combination, restriction, erasure, or destruction performed on personal data, whether by automated means or not.</p>
@@ -8,8 +38,8 @@
 <p>I. Information about us as controllers of your data<br>II. The rights of users and data subjects<br>III. Information about the data processing</p>
 <h3>I. Information about us as controllers of your data</h3>
 <p>The party responsible for this website (the "controller") for purposes of data protection law is:</p>
-<p><span style="color: #ff0000;">Marvin Johanning</span><br><span style="color: #ff0000;">Heeper Str. 214</span><br><span style="color: #ff0000;"> Bielefeld</span><br><span style="color: #ff0000;">Germany</span></p>
-<p><span style="color: #ff0000;">Telephone: 0049521 32758570</span><br><span style="color: #ff0000;">Email: info [at] marvinjohanning [dot] de</span></p>
+<p>Marvin Johanning<br>Heeper Str. 214<br> Bielefeld<br>Germany</p>
+<p>Telephone: 0049521 32758570<br>Email: info [at] marvinjohanning [dot] de</p>
 <p>The controller's data protection officer is the same as the person described above</p>
 <h3>II. The rights of users and data subjects</h3>
 <p>With regard to the data processing to be described in more detail below, users and data subjects have the right</p>
@@ -52,4 +82,9 @@
 <p><a href="https://www.ratgeberrecht.eu/leistungen/muster-datenschutzerklaerung.html" target="_blank" rel="noopener">Model Data Protection Statement</a> for <a href="https://www.ratgeberrecht.eu/" target="_blank">Anwaltskanzlei Weiß &amp; Partner</a></p>
 
 <h3>Changelog</h3>
-<p><b>25.10.2024</b>: Mention of the usage of "Plausible" was removed as this website no longer makes use of that analytics software. Information regarding Cloudflare and regarding one particular Cloudflare cookie has been added.</p>
+<p><b>25.10.2024</b>: Mention of the usage of "Plausible" was removed as this website no longer makes use of that analytics software. Information regarding Cloudflare and regarding one particular Cloudflare cookie has been added.</p></div>
+</body>
+
+<footer>
+<?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
+</html>

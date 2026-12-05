@@ -10,7 +10,7 @@
 
     <div class="column-4">
       Other links:<br>
-      <a href="/impressum.html">Impressum</a>
+      <a href="/impressum.php">Impressum</a>
       <br>
       <a href="/privacy/privacy-policy.php">Privacy Policy</a>
     </div>
