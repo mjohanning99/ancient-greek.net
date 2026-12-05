@@ -41,7 +41,7 @@ $page_type = "article";
         <h3><a class="menu" href="generalepistles/index.php">General Epistles</a></h3>
         <h3><a class="denied">Pauline Epistles</a></h3>
       </div>
-        <h3 align="center"><a class="menu" href="apocalypse/index.php">Apocalypse</a></h3>
+        <div class="chapter"><h3 align="center"><a class="menu" href="apocalypse/index.php">Apocalypse</a></h3></div>
     </div>
 </div>
 

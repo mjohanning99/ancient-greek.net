@@ -72,7 +72,7 @@ $page_type = "article";
       </div>
 
       <div class="column-2">
-        <h2 align="center">Chapters 1 – 10</h2>
+        <h2 align="center">Chapters 11 – 20</h2>
         <div class="row">
           <div class="chapter">
             <h3><a href="chapters/chapter11.php" class="menu">Chapter 11</a>
@@ -95,8 +95,10 @@ $page_type = "article";
     <div class="row">
       <div class="column-center">
         <h2>Chapters 21 & 22</h2>
-        <h3><a href="chapters/chapter21.php" class="menu">Chapter 21</a>
-        <h3><a href="chapters/chapter22.php" class="menu">Chapter 22</a>
+        <div class="chapter">
+        <h3><a href="chapters/chapter21.php" class="menu">Chapter 21</a></h3>
+        <h3><a href="chapters/chapter22.php" class="menu">Chapter 22</a></h3>
+        </div>
       </div>
     </div>
 

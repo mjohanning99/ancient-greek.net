@@ -41,7 +41,7 @@ $page_type = "article";
         <h3><a class="denied">Chapter 3</a>
         <h3><a class="denied">Chapter 4</a>
       </div>
-        <h3 align="center"><a class="denied">Chapter 5</a></h3>
+        <div class="chapter"><h3 align="center"><a class="denied">Chapter 5</a></h3></div>
     </div>
 </div>
 

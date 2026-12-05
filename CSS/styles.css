@@ -1125,6 +1125,41 @@ p.blocktext:first-of-type::first-letter {
   font-size: 0.95em;
 }
 
+/* Chapter / book indexes: chips that echo the book-spine look */
+.chapter {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5rem;
+  margin: 0.75rem 0 1.5rem;
+}
+
+.chapter h3 {
+  margin: 0;
+}
+
+.chapter h3 a {
+  display: block;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--colour3);
+  border-left: 5px solid var(--colour2);
+  border-radius: 2px 3px 3px 2px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--colour4);
+  font-size: 0.95em;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.chapter h3 a:hover {
+  border-color: var(--colour2);
+  background: rgba(176, 154, 110, 0.12);
+  color: var(--colour2);
+}
+
+.chapter h3 a.denied {
+  opacity: 0.6;
+}
+
 .bg-textbooks { background: var(--colour2); }
 .bg-prose { background: var(--colour1); }
 .bg-others { background: var(--colour3); }

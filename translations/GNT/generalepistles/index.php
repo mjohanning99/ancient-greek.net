@@ -41,7 +41,7 @@ $page_type = "article";
         <h3><a class="denied">Second Epistle of John</a></h3>
         <h3><a class="denied">Third Epistle of John</a></h3>
       </div>
-      <h3 align="center"><a class="denied">Epistle of Jude</a></h3>
+      <div class="chapter"><h3 align="center"><a class="denied">Epistle of Jude</a></h3></div>
     </div>
 </div>
 
