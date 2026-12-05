@@ -63,6 +63,7 @@ $page_type = "article";
 <div class="chapter">
   <h3><a class="denied">Chapter 21</a></h3>
 </div>
+</div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>

@@ -37,6 +37,8 @@ $page_type = "article";
   <h3><a class="denied">Chapter 2</a></h3>
   <h3><a class="denied">Chapter 3</a></h3>
   <h3><a class="denied">Chapter 4</a></h3>
+  <h3><a class="denied">Chapter 5</a></h3>
+</div>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>

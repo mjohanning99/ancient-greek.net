@@ -37,6 +37,8 @@ $page_type = "article";
   <h3><a class="denied">Second Epistle of Peter</a></h3>
   <h3><a class="denied">Second Epistle of John</a></h3>
   <h3><a class="denied">Third Epistle of John</a></h3>
+  <h3><a class="denied">Epistle of Jude</a></h3>
+</div>
 </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>

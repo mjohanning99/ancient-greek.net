@@ -58,6 +58,7 @@ $page_type = "article";
   <h3><a href="chapters/chapter21.php" class="menu">Chapter 21</a></h3>
   <h3><a href="chapters/chapter22.php" class="menu">Chapter 22</a></h3>
 </div>
+  </div>
 
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>
