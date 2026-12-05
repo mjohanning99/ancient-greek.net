@@ -1067,46 +1067,10 @@ p.blocktext:first-of-type::first-letter {
   padding: 10px 16px;
 }
 
-/* Three-column rows: grid with real gutters, left-aligned text
-   (justify made wrapped headings look ragged); :has() scopes this to
-   rows of plain columns so .column-2/.column-4 layouts keep floating */
-.row:has(> .column) {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem 2.5rem;
-  align-items: start;
-}
-
-.row:has(> .column) > .column {
-  float: none;
-  width: auto;
-  padding: 0;
-  text-align: left;
-}
-
-/* breathing room between link blocks inside columns */
-.row:has(> .column) .column h2 {
-  margin-top: 0.75em;
-}
-
-.row:has(> .column) .column h3 {
-  margin-top: 1.4em;
-  margin-bottom: 0.35em;
-}
-
-.row:has(> .column) .column p {
-  margin-top: 0.35em;
-}
-
 /* Responsive: single column earlier and cleaner */
 @media only screen and (max-width: 768px) {
   body {
     padding: 0 1rem;
-  }
-
-  .row:has(> .column) {
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
   }
 
   ul.header {
