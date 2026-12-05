@@ -642,7 +642,7 @@ div.desc {
 }
 
 .heading-greek .hg-greek {
-  font-family: 'Vollkorn', 'Nachtzug Antiqua', serif;
+  font-family: 'Nachtzug Antiqua', 'Vollkorn', serif;
   font-style: italic;
   font-size: 1.3rem;
   color: var(--fg);
