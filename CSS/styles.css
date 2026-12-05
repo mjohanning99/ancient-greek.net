@@ -617,9 +617,9 @@ div.desc {
   clear: both;
 }
 
-/* Page header: title block left, framed plate right. A short centred
-   flourish closes the title block; a full-width rule here would stack a
-   third band under the masthead rule on pages that carry the separator. */
+/* Page header: title block left, framed plate right. No closing rule: where
+   a page carries the separator motto it already separates masthead from
+   content, elsewhere the masthead rule does; the title opens the content. */
 .heading-greek {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -630,14 +630,6 @@ div.desc {
 
 .heading-greek:not(:has(figure)) {
   grid-template-columns: 1fr;
-}
-
-.heading-greek .hg-text::after {
-  content: "";
-  display: block;
-  width: 5rem;
-  border-top: 3px double var(--rule);
-  margin: 1.1rem auto 0;
 }
 
 .heading-greek h1 {
