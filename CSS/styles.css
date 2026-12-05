@@ -1110,10 +1110,6 @@ p.blocktext:first-of-type::first-letter {
   justify-content: center;
 }
 
-.shelf-stack > .shelf-section:only-child .spine-entry {
-  max-width: 360px;
-}
-
 .stack {
   display: grid;
   grid-template-columns: 1fr;
@@ -1131,14 +1127,10 @@ p.blocktext:first-of-type::first-letter {
   font-variant: small-caps;
   font-size: 1.05rem;
   text-decoration: none;
-  /* round the spine, catch the light, and add the raised bands near each end */
-  background-image:
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, 0.18)),
-    linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0) 18%);
-  box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.25);
   transition: transform var(--transition);
 }
 
+/* flat raised bands near each end, like a bound spine */
 .spine-entry .spine::before,
 .spine-entry .spine::after {
   content: "";
@@ -1146,7 +1138,7 @@ p.blocktext:first-of-type::first-letter {
   top: 0;
   bottom: 0;
   width: 2px;
-  background: rgba(253, 251, 247, 0.4);
+  background: rgba(253, 251, 247, 0.3);
 }
 
 .spine-entry .spine::before {
@@ -1179,8 +1171,21 @@ p.blocktext:first-of-type::first-letter {
   justify-content: center;
 }
 
-.read-the-book .spine-entry {
-  max-width: 360px;
+/* centred rows: every spine the same size so long titles wrap, not grow */
+.read-the-book .spine-entry,
+.shelf-stack > .shelf-section:only-child .spine-entry {
+  width: 300px;
+  max-width: 100%;
+}
+
+.read-the-book .spine,
+.shelf-stack > .shelf-section:only-child .spine {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* narrow chip grid for a lone small group (e.g. chapters 21 & 22) */
