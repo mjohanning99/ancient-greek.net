@@ -45,16 +45,36 @@ $page_type = "article";
         <p>Thoughts about the main methods of pronouncing Ancient Greek and how I, personally, do it.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-prose" href="../journal/2020/index.php">2020 — Musings and Articles</a>
-        <p>My learning diary from 2020: my first steps with Hansen and Quinn, verb hell and more.</p>
+        <a class="spine bg-prose" href="../journal/2020/beginning.php">The Beginning of the Journey</a>
+        <p>How I started learning Ancient Greek.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-prose" href="../journal/2021/index.php">2021 — Musings and Articles</a>
-        <p>My articles from 2021, including an amateur linguistic analysis of the Apocalypse of John.</p>
+        <a class="spine bg-prose" href="../journal/2020/verbhell.php">Verb Hell</a>
+        <p>My first struggles with the Greek verb system.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-prose" href="../journal/christianity/index.php">On Christianity</a>
-        <p>My writings about the Greek New Testament and the Septuaginta, mostly on their grammar.</p>
+        <a class="spine bg-prose" href="../journal/2020/verbhell2.php">Verb Hell the Second</a>
+        <p>More struggles with the Greek verb system.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2020/dictionarykeyboard.php">On Dictionaries and Keyboards</a>
+        <p>On the dictionaries and keyboards I use for Greek.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2020/unit4xenophon.php">Anabasis and Unit 4 of H&amp;Q</a>
+        <p>Notes on Xenophon's Anabasis and Unit 4 of Hansen and Quinn.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2020/unit4cond.php">Unit 4 — Conditional Sentence Mess</a>
+        <p>Notes on the conditional sentences in Unit 4 of Hansen and Quinn.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2020/passivehell.php">The Dismay of the Greek Passive</a>
+        <p>On the Greek passive voice.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2021/apocalypseanalysis.php">Apocalypse of John — an Amateur Linguistic Analysis</a>
+        <p>An amateur linguistic analysis of the Apocalypse of John.</p>
       </div>
     </div>
   </section>
