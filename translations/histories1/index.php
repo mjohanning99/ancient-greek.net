@@ -77,9 +77,6 @@ $page_type = "article";
 
 </div>
 
-<footer>
-<?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</html>
-
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>
+</html>

@@ -35,9 +35,6 @@ $page_type = "article";
     <h3><a href="chapters/chapter3.php" class="menu">Chapter 3</a></h3>
 </div>
 
-<footer>
-<?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
-</html>
-
 <?php include($_SERVER['DOCUMENT_ROOT'].'/footer.php'); ?>
 </body>
+</html>
