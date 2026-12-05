@@ -548,6 +548,8 @@ blockquote {
 /* CSS Gallery */
 div.gallery {
   border: 1px solid var(--colour1);
+	border-radius: var(--radius);
+	overflow: hidden;
 	margin-bottom: 20px;
 }
 
@@ -558,6 +560,7 @@ div.gallery:hover {
 div.gallery img {
   width: 100%;
   height: auto;
+  border-radius: 0;
 }
 
 div.desc {
