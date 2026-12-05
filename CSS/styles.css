@@ -868,8 +868,8 @@ html {
 body {
   background-color: var(--bg);
   color: var(--fg);
-  line-height: 1.55;
-  font-size: 18px;
+  line-height: 1.5;
+  font-size: 19px;
   /* standard + discretionary + historical ligatures, inherited everywhere */
   font-feature-settings: "liga" 1, "dlig" 1, "hlig" 1;
   max-width: var(--content-width);
