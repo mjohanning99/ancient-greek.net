@@ -55,8 +55,9 @@ $full_image_url = $site_url . $page_image;
 <meta name="twitter:description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
 <meta name="twitter:image" content="<?php echo $full_image_url; ?>">
 
-<link rel="preload" as="style" href="/CSS/styles.css">
-<link rel="stylesheet" href="/CSS/styles.css">
+<?php $css_ver = filemtime(__DIR__ . '/CSS/styles.css'); ?>
+<link rel="preload" as="style" href="/CSS/styles.css?v=<?php echo $css_ver; ?>">
+<link rel="stylesheet" href="/CSS/styles.css?v=<?php echo $css_ver; ?>">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
 <title><?php echo htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8'); ?></title>

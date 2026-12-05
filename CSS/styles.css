@@ -693,18 +693,18 @@ fieldset.separator-styled:not(:has(legend)) {
 
 /* hand-drawn icon set (icons.php): inline SVGs in palette colours.
    i1 outline terracotta, i2 accent sienna, i3 detail tan. */
-.icon {
+.ag-icon {
   width: 1.35em;
   height: 1.35em;
   vertical-align: -0.25em;
   flex: none;
 }
-.icon .i1 { stroke: var(--colour4); }
-.icon .i2 { stroke: var(--colour2); }
-.icon .i3 { stroke: var(--colour3); }
+.ag-icon .i1 { stroke: var(--colour4); }
+.ag-icon .i2 { stroke: var(--colour2); }
+.ag-icon .i3 { stroke: var(--colour3); }
 
-.separator .icon,
-.separator-styled legend .icon {
+.separator .ag-icon,
+.separator-styled legend .ag-icon {
   width: 22px;
   height: 22px;
   vertical-align: middle;
@@ -899,6 +899,8 @@ footer {
 
 footer a {
   color: var(--colour4);
+  /* the global a rule sets 18px; footer links follow the footer's 11px */
+  font-size: inherit;
 }
 
 .footer-cols {

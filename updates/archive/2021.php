@@ -16,9 +16,9 @@ $page_type = "article";
   <?php include('../../header.php'); ?>
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <?php ag_icon('mandolin') ?>
+      <?php echo ag_icon('mandolin'); ?>
         ΑΝΑΓΙΓΝΟΣΚΩΜΕΝ ΤΑΣ ΑΓΓΕΛΙΑΣ 
-      <?php ag_icon('mandolin') ?>
+      <?php echo ag_icon('mandolin'); ?>
     </legend>
   </fieldset>
 
@@ -38,9 +38,9 @@ $page_type = "article";
 </div>
 
 <div class="separator">
-  <?php ag_icon('scroll') ?>
+  <?php echo ag_icon('scroll'); ?>
   ΑΙ ΑΓΓΕΛΙΑΙ
-  <?php ag_icon('scroll') ?>
+  <?php echo ag_icon('scroll'); ?>
 </div>
 
 <div class="article">

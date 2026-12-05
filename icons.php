@@ -88,5 +88,7 @@ function ag_icon($name) {
       '<rect class="i1" x="3.5" y="6" width="17" height="12" rx="3"/>' .
       '<path class="i2" d="M10.5 9.5l5 2.5-5 2.5Z"/>',
   ];
-  return '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $icons[$name] . '</svg>';
+  // width/height attributes are the fallback for stale CSS caches; the
+  // .icon CSS class overrides them per context.
+  return '<svg class="ag-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $icons[$name] . '</svg>';
 }

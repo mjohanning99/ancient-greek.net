@@ -17,9 +17,9 @@ $page_noindex = true;
 
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <?php ag_icon('temple') ?>
+      <?php echo ag_icon('temple'); ?>
         ΔΙΚΑΙΟΝ ΠΡΟΣΤΑΣΙΟΝ
-      <?php ag_icon('temple') ?>
+      <?php echo ag_icon('temple'); ?>
     </legend>
   </fieldset>
 

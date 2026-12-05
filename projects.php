@@ -16,9 +16,9 @@ $page_type = "article";
   <?php include('header.php'); ?>
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <?php ag_icon('hydria') ?>
+      <?php echo ag_icon('hydria'); ?>
         ΤΙ ΠΡΑΤΤΩ ΝΥΝ;
-      <?php ag_icon('hydria') ?>
+      <?php echo ag_icon('hydria'); ?>
     </legend>
   </fieldset>
 
@@ -41,9 +41,9 @@ $page_type = "article";
 </div>
 
 <div class="separator">
-  <?php ag_icon('shield') ?>
+  <?php echo ag_icon('shield'); ?>
     ΠΕΡΙ ΤΩΝ ΒΟΥΛΩΝ ΜΟΥ
-  <?php ag_icon('shield') ?>
+  <?php echo ag_icon('shield'); ?>
 </div>
 
 <div class="column-center">

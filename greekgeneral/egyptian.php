@@ -17,9 +17,9 @@ $page_type = "article";
 
   <fieldset class="separator-styled radius">
     <legend align="center">
-      <?php ag_icon('hieroglyphs') ?>
+      <?php echo ag_icon('hieroglyphs'); ?>
         Η ΓΛΩΤΤΗ ΤΗΣ ΑΙΓΥΠΤΟΥ
-      <?php ag_icon('hieroglyphs') ?>
+      <?php echo ag_icon('hieroglyphs'); ?>
     </legend>
   </fieldset>
 
