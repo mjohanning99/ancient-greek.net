@@ -457,9 +457,9 @@ img.thumbnail {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  /* Antiqua (not Grotesk): Grotesk lacks polytonic Greek, headings would mix fonts */
+  /* Antiqua (not Grotesk): only Antiqua covers polytonic Greek on this site;
+     small-caps was dropped because synthesis mangles Greek diacritics */
   font-family: 'Nachtzug Antiqua', serif;
-  font-variant: small-caps;
 }
 
 .column {
