@@ -28,20 +28,17 @@ $page_type = "article";
   <p class="blocktext">Despite my adoration for physical media, digital ones have advantages that make them rather appealing in certain situations; and therefore, I decided to present some interesting programs and apps that I use so that you may enhance your learning experience with them — as I have enhanced mine, too.</p>
 </div>
 
-<div class="row">
-  <div class="column">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>Reading</h2>
-    <h3><a href="#" class="denied">Attikos</a></h3>
-    <p>A great little program for iOS and M1 Macs that allows you to read a variety of Ancient Greek texts.</p>
-  </div>
-
-  <div class="column">
-    <h2>Grammar</h2>
-  </div>
-
-  <div class="column">
-    <h2>Vocabulary</h2>
-  </div>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine denied bg-textbooks" href="#">Attikos</a>
+        <p>A great little program for iOS and M1 Macs that allows you to read a variety of Ancient Greek texts.</p>
+      </div>
+    </div>
+  </section>
 </div>
 </body>
 

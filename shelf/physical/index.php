@@ -27,41 +27,52 @@ $page_type = "article";
   <p class="blocktext">Welcome to my shelf. This page contains some information regarding the various books that I physically own that have something to do with either <i>learning</i> or <i>reading</i> this fascinating language. As my collection, inevitably, grows, this page will be updated; and I therefore recommend you come back here every so often if you wish to receive some information regarding some resources for learning and reading this language.</p>
 </div>
 
-<div class="row">
-  <div class="column">
+<div class="shelf-stack">
+  <section class="shelf-section">
     <h2>Textbooks</h2>
-    <h3><a href="hq.php" class="menu">Hansen & Quinn’s <i>Greek, An Intensive Course</i></a></h3>
-    <p>Information on one of the most (in)famous book for learning Attic Greek.</p>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="hq.php">Hansen &amp; Quinn's <i>Greek, An Intensive Course</i></a>
+        <p>Information on one of the most (in)famous book for learning Attic Greek.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="readinggreek.php">JACT's <i>Reading Greek</i></a>
+        <p>Some information regarding my main book for studying the language — with some comments regarding Hansen and Quinn.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="germanbook.php">Random German book found at the library</a>
+        <p>Some information regarding a book I found at the library simply titled <q>Die griechische Sprache</q></p>
+      </div>
+    </div>
+  </section>
 
-    <h3><a href="readinggreek.php" class="menu">JACT’s <i>Reading Greek</i></a></h3>
-    <p>Some information regarding my main book for studying the language — with some comments regarding Hansen and Quinn.</p>
-
-    <h3><a href="germanbook.php" class="menu">Random German book found at the library</a></h3>
-    <p>Some information regarding a book I found at the library simply titled <q>Die griechische Sprache</q></p>
-  </div>
-
-  <div class="column">
+  <section class="shelf-section">
     <h2>Prose / poetry books (stuff to read)</h2>
-
-    <h3><a href="itathenaze.php" class="menu">Italian Athenaze</a></h3>
-    <p>Some information about the Italian Athenaze.</p>
-
-    <h3><a href="novumtestamentum.php" class="menu">Nestle-Aland Novum Testamentum Graece</a></h3>
-    <p>The New Testament in its original language — Koine Greek.</p>
-
-    <h3><a href="readersedition.php" class="menu">The Greek New Testament. A Reader’s Edition</a></h3>
-    <p>A reader’s edition of the Greek New Testament; perfect for (lower-)intermediate students.</p>
-
-    <h3><a href="readerseditionot.php" class="menu">Septuaginta: A Reader’s Edition</a></h3>
-    <p>A readers’s edition of the Greek Old Testament (Septuaginta); one of my favourites.</p>
-
-    <h3><a href="vaticanusbible.php" class="menu">The Vaticanus Bible</a></h3>
-    <p>A pseudo-facsimile of (one) the oldest copies of the Bible — in a more modern format.</p>
-  </div>
-
-  <div class="column">
-    <h2>Others</h2>
-  </div>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="itathenaze.php">Italian Athenaze</a>
+        <p>Some information about the Italian Athenaze.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="novumtestamentum.php">Nestle-Aland Novum Testamentum Graece</a>
+        <p>The New Testament in its original language — Koine Greek.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="readersedition.php">The Greek New Testament. A Reader's Edition</a>
+        <p>A reader's edition of the Greek New Testament; perfect for (lower-)intermediate students.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="readerseditionot.php">Septuaginta: A Reader's Edition</a>
+        <p>A readers's edition of the Greek Old Testament (Septuaginta); one of my favourites.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="vaticanusbible.php">The Vaticanus Bible</a>
+        <p>A pseudo-facsimile of (one) the oldest copies of the Bible — in a more modern format.</p>
+      </div>
+    </div>
+  </section>
 </div>
 </body>
 

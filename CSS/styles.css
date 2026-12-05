@@ -858,7 +858,7 @@ img.no {
 ------------------------------------------------------------------- */
 
 :root {
-  --content-width: 1100px;
+  --content-width: 1280px;
   --radius: 6px;
   --transition: 150ms ease;
 }
@@ -1067,10 +1067,80 @@ p.blocktext:first-of-type::first-letter {
   padding: 10px 16px;
 }
 
+/* Shelf pages: stacked book spines (mockup option L) */
+.shelf-stack {
+  margin: 1rem 0 2rem;
+}
+
+.shelf-section {
+  margin-bottom: 2.25rem;
+}
+
+.shelf-section h2 {
+  margin-top: 0;
+}
+
+.shelfline {
+  border-bottom: 3px solid var(--colour3);
+  margin: 0.25rem 0 1.1rem;
+}
+
+.stack {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 3rem;
+  align-items: start;
+}
+
+.spine-entry .spine {
+  display: inline-block;
+  padding: 0.4rem 1.4rem 0.4rem 0.9rem;
+  border-radius: 2px 3px 3px 2px;
+  border-left: 5px solid rgba(253, 251, 247, 0.7);
+  color: var(--bg);
+  font-variant: small-caps;
+  font-size: 1.05rem;
+  text-decoration: none;
+  transition: transform var(--transition);
+}
+
+.spine-entry .spine:hover {
+  transform: translateX(4px);
+  text-decoration: none;
+}
+
+.spine-entry .spine.denied {
+  text-decoration: line-through;
+  opacity: 0.75;
+}
+
+.spine-entry a.new::after {
+  content: "";
+  background: url(/media/icons/new.png) right center no-repeat;
+  background-size: 20px auto;
+  padding-left: 25px;
+  padding-top: 5px;
+  vertical-align: middle;
+}
+
+.spine-entry p {
+  margin: 0.3rem 0 0 0.2rem;
+  color: var(--muted);
+  font-size: 0.95em;
+}
+
+.bg-textbooks { background: var(--colour2); }
+.bg-prose { background: var(--colour1); }
+.bg-others { background: var(--colour3); }
+
 /* Responsive: single column earlier and cleaner */
 @media only screen and (max-width: 768px) {
   body {
     padding: 0 1rem;
+  }
+
+  .stack {
+    grid-template-columns: 1fr;
   }
 
   ul.header {

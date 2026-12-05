@@ -30,22 +30,28 @@ $page_type = "article";
   <p><b>Size warning</b>: Due to my liberal usage of imagery in these articles, please note that they may use up a larger amount of bandwidth than what you are used to on this website. This is particularly true if you are using an older browser that does not support the .webp image format; be advised if you are using a slow connection.</p>
 </div>
 
-<div class="row">
-  <div class="column">
-    <h2>20<sup>th</sup> century</h2>
-  </div>
+<div class="shelf-stack">
+  <section class="shelf-section">
+    <h2>19th century</h2>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine denied bg-prose" href="#">Novum Testamentum Graece — Henrico Augusto Schott, 1825</a>
+        <p>A bilingual (Ancient Greek &amp; Latin) edition of the New Testament with some commentary.</p>
+      </div>
+    </div>
+  </section>
 
-  <div class="column">
-    <h2>19<sup>th</sup> century</h2>
-    <h3><a href="#" class="denied">Novum Testamentum Graece — Henrico Augusto Schott, 1825</a></h3>
-    <p>A bilingual (Ancient Greek & Latin) edition of the New Testament with some commentary.</p>
-  </div>
-
-  <div class="column">
-    <h2>18<sup>th</sup> century</h2>
-    <h3 class="new"><a class="menu" href="18thcentury/NTRechenberg.php">Novum Testamentum Graece — Adam Rechenberg, 1736</a></h3>
-    <p>A small edition of the Greek New Testament published by the German theologist Adam Rechenberg.</p>
-  </div>
+  <section class="shelf-section">
+    <h2>18th century</h2>
+    <div class="shelfline"></div>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine new bg-textbooks" href="18thcentury/NTRechenberg.php">Novum Testamentum Graece — Adam Rechenberg, 1736</a>
+        <p>A small edition of the Greek New Testament published by the German theologist Adam Rechenberg.</p>
+      </div>
+    </div>
+  </section>
 </div>
 </body>
 
