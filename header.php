@@ -19,8 +19,10 @@ $nav_links = [
 ];
 ?>
 <header class="masthead">
+<div class="brand">
 <a class="wordmark" href="/index.php">ancient-greek.net</a>
 <p class="motto" lang="grc">ΕΛΛΗΝΙΖΩΜΕΝ, Ω ΦΙΛΕ ΜΟΥ</p>
+</div>
 <nav aria-label="Main navigation">
 <ul class="header">
 <?php foreach ($nav_links as $nav_link): ?>
