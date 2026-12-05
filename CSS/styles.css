@@ -870,6 +870,8 @@ body {
   color: var(--fg);
   line-height: 1.55;
   font-size: 18px;
+  /* standard + discretionary + historical ligatures, inherited everywhere */
+  font-feature-settings: "liga" 1, "dlig" 1, "hlig" 1;
   max-width: var(--content-width);
   margin: 0 auto;
   padding: 0 1.25rem;
