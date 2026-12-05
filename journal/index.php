@@ -30,12 +30,17 @@ $page_type = "article";
 
 <div class="shelf-stack">
   <section class="shelf-section">
-    <h2>The journal</h2>
+    <h2>The Histologion</h2>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="2022/index.php">2022 — Musings and Articles</a>
         <p>My diary from 2022, written entirely in Ancient Greek and garnished with emoji.</p>
       </div>
+    </div>
+  </section>
+  <section class="shelf-section">
+    <h2>Articles and writings</h2>
+    <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-prose" href="2021/index.php">2021 — Musings and Articles</a>
         <p>My articles from 2021, including an amateur linguistic analysis of the Apocalypse of John.</p>

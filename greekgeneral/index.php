@@ -44,6 +44,18 @@ $page_type = "article";
         <a class="spine denied bg-prose" href="#">The pronunciation of Ancient Greek (WIP)</a>
         <p>Thoughts about the main methods of pronouncing Ancient Greek and how I, personally, do it.</p>
       </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2020/index.php">2020 — Musings and Articles</a>
+        <p>My learning diary from 2020: my first steps with Hansen and Quinn, verb hell and more.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/2021/index.php">2021 — Musings and Articles</a>
+        <p>My articles from 2021, including an amateur linguistic analysis of the Apocalypse of John.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="../journal/christianity/index.php">On Christianity</a>
+        <p>My writings about the Greek New Testament and the Septuaginta, mostly on their grammar.</p>
+      </div>
     </div>
   </section>
 </div>

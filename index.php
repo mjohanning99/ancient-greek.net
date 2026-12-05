@@ -83,18 +83,12 @@ $page_type = "article";
   </section>
 
   <section class="shelf-section">
-    <h2>The journal</h2>
+    <h2>Articles, blogs etc.</h2>
     <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-others" href="journal/index.php">Histologion</a>
         <p>My journal (or blog) written entirely in Ancient Greek, with yearly archives of my musings and articles.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="shelf-section">
-    <h2>Articles, blogs etc.</h2>
-    <div class="stack">
       <div class="spine-entry">
         <a class="spine bg-others" href="documents/index.php">Documents about the language</a>
         <p>On the following page you will be presented with a couple of documents that I wrote about Ancient Greek (mostly grammar-related).</p>
