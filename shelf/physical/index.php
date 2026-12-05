@@ -30,33 +30,33 @@ $page_type = "article";
 <div class="row catalogue">
   <div class="column">
     <h2>Textbooks</h2>
-    <h3><a href="hq.php" class="menu">Hansen & Quinn’s <i>Greek, An Intensive Course</i></a></h3>
-    <p>Information on one of the most (in)famous book for learning Attic Greek.</p>
+    <div class="entry"><h3><a href="hq.php" class="menu">Hansen & Quinn’s <i>Greek, An Intensive Course</i></a></h3>
+    <p>Information on one of the most (in)famous book for learning Attic Greek.</p></div>
 
-    <h3><a href="readinggreek.php" class="menu">JACT’s <i>Reading Greek</i></a></h3>
-    <p>Some information regarding my main book for studying the language — with some comments regarding Hansen and Quinn.</p>
+    <div class="entry"><h3><a href="readinggreek.php" class="menu">JACT’s <i>Reading Greek</i></a></h3>
+    <p>Some information regarding my main book for studying the language — with some comments regarding Hansen and Quinn.</p></div>
 
-    <h3><a href="germanbook.php" class="menu">Random German book found at the library</a></h3>
-    <p>Some information regarding a book I found at the library simply titled <q>Die griechische Sprache</q></p>
+    <div class="entry"><h3><a href="germanbook.php" class="menu">Random German book found at the library</a></h3>
+    <p>Some information regarding a book I found at the library simply titled <q>Die griechische Sprache</q></p></div>
   </div>
 
   <div class="column">
     <h2>Prose / poetry books (stuff to read)</h2>
 
-    <h3><a href="itathenaze.php" class="menu">Italian Athenaze</a></h3>
-    <p>Some information about the Italian Athenaze.</p>
+    <div class="entry"><h3><a href="itathenaze.php" class="menu">Italian Athenaze</a></h3>
+    <p>Some information about the Italian Athenaze.</p></div>
 
-    <h3><a href="novumtestamentum.php" class="menu">Nestle-Aland Novum Testamentum Graece</a></h3>
-    <p>The New Testament in its original language — Koine Greek.</p>
+    <div class="entry"><h3><a href="novumtestamentum.php" class="menu">Nestle-Aland Novum Testamentum Graece</a></h3>
+    <p>The New Testament in its original language — Koine Greek.</p></div>
 
-    <h3><a href="readersedition.php" class="menu">The Greek New Testament. A Reader’s Edition</a></h3>
-    <p>A reader’s edition of the Greek New Testament; perfect for (lower-)intermediate students.</p>
+    <div class="entry"><h3><a href="readersedition.php" class="menu">The Greek New Testament. A Reader’s Edition</a></h3>
+    <p>A reader’s edition of the Greek New Testament; perfect for (lower-)intermediate students.</p></div>
 
-    <h3><a href="readerseditionot.php" class="menu">Septuaginta: A Reader’s Edition</a></h3>
-    <p>A readers’s edition of the Greek Old Testament (Septuaginta); one of my favourites.</p>
+    <div class="entry"><h3><a href="readerseditionot.php" class="menu">Septuaginta: A Reader’s Edition</a></h3>
+    <p>A readers’s edition of the Greek Old Testament (Septuaginta); one of my favourites.</p></div>
 
-    <h3><a href="vaticanusbible.php" class="menu">The Vaticanus Bible</a></h3>
-    <p>A pseudo-facsimile of (one) the oldest copies of the Bible — in a more modern format.</p>
+    <div class="entry"><h3><a href="vaticanusbible.php" class="menu">The Vaticanus Bible</a></h3>
+    <p>A pseudo-facsimile of (one) the oldest copies of the Bible — in a more modern format.</p></div>
   </div>
 
   <div class="column">

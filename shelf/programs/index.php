@@ -31,8 +31,8 @@ $page_type = "article";
 <div class="row catalogue">
   <div class="column">
     <h2>Reading</h2>
-    <h3><a href="#" class="denied">Attikos</a></h3>
-    <p>A great little program for iOS and M1 Macs that allows you to read a variety of Ancient Greek texts.</p>
+    <div class="entry"><h3><a href="#" class="denied">Attikos</a></h3>
+    <p>A great little program for iOS and M1 Macs that allows you to read a variety of Ancient Greek texts.</p></div>
   </div>
 
   <div class="column">

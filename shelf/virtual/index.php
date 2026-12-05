@@ -35,14 +35,14 @@ $page_type = "article";
 
   <div class="column">
     <h2>Prose / poetry books (stuff to read)</h2>
-    <h3><a class="menu" href="histories.php">Herodotus’ Histories</a></h3>
-    <p>A book written in the Ionic dialect of Greek recording the traditions and histories of cultures known to the Greeks such as the Persians.</p>
+    <div class="entry"><h3><a class="menu" href="histories.php">Herodotus’ Histories</a></h3>
+    <p>A book written in the Ionic dialect of Greek recording the traditions and histories of cultures known to the Greeks such as the Persians.</p></div>
   </div>
 
   <div class="column">
     <h2>Others</h2>
-    <h3><a class="menu" href="sprechensie.php">Sprechen Sie Attisch?</a></h3>
-    <p>This book written in German at the beginning of the 20th century aims at providing the reader with a set of vernacular phrases.</p>
+    <div class="entry"><h3><a class="menu" href="sprechensie.php">Sprechen Sie Attisch?</a></h3>
+    <p>This book written in German at the beginning of the 20th century aims at providing the reader with a set of vernacular phrases.</p></div>
   </div>
 </div>
 </body>
