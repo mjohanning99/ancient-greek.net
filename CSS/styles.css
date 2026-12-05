@@ -1092,6 +1092,28 @@ p.blocktext:first-of-type::first-letter {
   }
 }
 
+/* a lone section on a page spans the full width and centres,
+   like the "Read the book" block on the book pages */
+.shelf-stack > .shelf-section:only-child {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.shelf-stack > .shelf-section:only-child .shelfline {
+  display: none;
+}
+
+.shelf-stack > .shelf-section:only-child .stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  justify-content: center;
+}
+
+.shelf-stack > .shelf-section:only-child .spine-entry {
+  max-width: 360px;
+}
+
 .stack {
   display: grid;
   grid-template-columns: 1fr;
