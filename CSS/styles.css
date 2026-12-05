@@ -617,20 +617,27 @@ div.desc {
   clear: both;
 }
 
-/* Page header: title block left, framed plate right, double rule closes it.
-   Pages without an image drop the figure and keep a single text column. */
+/* Page header: title block left, framed plate right. A short centred
+   flourish closes the title block; a full-width rule here would stack a
+   third band under the masthead rule on pages that carry the separator. */
 .heading-greek {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 2.5rem;
   align-items: center;
   margin: 2.2rem 0 2.5rem;
-  padding-bottom: 1.8rem;
-  border-bottom: 3px double var(--rule);
 }
 
 .heading-greek:not(:has(figure)) {
   grid-template-columns: 1fr;
+}
+
+.heading-greek .hg-text::after {
+  content: "";
+  display: block;
+  width: 5rem;
+  border-top: 3px double var(--rule);
+  margin: 1.1rem auto 0;
 }
 
 .heading-greek h1 {
