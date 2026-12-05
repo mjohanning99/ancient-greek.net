@@ -1098,48 +1098,6 @@ p.blocktext:first-of-type::first-letter {
   margin-top: 0.35em;
 }
 
-/* Shelf pages: catalogue-style stacked sections instead of tight columns */
-.row.catalogue {
-  display: block;
-}
-
-.row.catalogue .column {
-  float: none;
-  width: auto;
-  padding: 0;
-  text-align: left;
-  max-width: 46rem;
-  margin: 0 0 2.75rem;
-}
-
-.row.catalogue .column h2 {
-  margin-top: 0;
-}
-
-/* entries separated by dotted gold rules, like a shelf list */
-.row.catalogue .column h3 {
-  margin: 1.5rem 0 0.3rem;
-  padding-top: 1.1rem;
-  border-top: 1px dotted var(--colour3);
-}
-
-.row.catalogue .column h3:first-of-type {
-  margin-top: 0.75rem;
-  padding-top: 0;
-  border-top: 0;
-}
-
-.row.catalogue .column p {
-  margin: 0.3rem 0 0;
-  max-width: 62ch;
-  color: var(--muted);
-}
-
-/* hide a section heading while it has no entries */
-.row.catalogue .column:not(:has(h3)) {
-  display: none;
-}
-
 /* Responsive: single column earlier and cleaner */
 @media only screen and (max-width: 768px) {
   body {

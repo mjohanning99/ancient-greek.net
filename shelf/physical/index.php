@@ -27,7 +27,7 @@ $page_type = "article";
   <p class="blocktext">Welcome to my shelf. This page contains some information regarding the various books that I physically own that have something to do with either <i>learning</i> or <i>reading</i> this fascinating language. As my collection, inevitably, grows, this page will be updated; and I therefore recommend you come back here every so often if you wish to receive some information regarding some resources for learning and reading this language.</p>
 </div>
 
-<div class="row catalogue">
+<div class="row">
   <div class="column">
     <h2>Textbooks</h2>
     <h3><a href="hq.php" class="menu">Hansen & Quinn’s <i>Greek, An Intensive Course</i></a></h3>

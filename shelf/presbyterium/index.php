@@ -30,7 +30,7 @@ $page_type = "article";
   <p><b>Size warning</b>: Due to my liberal usage of imagery in these articles, please note that they may use up a larger amount of bandwidth than what you are used to on this website. This is particularly true if you are using an older browser that does not support the .webp image format; be advised if you are using a slow connection.</p>
 </div>
 
-<div class="row catalogue">
+<div class="row">
   <div class="column">
     <h2>20<sup>th</sup> century</h2>
   </div>
