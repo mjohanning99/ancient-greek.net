@@ -934,8 +934,17 @@ ul.header {
 nav.breadcrumb {
   font-size: 0.8em;
   color: var(--muted);
-  margin-top: -0.5rem;
+  border-top: 1px solid var(--colour3);
+  margin-top: 0.5rem;
+  padding-top: 0.4rem;
   padding-bottom: 0.25rem;
+}
+
+@media only screen and (max-width: 600px) {
+  nav.breadcrumb {
+    font-size: 0.75em;
+    line-height: 1.7;
+  }
 }
 
 nav.breadcrumb a {
