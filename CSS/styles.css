@@ -591,7 +591,9 @@ div.desc {
 }
 
 .gallery-row .desc {
-  margin-top: auto;
+  flex: 1;
+  display: flex;
+  align-items: center;
 }
 
 @media only screen and (max-width: 900px) {
