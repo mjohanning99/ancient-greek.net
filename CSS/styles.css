@@ -973,6 +973,14 @@ li.header {
   text-decoration: underline;
 }
 
+/* Current section: same double underline the headings use */
+.header li a[aria-current="page"] {
+  color: var(--colour2);
+  text-decoration: underline;
+  text-decoration-style: double;
+  text-underline-offset: 4px;
+}
+
 /* Footer */
 footer {
   margin-top: 3rem;

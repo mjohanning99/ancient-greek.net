@@ -1,10 +1,26 @@
+<?php
+// Mark the nav entry of the current top-level section as active.
+$nav_current = '';
+$req_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if ($req_path === '/' || $req_path === '/index.php') $nav_current = 'agora';
+elseif (str_starts_with($req_path, '/contact')) $nav_current = 'contact';
+elseif (str_starts_with($req_path, '/about')) $nav_current = 'about';
+elseif (str_starts_with($req_path, '/updates')) $nav_current = 'updates';
+elseif (str_starts_with($req_path, '/projects')) $nav_current = 'projects';
+
+$nav_links = [
+  ['href' => '/index.php', 'label' => 'Agora', 'key' => 'agora'],
+  ['href' => '/contact.php', 'label' => 'Contact', 'key' => 'contact'],
+  ['href' => '/about.php', 'label' => 'About', 'key' => 'about'],
+  ['href' => '/updates/updates.php', 'label' => 'Updates', 'key' => 'updates'],
+  ['href' => '/projects.php', 'label' => 'Current projects', 'key' => 'projects'],
+];
+?>
 <nav aria-label="Main navigation">
 <ul class="header">
-  <li class="header"><a href="/index.php">Agora</a></li>
-  <li class="header"><a href="/contact.php">Contact</a></li>
-  <li class="header"><a href="/about.php">About</a></li>
-  <li class="header"><a href="/updates/updates.php">Updates</a></li>
-  <li class="header"><a href="/projects.php">Current projects</a></li>
+<?php foreach ($nav_links as $nav_link): ?>
+  <li class="header"><a href="<?php echo $nav_link['href']; ?>"<?php if ($nav_current === $nav_link['key']) echo ' aria-current="page"'; ?>><?php echo $nav_link['label']; ?></a></li>
+<?php endforeach; ?>
 </ul>
 </nav>
 <?php
