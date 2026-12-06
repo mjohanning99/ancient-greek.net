@@ -59,6 +59,15 @@ $page_type = "article";
 </div>
 
 <div class="article">
+  <h2>December 6, 2026 – A full redesign</h2>
+  <p>Hello everyone! It has been a while since my last update, and a great deal has happened behind the scenes: this website has received a full redesign. The new look is built around Nachtzug Antiqua, a beautiful antiqua typeface which renders both Greek and Latin text — including polytonic diacritics — properly, with drop caps set in Nachtzug Initialen. The palette is calmer and lighter, the navigation has been given a new masthead with hand-drawn icons, and every page now opens with a proper editorial header and a breadcrumb so you always know where you are.</p>
+
+  <p>The structure has seen work as well. My journal writings now live in their own hub, the <a href="/journal/">Histologion</a>, which collects the older entries from 2020 to 2022 along with my articles on Greek in general and Christianity. The book pages have been reorganised too: books now appear as spines on the shelves, and each book page carries a “Read the book” section with links to the individual texts.</p>
+
+  <p>Under the hood, the site has been cleaned up as well. The fonts are now served from this website instead of a third party, the sitemap and structured data have been refreshed, page titles and descriptions have been improved, and accessibility has been given attention — visible focus states, proper landmarks and image descriptions among other things. I hope the website now feels both more readable and more robust. As always, I am curious to hear what you think, so feel free to <a href="/contact.php">get in touch</a>!</p>
+</div>
+
+<div class="article">
   <h2>October 25, 2024 – Small updates</h2>
   <p>This website has been moved to a new host and is also now hosted at my own home as a backup. Additionally, the privacy policy has been adjusted to reflect the fact that we no longer use <i>Plausible</i> for analytics and the website should no longer make requests to analytics.ancient-greek.net. Additionally, some information regarding one Cloudflare cookie has been added, as well as some information regarding this website’s usage of the Cloudflare proxy and how that affects IP privacy.</p>
 
