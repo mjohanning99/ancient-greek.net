@@ -64,7 +64,7 @@ $page_type = "article";
 
   <p>The structure has seen work as well. My journal writings now live in their own hub, the <a href="/journal/">Histologion</a>, which collects the older entries from 2020 to 2022 along with my articles on Greek in general and Christianity. The book pages have been reorganised too: books now appear as spines on the shelves, and each book page carries a “Read the book” section with links to the individual texts.</p>
 
-  <p>Under the hood, the site has been cleaned up as well. The fonts are now served from this website instead of a third party, the sitemap and structured data have been refreshed, page titles and descriptions have been improved, and accessibility has been given attention — visible focus states, proper landmarks and image descriptions among other things. I hope the website now feels both more readable and more robust. As always, I am curious to hear what you think, so feel free to <a href="/contact.php">get in touch</a>!</p>
+  <p>Under the hood, the site has been cleaned up as well. The new typefaces are served as lightweight woff2 files directly from this website, the sitemap and structured data have been refreshed, page titles and descriptions have been improved, and accessibility has been given attention — visible focus states, labelled navigation and image descriptions among other things. I hope the website now feels both more readable and more robust. As always, I am curious to hear what you think, so feel free to <a href="/contact.php">get in touch</a>!</p>
 </div>
 
 <div class="article">
