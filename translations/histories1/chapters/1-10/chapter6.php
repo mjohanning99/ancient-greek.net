@@ -1,6 +1,6 @@
 <?php
-$page_title = "Herodotus’ Histories, Book 1 — Chapter 6 — ancient-greek.net";
-$page_description = "We are introduced to Croesus, King of Lydia, and given a short account of the things he did.";
+$page_title = "Herodotus, Histories 1.6 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Histories 1.6 in Greek, with my translation: We are introduced to Croesus, King of Lydia, and given a short account of the things he did.";
 $page_canonical = "/translations/histories1/chapters/1-10/chapter6.php";
 $page_image = "/media/imgs/herodold.webp";
 $page_type = "article";

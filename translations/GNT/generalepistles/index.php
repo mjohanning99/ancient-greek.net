@@ -1,5 +1,5 @@
 <?php
-$page_title = "The General Epistles — Translation and Transliteration — ancient-greek.net";
+$page_title = "The General Epistles in Greek — Translation and Transliteration — ancient-greek.net";
 $page_description = "My translation and transliteration of the General Epistles of the New Testament — beginning, in time, with the First Epistle of John.";
 $page_canonical = "/translations/GNT/generalepistles/";
 $page_image = "/media/imgs/StJerome.webp";

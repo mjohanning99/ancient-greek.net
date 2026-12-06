@@ -1,6 +1,6 @@
 <?php
-$page_title = "Herodotus’ Histories, Book 1 — Chapter 10 — ancient-greek.net";
-$page_description = "Gyges goes through with his master’s plan — but the queen has rather better eyesight than they had hoped.";
+$page_title = "Herodotus, Histories 1.10 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Histories 1.10 in Greek, with my translation: Gyges goes through with his master’s plan — but the queen has rather better eyesight than they had hoped.";
 $page_canonical = "/translations/histories1/chapters/1-10/chapter10.php";
 $page_image = "/media/imgs/herodold.webp";
 $page_type = "article";

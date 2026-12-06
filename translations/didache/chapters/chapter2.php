@@ -1,6 +1,6 @@
 <?php
-$page_title = "Didache Translation — Chapter 2 — ancient-greek.net";
-$page_description = "The second part of the Didache, which bears a strong resemblance to the Ten Commandments — though far greater in number.";
+$page_title = "Didache 2 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Didache 2 in Greek, with transliteration and my translation: commandments much like the Ten Commandments — though far greater in number.";
 $page_canonical = "/translations/didache/chapters/chapter2.php";
 $page_image = "/media/imgs/StJerome.webp";
 $page_type = "article";

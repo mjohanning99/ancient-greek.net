@@ -1,6 +1,6 @@
 <?php
-$page_title = "Herodotus’ Histories, Book 1 — Chapter 9 — ancient-greek.net";
-$page_description = "Gyges fears the consequences of Candaules’ mad proposition, but the king assures him that nothing will go wrong.";
+$page_title = "Herodotus, Histories 1.9 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Histories 1.9 in Greek, with my translation: Gyges fears the consequences of Candaules’ mad proposition, but the king assures him that nothing will go wrong.";
 $page_canonical = "/translations/histories1/chapters/1-10/chapter9.php";
 $page_image = "/media/imgs/herodold.webp";
 $page_type = "article";

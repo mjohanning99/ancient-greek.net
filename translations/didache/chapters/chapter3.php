@@ -1,6 +1,6 @@
 <?php
-$page_title = "Didache Translation — Chapter 3 — ancient-greek.net";
-$page_description = "The third part of the Didache — a difficult one to translate, owing to its large amount of often very unusual vocabulary.";
+$page_title = "Didache 3 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Didache 3 in Greek, with transliteration and my translation: a difficult chapter, owing to its many, often very unusual words.";
 $page_canonical = "/translations/didache/chapters/chapter3.php";
 $page_image = "/media/imgs/StJerome.webp";
 $page_type = "article";

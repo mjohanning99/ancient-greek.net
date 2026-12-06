@@ -1,6 +1,6 @@
 <?php
-$page_title = "Herodotus’ Histories, Book 1 — Chapter 8 — ancient-greek.net";
-$page_description = "Candaules, believing his wife the most beautiful of all women, wishes his bodyguard Gyges to see her naked.";
+$page_title = "Herodotus, Histories 1.8 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Histories 1.8 in Greek, with my translation: Candaules, believing his wife the most beautiful of all women, wishes his bodyguard Gyges to see her naked.";
 $page_canonical = "/translations/histories1/chapters/1-10/chapter8.php";
 $page_image = "/media/imgs/herodold.webp";
 $page_type = "article";

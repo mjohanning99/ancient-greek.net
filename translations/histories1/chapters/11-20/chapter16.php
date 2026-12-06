@@ -1,6 +1,6 @@
 <?php
-$page_title = "Herodotus’ Histories, Book 1 — Chapter 16 — ancient-greek.net";
-$page_description = "The reigns of Sadyattes and Alyattes, who fought the Medes, drove the Cimmerians out of Asia and took Smyrna.";
+$page_title = "Herodotus, Histories 1.16 — Greek Text and Translation — ancient-greek.net";
+$page_description = "Histories 1.16 in Greek, with my translation: The reigns of Sadyattes and Alyattes, who fought the Medes, drove the Cimmerians out of Asia and took Smyrna.";
 $page_canonical = "/translations/histories1/chapters/11-20/chapter16.php";
 $page_image = "/media/imgs/herodold.webp";
 $page_type = "article";

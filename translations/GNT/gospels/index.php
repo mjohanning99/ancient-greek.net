@@ -1,5 +1,5 @@
 <?php
-$page_title = "The Gospels — Translation and Transliteration — ancient-greek.net";
+$page_title = "The Gospels in Greek — Translation and Transliteration — ancient-greek.net";
 $page_description = "My translation and transliteration of the Gospels from the original Greek — beginning with the Gospel of John.";
 $page_canonical = "/translations/GNT/gospels/";
 $page_image = "/media/books/gospelofjohn/images/tannerjesuswater.webp";

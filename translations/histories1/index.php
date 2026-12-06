@@ -1,5 +1,5 @@
 <?php
-$page_title = "Herodotus’ Histories — A translation — ancient-greek.net";
+$page_title = "Herodotus’ Histories, Book 1, in Greek — A Translation — ancient-greek.net";
 $page_description = "My translation of the first book of Herodotus’ Histories, chapter by chapter, with the original Ionic Greek and a transliteration.";
 $page_canonical = "/translations/histories1/";
 $page_image = "/media/imgs/herodold.webp";

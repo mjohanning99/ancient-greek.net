@@ -1,6 +1,6 @@
 <?php
-$page_title = "Revelation of John — Translation and Transliteration — ancient-greek.net";
-$page_description = "A modern translation and transliteration of the most suspenseful book of the New Testament: the Revelation of John, complete and illustrated.";
+$page_title = "Revelation of John in Greek — Translation and Transliteration — ancient-greek.net";
+$page_description = "The Revelation (Apocalypse) of John in the original Greek, with a transliteration and my modern, illustrated translation — all 22 chapters.";
 $page_canonical = "/translations/GNT/apocalypse/";
 $page_image = "/media/imgs/coverrevelation.webp";
 $page_type = "article";
