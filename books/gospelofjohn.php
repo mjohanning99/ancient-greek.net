@@ -49,7 +49,7 @@ $page_item_name = "The Gospel of John — A Modern Translation";
   <h2>Read the book</h2>
   <div class="stack">
       <div class="spine-entry">
-        <a class="spine bg-prose" href="/translations/GNT/gospels/john/index.php">Read online</a>
+        <a class="spine bg-prose" href="/translations/GNT/gospels/john/">Read online</a>
         <p>Read the HTML version of the book online for free.</p>
       </div>
       <div class="spine-entry">

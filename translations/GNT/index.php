@@ -37,11 +37,11 @@ $page_type = "article";
 <div class="column-center">
     <h2>Books of the NT</h2>
     <div class="chapter">
-  <h3><a class="menu" href="gospels/index.php">Gospels</a></h3>
+  <h3><a class="menu" href="gospels/">Gospels</a></h3>
   <h3><a class="denied">Acts</a></h3>
-  <h3><a class="menu" href="generalepistles/index.php">General Epistles</a></h3>
+  <h3><a class="menu" href="generalepistles/">General Epistles</a></h3>
   <h3><a class="denied">Pauline Epistles</a></h3>
-  <h3><a class="menu" href="apocalypse/index.php">Apocalypse</a></h3>
+  <h3><a class="menu" href="apocalypse/">Apocalypse</a></h3>
 </div>
 </div>
 

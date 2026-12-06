@@ -119,7 +119,7 @@ $page_type = "article";
   <h3 id="navigation">Navigation</h3>
   <p>Navigating the website should be a simple matter. The three buttons at the top take you to either the Agora and the Contact or About pages. The Agora serves as this site’s <q>menu</q> or <q>hub</q> and it is whither you should return if you wish to enter a different part of the site than the one you are currently dwelling within. The Agora’s pages are grouped into categories, which each have their own heading with two underlines. Below aforesaid headings, you find links to the different pages you can navigate to with a short description about what you might find therein underneath them.</p>
 
-  <p>When entering a new region of the site — such as the <a href="shelf/physical/index.php">Physical Shelf</a> — a new menu item will appear beneath the three mentioned above; you can then click the new menu item to return to the index of the region.</p>
+  <p>When entering a new region of the site — such as the <a href="shelf/physical/">Physical Shelf</a> — a new menu item will appear beneath the three mentioned above; you can then click the new menu item to return to the index of the region.</p>
 
   <h3 id="offline">Offline version and backup</h3>
   <p>Should something happen to my server or my domain, I am keeping a copy of my website in a GitHub repository. I do not update the repository every time I change something on my website and, instead, update it whenever I feel like it.</p>

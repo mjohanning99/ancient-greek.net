@@ -43,7 +43,7 @@ $page_type = "article";
       </div>
       <div class="chapter">
         <h3><a class="denied">Gospel of Luke</a></h3>
-        <h3><a class="menu" href="john/index.php">Gospel of John</a></h3>
+        <h3><a class="menu" href="john/">Gospel of John</a></h3>
       </div>
     </div>
 </div>

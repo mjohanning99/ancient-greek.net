@@ -27,7 +27,7 @@ $page_type = "article";
 
 
 <div class="article">
-  <p class="blocktext">I bid you welcome! You have reached the Agora of ancient-greek.net, a small (but growing) corner of the Web; and I hope you enjoy your stay! The Agora is the hub of the page, from where you can begin your journey into the various topics; you can return here any time via the <a href="/index.php">Agora</a> in the menu above. You can also find us on <a href="https://www.youtube.com/channel/UCpU3eASmyKybJWnzhC1xJvA">YouTube</a>.</p>
+  <p class="blocktext">I bid you welcome! You have reached the Agora of ancient-greek.net, a small (but growing) corner of the Web; and I hope you enjoy your stay! The Agora is the hub of the page, from where you can begin your journey into the various topics; you can return here any time via the <a href="/">Agora</a> in the menu above. You can also find us on <a href="https://www.youtube.com/channel/UCpU3eASmyKybJWnzhC1xJvA">YouTube</a>.</p>
 
   <p>This website — as its name may have already made you realise — contains countless pages regarding the Ancient Greek language and country; we even have 🎧 <a href="audio.php">free audio books!</a> <br>The site is not, however, entirely focussed on the Classical Period of Greece (a period spanning roughly 200 years between the fifth and fourth centuries BC), but rather anything Greek-related spanning from the Classical Period up until the Byzantine. <br>The website’s main focus is the Ancient Greek language, however, and the majority of the information you find here will be about the language. For a more detailed overview, I would highly recommend you visit the <a href="about.php">About page</a>.</p>
 </div>
@@ -64,19 +64,19 @@ $page_type = "article";
     <h2>My shelf</h2>
     <div class="stack">
       <div class="spine-entry">
-        <a class="spine bg-prose" href="shelf/physical/index.php">My physical shelf</a>
+        <a class="spine bg-prose" href="shelf/physical/">My physical shelf</a>
         <p>On here you will find information regarding the books I physically own.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-prose" href="shelf/virtual/index.php">My virtual shelf</a>
+        <a class="spine bg-prose" href="shelf/virtual/">My virtual shelf</a>
         <p>On here you will find information regarding the books I own only <i>virtually</i>.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-prose" href="shelf/presbyterium/index.php">The Presbyterium</a>
+        <a class="spine bg-prose" href="shelf/presbyterium/">The Presbyterium</a>
         <p>The Presbyterium (<q>The Council of Elders</q>) contains information about old and ancient books that I own.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine denied bg-prose" href="shelf/programs/index.php">Programs and Apps</a>
+        <a class="spine denied bg-prose" href="shelf/programs/">Programs and Apps</a>
         <p>This page contains information about useful programs or apps that I use that aid me in my learning of Ancient Greek. (WIP)</p>
       </div>
     </div>
@@ -86,11 +86,11 @@ $page_type = "article";
     <h2>Articles, blogs etc.</h2>
     <div class="stack">
       <div class="spine-entry">
-        <a class="spine bg-others" href="journal/index.php">Histologion</a>
+        <a class="spine bg-others" href="journal/">Histologion</a>
         <p>My journal (or blog) written entirely in Ancient Greek, with yearly archives of my musings and articles.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-others" href="documents/index.php">Documents about the language</a>
+        <a class="spine bg-others" href="documents/">Documents about the language</a>
         <p>On the following page you will be presented with a couple of documents that I wrote about Ancient Greek (mostly grammar-related).</p>
       </div>
     </div>
@@ -100,7 +100,7 @@ $page_type = "article";
     <h2>Greek general</h2>
     <div class="stack">
       <div class="spine-entry">
-        <a class="spine bg-prose" href="greekgeneral/index.php">General information about Greek</a>
+        <a class="spine bg-prose" href="greekgeneral/">General information about Greek</a>
         <p>This page contains general information on the Greek language, such as tips on how to study it, pronunciation guides and more.</p>
       </div>
       <div class="spine-entry">
@@ -144,15 +144,15 @@ $page_type = "article";
         <p>Do you want to listen to spoken Ancient Greek? Then this is where you should look! Download free audio books.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-others" href="texts/index.php">Letters</a>
+        <a class="spine bg-others" href="texts/">Letters</a>
         <p>This page contains various <q>letters</q> I have written in the language.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-others" href="translations/index.php">Translations</a>
+        <a class="spine bg-others" href="translations/">Translations</a>
         <p>My attempts at translating various Ancient Greek texts.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-others" href="vocab/index.php">Vocabulary</a>
+        <a class="spine bg-others" href="vocab/">Vocabulary</a>
         <p>This page contains vocabulary of various texts as plain <i>.txt</i> files.</p>
       </div>
     </div>

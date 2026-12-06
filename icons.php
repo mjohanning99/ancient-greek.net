@@ -1,4 +1,5 @@
 <?php
+if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) { http_response_code(404); exit; } // an include, not a page
 // Nav icons from Iconoir (regular, 24x24, MIT licence, https://iconoir.com),
 // inlined as stroke paths so they pick up the link colour via currentColor.
 function ag_icon($name) {

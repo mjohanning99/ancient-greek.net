@@ -37,15 +37,15 @@ $page_type = "article";
     <h2>Texts</h2>
     <div class="stack">
       <div class="spine-entry">
-        <a class="spine bg-others" href="didache/index.php">The Didache — Διδαχή</a>
+        <a class="spine bg-others" href="didache/">The Didache — Διδαχή</a>
         <p>An early Christian treatise.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-prose" href="histories1/index.php">Herodotus’ Histories — Ἱστορίαι Ἡροδότου (Book I)</a>
+        <a class="spine bg-prose" href="histories1/">Herodotus’ Histories — Ἱστορίαι Ἡροδότου (Book I)</a>
         <p>A work written by the <i>Father of History</i> detailing, amongst other things, the Greco-Persian Wars.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-textbooks" href="GNT/index.php">The Greek New Testament</a>
+        <a class="spine bg-textbooks" href="GNT/">The Greek New Testament</a>
         <p>One of the holy books of Christianity in its original language.</p>
       </div>
     </div>

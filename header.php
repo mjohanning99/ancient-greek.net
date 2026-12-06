@@ -1,4 +1,5 @@
 <?php
+if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) { http_response_code(404); exit; } // an include, not a page
 // Mark the nav entry of the current top-level section as active.
 $nav_current = '';
 $req_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
@@ -11,7 +12,7 @@ elseif (str_starts_with($req_path, '/projects')) $nav_current = 'projects';
 // Line-art nav icons from the shared Iconoir set (icons.php).
 require_once __DIR__ . '/icons.php';
 $nav_links = [
-  ['href' => '/index.php', 'label' => 'Agora', 'key' => 'agora', 'icon' => ag_icon('shop')],
+  ['href' => '/', 'label' => 'Agora', 'key' => 'agora', 'icon' => ag_icon('shop')],
   ['href' => '/contact.php', 'label' => 'Contact', 'key' => 'contact', 'icon' => ag_icon('mail')],
   ['href' => '/about.php', 'label' => 'About', 'key' => 'about', 'icon' => ag_icon('info-circle')],
   ['href' => '/updates/updates.php', 'label' => 'Updates', 'key' => 'updates', 'icon' => ag_icon('clock-rotate-right')],
@@ -20,7 +21,7 @@ $nav_links = [
 ?>
 <header class="masthead">
 <div class="brand">
-<a class="wordmark" href="/index.php">ancient-greek.net</a>
+<a class="wordmark" href="/">ancient-greek.net</a>
 <p class="motto" lang="grc">ΕΛΛΗΝΙΖΩΜΕΝ, Ω ΦΙΛΕ ΜΟΥ</p>
 </div>
 <nav aria-label="Main navigation">
@@ -76,13 +77,13 @@ foreach ($crumb_segs as $crumb_seg) {
   }
 }
 if ($has_crumb) {
-  echo '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/index.php">Agora</a>';
+  echo '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Agora</a>';
   $crumb_url = '';
   foreach ($crumb_trail as $crumb_seg) {
     $crumb_url .= '/' . $crumb_seg;
     $crumb_link = file_exists($_SERVER['DOCUMENT_ROOT'] . $crumb_url . '/index.php');
     echo ' <span class="sep">›</span> ';
-    if ($crumb_link) echo '<a href="' . $crumb_url . '/index.php">';
+    if ($crumb_link) echo '<a href="' . $crumb_url . '/">';
     echo htmlspecialchars($crumb_label($crumb_seg));
     if ($crumb_link) echo '</a>';
   }

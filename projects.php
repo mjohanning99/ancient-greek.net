@@ -52,17 +52,17 @@ $page_type = "article";
       <h2>Current projects</h2>
       <ul style="padding: 0px;">
         <li>Reading the <a href="/shelf/physical/readersedition.php">New Testament</a> (January 2021)</li>
-        <li>Translating <a href="/translations/histories1/index.php">Herodotus’ Histories</a> (April 2021)</li>
+        <li>Translating <a href="/translations/histories1/">Herodotus’ Histories</a> (April 2021)</li>
         <li>Reading the <a href="/shelf/physical/readerseditionot.php">Septuaginta</a> (May 2021)</li>
-        <li>Translating <a href="/translations/GNT/gospels/john/index.php">The Gospel of John</a> (August 2021)</li>
-        <li>Translating <a href="/translations/GNT/generalepistles/index.php">The Epistles of John</a> (August 2021)</li>
+        <li>Translating <a href="/translations/GNT/gospels/john/">The Gospel of John</a> (August 2021)</li>
+        <li>Translating <a href="/translations/GNT/generalepistles/">The Epistles of John</a> (August 2021)</li>
         <li>Recording <a href="/audio.php">audio books</a> for various texts (May 2022)</li>
       </ul>
     </div>
     <div class="column-2">
       <h2>Finished projects</h2>
       <ul style="padding: 0px;">
-        <li>Translating the <a href="/translations/GNT/apocalypse/index.php">Apocalypse of John</a> (May-August 2021)</li>
+        <li>Translating the <a href="/translations/GNT/apocalypse/">Apocalypse of John</a> (May-August 2021)</li>
       </ul>
     </div>
   </div>
