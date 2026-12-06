@@ -25,6 +25,28 @@ function ag_icon($name) {
       '<path d="M12 6L12 12L18 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .
         '<path d="M21.8883 10.5C21.1645 5.68874 17.013 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C16.1006 22 19.6248 19.5318 21.1679 16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .
         '<path d="M17 16H21.4C21.7314 16 22 16.2686 22 16.6V21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>',
+    // The four glyphs below are drawn in the same 24x24, 1.5-stroke style
+    // but are not part of the Iconoir set: homepage door cards.
+    // open book: door "Translations"
+    'book-open' =>
+      '<path d="M12 6.5C10.5 5 8 4.5 4 4.5V18.5C8 18.5 10.5 19 12 20.5C13.5 19 16 18.5 20 18.5V4.5C16 4.5 13.5 5 12 6.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .
+        '<path d="M12 6.5V20.5" stroke="currentColor" stroke-linecap="round"/>',
+    // books standing on a shelf: door "My physical shelf"
+    'books' =>
+      '<path d="M4 20H20" stroke="currentColor" stroke-linecap="round"/>' .
+        '<path d="M6 20V6H9.5V20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .
+        '<path d="M11.5 20V6H15V20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .
+        '<path d="M17 20V9H20V20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>',
+    // cloud: door "My virtual shelf"
+    'cloud' =>
+      '<path d="M6.5 18.5a4.5 4.5 0 0 1-.42-8.98 6 6 0 0 1 11.7-1.02A4.5 4.5 0 0 1 17.5 18.5h-11Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>',
+    // Greek temple columns: door "The Presbyterium"
+    'columns' =>
+      '<path d="M3.5 8.5L12 3.5L20.5 8.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .
+        '<path d="M7 8.5V18.5" stroke="currentColor" stroke-linecap="round"/>' .
+        '<path d="M12 8.5V18.5" stroke="currentColor" stroke-linecap="round"/>' .
+        '<path d="M17 8.5V18.5" stroke="currentColor" stroke-linecap="round"/>' .
+        '<path d="M4.5 18.5H19.5" stroke="currentColor" stroke-linecap="round"/>',
     // crossed wrench and screwdriver: nav "Current projects"
     'tools' =>
       '<path d="M10.0503 10.6066L2.97923 17.6777C2.19818 18.4587 2.19818 19.7251 2.97923 20.5061V20.5061C3.76027 21.2872 5.0266 21.2872 5.80765 20.5061L12.8787 13.4351" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>' .

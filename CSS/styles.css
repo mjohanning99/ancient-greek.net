@@ -1259,6 +1259,74 @@ p.blocktext:first-of-type::first-letter {
   font-size: 0.95em;
 }
 
+/* Homepage door cards: the six main destinations as bookplate frames.
+   The whole card is the link; font-variant is reset because the site-wide
+   a rule puts links in small caps. */
+.doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+a.door {
+  display: block;
+  border: 1px solid var(--rule);
+  outline: 1px solid var(--rule);
+  outline-offset: 3px;
+  padding: 0.75rem 0.9rem;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  font-variant: normal;
+  transition: border-color var(--transition), outline-color var(--transition), transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+a.door:hover {
+  border-color: var(--colour5);
+  outline-color: var(--colour5);
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* the double-rule frame doubles as the focus ring */
+a.door:focus-visible {
+  outline: 2px solid var(--colour2);
+  outline-offset: 3px;
+}
+
+a.door .ag-icon {
+  display: block;
+  margin: 0 auto;
+  width: 22px;
+  height: 22px;
+  color: var(--colour5);
+}
+
+a.door .door-title {
+  display: block;
+  margin-top: 0.4rem;
+  font-family: 'Nachtzug Antiqua', serif;
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  font-variant: small-caps;
+  color: var(--colour2);
+  transition: color var(--transition);
+}
+
+a.door:hover .door-title {
+  color: var(--colour5);
+}
+
+a.door p {
+  margin: 0.45rem 0 0;
+  font-size: 0.82rem;
+  font-style: italic;
+  font-variant: normal;
+  color: color-mix(in srgb, var(--muted) 50%, var(--fg) 50%);
+}
+
 /* Chapter / book indexes: chips that echo the book-spine look.
    float/width unset: the old float:left layout must not leak into the grid. */
 .chapter {

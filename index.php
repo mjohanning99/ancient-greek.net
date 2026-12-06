@@ -32,84 +32,45 @@ $page_type = "article";
   <p>This website — as its name may have already made you realise — contains countless pages regarding the Ancient Greek language and country; we even have 🎧 <a href="audio.php">free audio books!</a> <br>The site is not, however, entirely focussed on the Classical Period of Greece (a period spanning roughly 200 years between the fifth and fourth centuries BC), but rather anything Greek-related spanning from the Classical Period up until the Byzantine. <br>The website’s main focus is the Ancient Greek language, however, and the majority of the information you find here will be about the language. For a more detailed overview, I would highly recommend you visit the <a href="about.php">About page</a>.</p>
 </div>
 
+<div class="doors">
+  <a class="door" href="greekgeneral/">
+    <?php echo ag_icon('info-circle'); ?>
+    <span class="door-title">General information about Greek</span>
+    <p>This page contains general information on the Greek language, such as tips on how to study it, pronunciation guides and more.</p>
+  </a>
+  <a class="door" href="translations/">
+    <?php echo ag_icon('book-open'); ?>
+    <span class="door-title">Translations</span>
+    <p>My attempts at translating various Ancient Greek texts.</p>
+  </a>
+  <a class="door" href="texts/">
+    <?php echo ag_icon('mail'); ?>
+    <span class="door-title">Letters</span>
+    <p>This page contains various &quot;letters&quot; I have written in the language.</p>
+  </a>
+  <a class="door" href="shelf/physical/">
+    <?php echo ag_icon('books'); ?>
+    <span class="door-title">My physical shelf</span>
+    <p>On here you will find information regarding the books I physically own.</p>
+  </a>
+  <a class="door" href="shelf/virtual/">
+    <?php echo ag_icon('cloud'); ?>
+    <span class="door-title">My virtual shelf</span>
+    <p>On here you will find information regarding the books I own only <i>virtually</i>.</p>
+  </a>
+  <a class="door" href="shelf/presbyterium/">
+    <?php echo ag_icon('columns'); ?>
+    <span class="door-title">The Presbyterium</span>
+    <p>The Presbyterium (<q>The Council of Elders</q>) contains information about old and ancient books that I own.</p>
+  </a>
+</div>
+
 <div class="separator">
     ΔΙΑΠΟΡΕΥΕ ΤΗΝ ΑΓΟΡΑΝ
 </div>
 
 
 <div class="shelf-stack">
-  <section class="shelf-section">
-    <h2>Website information</h2>
-    <div class="stack">
-      <div class="spine-entry">
-        <a class="spine bg-textbooks" href="about.php">About ancient-greek.net</a>
-        <p>If this is your first time visiting this website, I highly encourage you to read the about page to find out how to navigate it and what you might find on here.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-textbooks" href="projects.php">Current projects</a>
-        <p>This page contains information about the projects I am currently spending my time on.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-textbooks" href="links.php">Links</a>
-        <p>Links to helpful and interesting websites about Ancient Greek and other things I find interesting.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-textbooks" href="/updates/updates.php">Updates</a>
-        <p>A page containing updates to my website and my projects; I recommend checking it regularly to see what's new.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="shelf-section">
-    <h2>My shelf</h2>
-    <div class="stack">
-      <div class="spine-entry">
-        <a class="spine bg-prose" href="shelf/physical/">My physical shelf</a>
-        <p>On here you will find information regarding the books I physically own.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-prose" href="shelf/virtual/">My virtual shelf</a>
-        <p>On here you will find information regarding the books I own only <i>virtually</i>.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-prose" href="shelf/presbyterium/">The Presbyterium</a>
-        <p>The Presbyterium (<q>The Council of Elders</q>) contains information about old and ancient books that I own.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine denied bg-prose" href="shelf/programs/">Programs and Apps</a>
-        <p>This page contains information about useful programs or apps that I use that aid me in my learning of Ancient Greek. (WIP)</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="shelf-section">
-    <h2>Articles, blogs etc.</h2>
-    <div class="stack">
-      <div class="spine-entry">
-        <a class="spine bg-others" href="journal/">Histologion</a>
-        <p>My journal (or blog) written entirely in Ancient Greek, with yearly archives of my musings and articles.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-others" href="documents/">Documents about the language</a>
-        <p>On the following page you will be presented with a couple of documents that I wrote about Ancient Greek (mostly grammar-related).</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="shelf-section">
-    <h2>Greek general</h2>
-    <div class="stack">
-      <div class="spine-entry">
-        <a class="spine bg-prose" href="greekgeneral/">General information about Greek</a>
-        <p>This page contains general information on the Greek language, such as tips on how to study it, pronunciation guides and more.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-prose" href="greekgeneral/egyptian.php">What about Ancient Egyptian?</a>
-        <p>My reasons for abandoning my study of Ancient Egyptian and, instead, focussing on Ancient Greek.</p>
-      </div>
-    </div>
-  </section>
-
   <section class="shelf-section">
     <h2>My books</h2>
     <div class="stack">
@@ -126,34 +87,76 @@ $page_type = "article";
         <p>My own translation of the Gospel of John with notes.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-textbooks" href="books/intricacies.php">The Intricacies of Ancient Egyptian Hieroglpyhics</a>
+        <a class="spine bg-textbooks" href="books/intricacies.php">The Intricacies of Ancient Egyptian Hieroglyphics</a>
         <p>A book teaching you the basics of Ancient Egyptian.</p>
       </div>
     </div>
   </section>
 
   <section class="shelf-section">
-    <h2>Texts and miscellaneous</h2>
+    <h2>Listen &amp; practise</h2>
     <div class="stack">
-      <div class="spine-entry">
-        <a class="spine bg-others" href="wordle/index.html">Ancient Greek Wordle</a>
-        <p>A version of Wordle using words from the Greek New Testament. Made by <a href="https://github.com/jtauber/gnt-wordle">James K. Tauber</a>.</p>
-      </div>
       <div class="spine-entry">
         <a class="spine bg-others" href="audio.php">Audio</a>
         <p>Do you want to listen to spoken Ancient Greek? Then this is where you should look! Download free audio books.</p>
       </div>
       <div class="spine-entry">
-        <a class="spine bg-others" href="texts/">Letters</a>
-        <p>This page contains various <q>letters</q> I have written in the language.</p>
-      </div>
-      <div class="spine-entry">
-        <a class="spine bg-others" href="translations/">Translations</a>
-        <p>My attempts at translating various Ancient Greek texts.</p>
-      </div>
-      <div class="spine-entry">
         <a class="spine bg-others" href="vocab/">Vocabulary</a>
         <p>This page contains vocabulary of various texts as plain <i>.txt</i> files.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-others" href="wordle/index.html">Ancient Greek Wordle</a>
+        <p>A version of Wordle using words from the Greek New Testament. Made by <a href="https://github.com/jtauber/gnt-wordle">James K. Tauber</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shelf-section">
+    <h2>Greek in general</h2>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="greekgeneral/egyptian.php">What about Ancient Egyptian?</a>
+        <p>My reasons for abandoning my study of Ancient Egyptian and, instead, focussing on Ancient Greek.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-prose" href="documents/">Documents about the language</a>
+        <p>On the following page you will be presented with a couple of documents that I wrote about Ancient Greek (mostly grammar-related).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shelf-section">
+    <h2>Journal &amp; shelf</h2>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-others" href="journal/">Histologion</a>
+        <p>My journal (or blog) written entirely in Ancient Greek, with yearly archives of my musings and articles.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine denied bg-prose" href="shelf/programs/">Programs and Apps</a>
+        <p>This page contains information about useful programs or apps that I use that aid me in my learning of Ancient Greek. (WIP)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shelf-section">
+    <h2>The website</h2>
+    <div class="stack">
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="about.php">About ancient-greek.net</a>
+        <p>If this is your first time visiting this website, I highly encourage you to read the about page to find out how to navigate it and what you might find on here.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="projects.php">Current projects</a>
+        <p>This page contains information about the projects I am currently spending my time on.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="links.php">Links</a>
+        <p>Links to helpful and interesting websites about Ancient Greek and other things I find interesting.</p>
+      </div>
+      <div class="spine-entry">
+        <a class="spine bg-textbooks" href="/updates/updates.php">Updates</a>
+        <p>A page containing updates to my website and my projects; I recommend checking it regularly to see what's new.</p>
       </div>
     </div>
   </section>
