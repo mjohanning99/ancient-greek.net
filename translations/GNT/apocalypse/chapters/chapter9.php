@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον θ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #9</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter8.php">Previous</a></li>
-    <li class="menu"><a href="chapter10.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Woodcut from the Zürich Bible of locusts rising from the bottomless pit" src="/media/imgs/GNT/revtrans/locustspit.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/locustspit.jpg'" width="200" height="200">
-  <br>
-  <i>Locusts coming from the Pit — 1531, Zürcher Bibel</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον θ’';
+$chapter_title_en = 'Revelation of John — #9';
+$chapter_prev = 'chapter8.php';
+$chapter_next = 'chapter10.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/locustspit.webp';
+$chapter_image_alt = 'Woodcut from the Zürich Bible of locusts rising from the bottomless pit';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/locustspit.jpg';
+$chapter_image_caption = 'Locusts coming from the Pit — 1531, Zürcher Bibel';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ ὁ πέμπτος ἄγγελος ἐσάλπισε, καὶ εἶδον ἀστέρα ἐκ τοῦ οὐρανοῦ πεπτωκότα εἰς τὴν γῆν, καὶ ἐδόθη αὐτῷ ἡ κλεὶς τοῦ φρέατος τῆς ἀβύσσου. <sup>2</sup>καὶ ἤνοιξε τὸ φρέαρ τῆς ἀβύσσου, καὶ ἀνέβη καπνὸς ἐκ τοῦ φρέατος ὡς καπνὸς καμίνου μεγάλης, καὶ ἐσκοτίσθη ὁ ἥλιος καὶ ὁ ἀὴρ ἐκ τοῦ καπνοῦ τοῦ φρέατος. <sup>3</sup>καὶ ἐκ τοῦ καπνοῦ ἐξῆλθον ἀκρίδες εἰς τὴν γῆν, καὶ ἐδόθη αὐταῖς ἐξουσία, ὡς ἔχουσιν ἐξουσίαν οἱ σκορπίοι τῆς γῆς. <sup>4</sup>καὶ ἐρρέθη αὐταῖς ἵνα μὴ ἀδικήσωσι τὸν χόρτον τῆς γῆς. οὐδὲ πᾶν χλωρόν, οὐδὲ πᾶν δένδρον, εἰ μὴ τοὺς ἀνθρώπους μόνους οἵτινες οὐκ ἔχουσι τὴν σφραγῖδα τοῦ Θεοῦ ἐπὶ τῶν μετώπων αὐτῶν. <sup>5</sup>καὶ ἐδόθη αὐταῖς ἵνα μὴ ἀποκτείνωσιν αὐτούς, ἀλλ’ ἵνα βασανισθῶσι μῆνας πέντε· καὶ ὁ βασανισμὸς αὐτῶν ὡς βασανισμὸς σκορπίου, ὅταν παίσῃ ἄνθρωπον. <sup>6</sup>καὶ ἐν ταῖς ἡμέραις ἐκείναις ζητήσουσιν οἱ ἄνθρωποι τὸν θάνατον, καὶ οὐχ εὑρήσουσιν αὐτόν· καὶ ἐπιθυμήσουσιν ἀποθανεῖν, καὶ φεύξεται ὁ θάνατος ἀπ’ αὐτῶν. <sup>7</sup>καὶ τὰ ὁμοιώματα τῶν ἀκρίδων ὅμοια ἵπποις ἡτοιμασμένοις εἰς πόλεμον, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν ὡς στέφανοι ὅμοιοι χρυσῷ, καὶ τὰ πρόσωπα αὐτῶν ὡς πρόσωπα ἀνθρώπων. <sup>8</sup>καὶ εἶχον τρίχας ὡς τρίχας γυναικῶν, καὶ οἱ ὀδόντες αὐτῶν ὡς λεόντων ἦσαν. <sup>9</sup>καὶ εἶχον θώρακας ὡς θώρακας σιδηροῦς, καὶ ἡ φωνὴ τῶν πτερύγων αὐτῶν ὡς φωνὴ ἁρμάτων ἵππων πολλῶν τρεχόντων εἰς πόλεμον. <sup>10</sup>καὶ ἔχουσιν οὐρὰς ὁμοίας σκορπίοις, καὶ κέντρα ἦν ἐν ταῖς οὐραῖς αὐτῶν· καὶ ἡ ἐξουσία αὐτῶν ἀδικῆσαι τοὺς ἀνθρώπους μῆνας πέντε. <sup>11</sup>καὶ ἔχουσιν ἐπ’ αὐτῶν βασιλέα τὸν ἄγγελον τῆς ἀβύσσου· ὄνομα αὐτῷ Ἑβραϊστὶ Ἀβαδδών, κα ἐν τῇ Ἑλληνικῇ ὄνομα ἔχει Ἀπολλύων.</p>
 
@@ -43,6 +42,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai ho pemptos angelos esalpise, kai eidon astera ek tou ouranou peptōkota eis tēn gēn, kai edothē autō hē kleis tou phreatos tēs abyssou. <sup>2</sup>kai ēnoixe to phrear tēs abyssou, kai anebē kapnos ek tou phreatos hōs kapnos kaminou megalēs, kai eskotisthē ho hēlios kai ho aēr ek tou kapnou tou phreatos. <sup>3</sup>kai ek tou kapnou exēlthon akrides eis tēn gēn, kai edothē autais exousia, hōs echousin exousian hoi skorpioi tēs gēs. <sup>4</sup>kai errethē autais hina mē adikēsōsi ton chorton tēs gēs. oude pan chlōron, oude pan dendron, ei mē tous anthrōpous monous hoitines ouk echousi tēn sphragida tou Theou epi tōn metōpōn autōn. <sup>5</sup>kai edothē autais hina mē apokteinōsin autous, all’ hina basanisthōsi mēnas pente; kai ho basanismos autōn hōs basanismos skorpiou, hotan paisē anthrōpon. <sup>6</sup>kai en tais hēmerais ekeinais zētēsousin hoi anthrōpoi ton thanaton, kai ouch heurēsousin auton; kai epithymēsousin apothanein, kai pheuxetai ho thanatos ap’ autōn. <sup>7</sup>kai ta homoiōmata tōn akridōn homoia hippois hētoimasmenois eis polemon, kai epi tas kephalas autōn hōs stephanoi homoioi chrysō, kai ta prosōpa autōn hōs prosōpa anthrōpōn. <sup>8</sup>kai eichon trichas hōs trichas gynaikōn, kai hoi odontes autōn hōs leontōn ēsan. <sup>9</sup>kai eichon thōrakas hōs thōrakas sidērous, kai hē phōnē tōn pterygōn autōn hōs phōnē harmatōn hippōn pollōn trechontōn eis polemon. <sup>10</sup>kai echousin ouras homoias skorpiois, kai kentra ēn en tais ourais autōn; kai hē exousia autōn adikēsai tous anthrōpous mēnas pente. <sup>11</sup>kai echousin ep’ autōn basilea ton angelon tēs abyssou; onoma autō Hebraisti Abaddōn, ka en tē Hellēnikē onoma echei Apollyōn.</p>
 
@@ -53,6 +53,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And from the smoke there emerged grasshoppers (and they went out) upon the Earth, and they were given the (same) authority as the authority of the scorpions of the Earth. And they were told to not harm the grass of the Earth, nor any (all) green things nor any (all) tree, except for (they were allowed to harm) the humans who do not have the seal of God upon their foreheads. </p>
 

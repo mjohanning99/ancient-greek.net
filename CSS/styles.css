@@ -1427,3 +1427,131 @@ a.door p {
     transition: none;
   }
 }
+
+/* Chapter header band for translation chapter pages (see translations/chapter-header.php):
+   title, subtitle and chapter nav on the left, framed plate on the right; the
+   three text columns below run full width. Stacks vertically on small screens. */
+.chapter-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3em;
+  max-width: 68em;
+  margin: 1.2em auto 0.6em;
+  text-align: center;
+}
+
+.chapter-head .head-text {
+  flex: 0 1 34em;
+}
+
+.chapter-head h1 {
+  margin-bottom: 0.15em;
+}
+
+.chapter-subtitle {
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: var(--colour2);
+  margin: 0 0 0.5em;
+  font-size: 1.05em;
+}
+
+.chapter-nav {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 2.5em;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 0.35em 0;
+  margin: 0.8em auto 0;
+  max-width: 34em;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.chapter-nav a {
+  color: var(--colour1);
+  text-decoration: none;
+}
+
+.chapter-nav .nav-disabled {
+  color: var(--muted);
+}
+
+.chapter-nav .chapter-date {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.chapter-head figure.chapter-plate {
+  flex: 0 0 260px;
+  margin: 0;
+  text-align: center;
+}
+
+figure.chapter-plate img {
+  border: 1px solid var(--colour3);
+  border-radius: var(--radius);
+  max-width: 100%;
+  height: auto;
+}
+
+figure.chapter-plate figcaption {
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.9em;
+  margin-top: 0.4em;
+}
+
+.chapter-audio {
+  margin-top: 0.8em;
+}
+
+/* Only the first column of a chapter keeps its drop cap. */
+.row > .column:not(:first-child) .article > p:first-child::first-letter,
+.row > .column:not(:first-child) p.blocktext:first-of-type::first-letter {
+  float: none;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Column labels: ἙΛΛΗΝΙΚΆ / Transliteration / English */
+.col-label {
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: 0.12em;
+  color: var(--colour2);
+  font-size: 0.95em;
+  margin: 0 0 0.6em;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.25em;
+}
+
+@media only screen and (max-width: 768px) {
+  .chapter-head {
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .chapter-head .head-text {
+    flex: none;
+    width: 100%;
+  }
+
+  .chapter-head figure.chapter-plate {
+    flex: none;
+    width: min(220px, 70%);
+  }
+
+  .chapter-nav {
+    gap: 1.2em;
+  }
+}

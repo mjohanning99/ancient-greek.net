@@ -15,22 +15,18 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — ιβ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #12</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter11.php">Previous</a></li>
-    <li class="menu"><a href="chapter13.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Map of Lydia around the time of Gyges" src="/media/imgs/herodotus/MapLydia.png" width="200" height="200">
-  <br>
-  <i>Map of Lydia of around the time of this story — by <a href="https://commons.wikimedia.org/wiki/File:Map_of_Lydia_ancient_times-el.svg">Wolfymoza</a>.</i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — ιβ’';
+$chapter_title_en = 'Herodotus’ Histories — #12';
+$chapter_prev = 'chapter11.php';
+$chapter_next = 'chapter13.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/MapLydia.png';
+$chapter_image_alt = 'Map of Lydia around the time of Gyges';
+$chapter_image_width = 200;
+$chapter_image_caption = 'Map of Lydia of around the time of this story — by <a href="https://commons.wikimedia.org/wiki/File:Map_of_Lydia_ancient_times-el.svg">Wolfymoza</a>.';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -41,6 +37,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ὡς δὲ ἤρτυσαν τὴν ἐπιβουλήν, νυκτὸς γενομένης ʽοὐ γὰρ ἐμετίετο ὁ Γύγης, οὐδέ οἱ ἦν ἀπαλλαγὴ οὐδεμία, ἀλλʼ ἔδεε ἤ αὐτὸν ἀπολωλέναι ἢ Κανδαύλεἀ εἵπετο ἐς τὸν θάλαμον τῇ γυναικί, καί μιν ἐκείνη, ἐγχειρίδιον δοῦσα, κατακρύπτει ὑπὸ τὴν αὐτὴν θύρην.</p>
 
@@ -49,6 +46,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Hōs de ērtysan tēn epiboulēn, nyktos genomenēs ou gar emetieto ho Gygēs, oude hoi ēn apallagē oudemia, allʼ edee ē auton apolōlenai ē Kandaulea heipeto es ton thalamon tē gynaiki, kai min ekeinē, encheiridion dousa, katakryptei hypo tēn autēn thyrēn.</p>
 
@@ -57,6 +55,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>Once the plan had been devised and night had arrived — for, indeed, Gyges was neither let go, nor did he have any other options; he was either to die himself or kill Candalues —, he followed the woman into the chamber and once he was inside, was handed a dagger and hid behind the door.</p>
 

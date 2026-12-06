@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον κ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #20</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter19.php">Previous</a></li>
-    <li class="menu"><a href="chapter21.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="15th-century illustration of Satan being cast into the lake of fire" src="/media/imgs/GNT/revtrans/satanfire.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/satanfire.jpeg'" width="300" height="300">
-  <br>
-  <i>Satan is cast into the lake of fire — 15<sup>th</sup> century, unknown author</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον κ’';
+$chapter_title_en = 'Revelation of John — #20';
+$chapter_prev = 'chapter19.php';
+$chapter_next = 'chapter21.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/satanfire.webp';
+$chapter_image_alt = '15th-century illustration of Satan being cast into the lake of fire';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/satanfire.jpeg';
+$chapter_image_caption = 'Satan is cast into the lake of fire — 15<sup>th</sup> century, unknown author';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ εἶδον ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ, ἔχοντα τὴν κλεῖδα τῆς ἀβύσσου, καὶ ἅλυσιν μεγάλην ἐπὶ τὴν χεῖρα αὐτοῦ. <sup>2</sup>καὶ ἐκράτησε τὸν δράκοντα, τὸν ὄφιν τὸν ἀρχαῖον, ὅς ἐστι Διάβολος καὶ Σατανᾶς, καὶ ἔδησεν αὐτὸν χίλια ἔτη, <sup>3</sup>καὶ ἔβαλεν αὐτὸν εἰς τὴν ἄβυσσον, καὶ ἔκλεισεν αὐτόν, καὶ ἐσφράγισε, ἐπάνω αὐτοῦ, ἵνα μὴ πλανήσῃ τὰ ἔθνη ἔτι, ἄχρι τελεσθῇ τὰ χίλια ἔτη· μετὰ ταῦτα δεῖ αὐτὸν λυθῆναι μικρὸν χρόνον.</p>
 
@@ -45,6 +44,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai eidon angelon katabainonta ek tou ouranou, echonta tēn kleida tēs abyssou, kai halysin megalēn epi tēn cheira autou. <sup>2</sup>kai ekratēse ton drakonta, ton ophin ton archaion, hos esti Diabolos kai Satanas, kai edēsen auton chilia etē, <sup>3</sup>kai ebalen auton eis tēn abysson, kai ekleisen auton, kai esphragise, epanō autou, hina mē planēsē ta ethnē eti, achri telesthē ta chilia etē; meta tauta dei auton lythēnai mikron chronon.</p>
 
@@ -57,6 +57,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I saw an angel coming down from Heaven, having the keys of the abyss and a great chain in his hand. And he seized the dragon — the ancient serpent — who is (the) Devil and (the) Satan and he bound him for a thousand years. And he threw him into the abyss and he locked and sealed (the opening) above him so that he may no longer deceive the nations until the thousand years are finished (have passed). And thereafter he must be loosened for a little while. </p>
 

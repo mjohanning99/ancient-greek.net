@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιε’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #15</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter14.php">Previous</a></li>
-    <li class="menu"><a href="chapter16.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Fresco by Giusto de’ Menabuoi of an angel holding seven jars" src="/media/imgs/GNT/revtrans/angelsevenjars.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/angelsevenjars.jpg'" width="300" height="300">
-  <br>
-  <i>An Angel Holding Seven Jars — 14<sup>th</sup> century, Frescos in the Baptistry (Padua) by Giusto de' Menabuoi</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιε’';
+$chapter_title_en = 'Revelation of John — #15';
+$chapter_prev = 'chapter14.php';
+$chapter_next = 'chapter16.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/angelsevenjars.webp';
+$chapter_image_alt = 'Fresco by Giusto de’ Menabuoi of an angel holding seven jars';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/angelsevenjars.jpg';
+$chapter_image_caption = 'An Angel Holding Seven Jars — 14<sup>th</sup> century, Frescos in the Baptistry (Padua) by Giusto de\' Menabuoi';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ εἶδον ἄλλο σημεῖον ἐν τῷ οὐρανῷ μέγα καὶ θαυμαστόν, ἀγγέλους ἑπτὰ ἔχοντας πληγὰς ἑπτὰ τὰς ἐσχάτας, ὅτι ἐν αὐταῖς ἐτελέσθη ὁ θυμὸς τοῦ Θεοῦ.</p>
 
@@ -43,6 +42,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai eidon allo sēmeion en tō ouranō mega kai thaumaston, angelous hepta echontas plēgas hepta tas eschatas, hoti en autais etelesthē ho thymos tou Theou.</p>
 
@@ -53,6 +53,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I saw another great and wondrous sign in Heaven: an angel having (with him?) the last seven plagues (seven last plagues), for in them the wrath of God will be finished. And I saw (something) like a crystalline (made out of glass) sea mixed with fire; and those who prevailed over the beast and over its idol and over the number of its name, (they were) standing upon the crystalline sea (each of them) having lyres of God. </p>
 

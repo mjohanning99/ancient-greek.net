@@ -15,22 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — ιδ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #14</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter13.php">Previous</a></li>
-    <li class="menu"><a href="chapter15.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="The Treasury of the Athenians at Delphi" src="/media/imgs/herodotus/AthenianTreasury.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/AthenianTreasury.jpg'" width="200" height="200">
-  <br>
-  <i>Treasury house of Athens in Delphi — <a href="https://en.wikipedia.org/wiki/File:Treasury_house_of_Athens_in_Delphi_(July_2018).jpg">Szymon Kabalczyk</a></i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — ιδ’';
+$chapter_title_en = 'Herodotus’ Histories — #14';
+$chapter_prev = 'chapter13.php';
+$chapter_next = 'chapter15.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/AthenianTreasury.webp';
+$chapter_image_alt = 'The Treasury of the Athenians at Delphi';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/AthenianTreasury.jpg';
+$chapter_image_caption = 'Treasury house of Athens in Delphi — <a href="https://en.wikipedia.org/wiki/File:Treasury_house_of_Athens_in_Delphi_(July_2018).jpg">Szymon Kabalczyk</a>';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -42,6 +39,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Τὴν μὲν δὴ τυραννίδα οὕτω ἔσχον οἱ Μερμνάδαι τοὺς Ἡρακλείδας ἀπελόμενοι, Γύγης δὲ τυραννεύσας ἀπέπεμψε ἀναθήματα ἐς Δελφοὺς οὐκ ὀλίγα, ἀλλʼ ὅσα μὲν ἀργύρου ἀναθήματα, ἔστι οἱ πλεῖστα ἐν Δελφοῖσι, πάρεξ δὲ τοῦ ἀργύρου χρυσὸν ἄπλετον ἀνέθηκε ἄλλον τε καὶ τοῦ μάλιστα μνήμην ἄξιον ἔχειν ἐστί, κρητῆρες οἱ ἀριθμὸν ἓξ χρύσεοι ἀνακέαται.</p>
 
@@ -52,6 +50,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Tēn men dē tyrannida houtō eschon hoi Mermnadai tous Hērakleidas apelomenoi, Gygēs de tyranneusas apepempse anathēmata es Delphous ouk oliga, allʼ hosa men argyrou anathēmata, esti hoi pleista en Delphoisi, parex de tou argyrou chryson apleton anethēke allon te kai tou malista mnēmēn axion echein esti, krētēres hoi arithmon hex chryseoi anakeatai.</p>
 
@@ -62,6 +61,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And in this way, the Mermnadae received the rule by taking it from the Heraclids; and during Gyges’ reign, he sent a not unsignificant amount of offerings consisting of silver (coins) to Delphi — the majority of which remain there. Aside from the silver, some other offerings of his that are worth mentioning are an immense amount of gold and six golden wine jugs, dedicated by him to Delphi.
 

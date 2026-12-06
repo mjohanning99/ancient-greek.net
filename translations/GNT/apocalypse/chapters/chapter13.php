@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιγ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #13</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter12.php">Previous</a></li>
-    <li class="menu"><a href="chapter14.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Illustration from the Augsburger Wunderzeichenbuch of the beast rising from the sea" src="/media/imgs/GNT/revtrans/beastfromthesea.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/beastfromthesea.jpg'" width="300" height="300">
-  <br>
-  <i>The Beast from the Sea — 1550, Augsburger Wunderzeichenbuch</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιγ’';
+$chapter_title_en = 'Revelation of John — #13';
+$chapter_prev = 'chapter12.php';
+$chapter_next = 'chapter14.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/beastfromthesea.webp';
+$chapter_image_alt = 'Illustration from the Augsburger Wunderzeichenbuch of the beast rising from the sea';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/beastfromthesea.jpg';
+$chapter_image_caption = 'The Beast from the Sea — 1550, Augsburger Wunderzeichenbuch';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ εἶδον ἐκ τῆς θαλάσσης θηρίον ἀναβαῖνον, ἔχον κεφαλὰς ἑπτὰ καὶ κέρατα δέκα, καὶ ἐπὶ τῶν κεράτων αὐτοῦ δέκα διαδήματα, καὶ ἐπὶ τὰς κεφαλὰς αὐτοῦ ὄνομα βλασφημίας. <sup>2</sup>καὶ τὸ θηρίον, ὃ εἶδον ἦν ὅμοιον παρδάλει, καὶ οἱ πόδες αὐτοῦ ὡς ἄρκτου, καὶ τὸ στόμα αὐτοῦ ὡς στόμα λέοντος· καὶ ἔδωκεν αὐτῷ ὁ δράκων τὴν δύναμιν αὐτοῦ, καὶ τὸν θρόνον αὐτοῦ, καὶ ἐξουσίαν μεγάλην· <sup>3</sup>καὶ εἶδον μίαν ἐκ τῶν κεφαλῶν αὐτοῦ ὡς ἐσφαγμένην εἰς θάνατον· καὶ ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη· καὶ ἐθαύμασεν ὅλη ἡ γῆ ὀπίσω τοῦ θηρίου· <sup>4</sup>καὶ προσεκύνησαν τὸν δράκοντα ὃς ἔδωκεν ἐξουσίαν τῷ θηρίῳ, καὶ προσεκύνησαν τὸ θηρίον, λέγοντες, Τίς ὅμοιος τῷ θηρίῳ; τίς δύναται πολεμῆσαι μετ’ αὐτοῦ; <sup>5</sup>καὶ ἐδόθη αὐτῷ στόμα λαλοῦν μεγάλα καὶ βλασφημίας· καὶ ἐδόθη αὐτῷ ἐξουσία ποιῆσαι μῆνας τεσσαράκοντα δύο. <sup>6</sup>καὶ ἤνοιξε τὸ στόμα αὐτοῦ εἰς βλασφημίαν πρὸς τὸν Θεόν, βλασφημῆσαι τὸ ὄνομα αὐτοῦ, καὶ τὴν σκηνὴν αὐτοῦ, καὶ τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας. <sup>7</sup>καὶ ἐδόθη αὐτῷ πόλεμον ποιῆσαι μετὰ τῶν ἁγίων, καὶ νικῆσαι αὐτούς· καὶ ἐδόθη αὐτῷ ἐξουσία ἐπὶ πᾶσαν φυλὴν καὶ γλῶσσαν καὶ ἔθνος. <sup>8</sup>καὶ προσκυνήσουσιν αὐτῷ πάντες οἱ κατοικοῦντες ἐπὶ τῆς γῆς, ὧν οὐ γέγραπται τὰ ὀνόματα ἐν τῇ βίβλῳ τῆς ζωῆς τοῦ ἀρνίου τοῦ ἐσφαγμένου ἀπὸ καταβολῆς κόσμου. <sup>9</sup>εἴ τις ἔχει οὖς, ἀκουσάτω. <sup>10</sup>εἴ τις αἰχμαλωσίαν συνάγει, εἰς αἰχμαλωσίαν ὑπάγει· εἴ τις ἐν μαχαίρᾳ ἀποκτενεῖ, δεῖ αὐτὸν ἐν μαχαίρᾳ ἀποκτανθῆναι. ὦδέ ἐστιν ἡ ὑπομονὴ καὶ ἡ πίστις τῶν ἁγίων.</p>
 
@@ -41,6 +40,7 @@ $page_type = "article";
 </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai eidon ek tēs thalassēs thērion anabainon, echon kephalas hepta kai kerata deka, kai epi tōn keratōn autou deka diadēmata, kai epi tas kephalas autou onoma blasphēmias. <sup>2</sup>kai to thērion, ho eidon ēn homoion pardalei, kai hoi podes autou hōs arktou, kai to stoma autou hōs stoma leontos; kai edōken autō ho drakōn tēn dynamin autou, kai ton thronon autou, kai exousian megalēn; <sup>3</sup>kai eidon mian ek tōn kephalōn autou hōs esphagmenēn eis thanaton; kai hē plēgē tou thanatou autou etherapeuthē; kai ethaumasen holē hē gē opisō tou thēriou; <sup>4</sup>kai prosekynēsan ton drakonta hos edōken exousian tō thēriō, kai prosekynēsan to thērion, legontes, Tis homoios tō thēriō? tis dynatai polemēsai met’ autou? <sup>5</sup>kai edothē autō stoma laloun megala kai blasphēmias; kai edothē autō exousia poiēsai mēnas tessarakonta dyo. <sup>6</sup>kai ēnoixe to stoma autou eis blasphēmian pros ton Theon, blasphēmēsai to onoma autou, kai tēn skēnēn autou, kai tous en tō ouranō skēnountas. <sup>7</sup>kai edothē autō polemon poiēsai meta tōn hagiōn, kai nikēsai autous; kai edothē autō exousia epi pasan phylēn kai glōssan kai ethnos. <sup>8</sup>kai proskynēsousin autō pantes hoi katoikountes epi tēs gēs, hōn ou gegraptai ta onomata en tē biblō tēs zōēs tou arniou tou esphagmenou apo katabolēs kosmou. <sup>9</sup>ei tis echei ous, akousatō. <sup>10</sup>ei tis aichmalōsian synagei, eis aichmalōsian hypagei; ei tis en machaira apoktenei, dei auton en machaira apoktanthēnai. ōde estin hē hypomonē kai hē pistis tōn hagiōn.</p>
 
@@ -49,6 +49,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I saw coming out of the sea a beast (monster) having ten horns and seven heads and upon its horns (there were) ten crowns; and upon its heads (were the names) of blasphemy. And the beast which I saw was like a leopard and its feet (were) like (those) of a bear and its mouth (was) like the mouth of a lion. And the dragon gave the beast his power and his throne and his great authority. </p>
 

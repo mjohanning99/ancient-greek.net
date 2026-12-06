@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον κα’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #21</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter20.php">Previous</a></li>
-    <li class="menu"><a href="chapter22.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Alonso Cano’s painting of John being shown the New Jerusalem" src="/media/imgs/GNT/revtrans/newjerusalem.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/newjerusalem.jpg'" width="200" height="200">
-  <br>
-  <i>John being shown the New Jerusalem — 1636 – 1637, Alonso Cano</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον κα’';
+$chapter_title_en = 'Revelation of John — #21';
+$chapter_prev = 'chapter20.php';
+$chapter_next = 'chapter22.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/newjerusalem.webp';
+$chapter_image_alt = 'Alonso Cano’s painting of John being shown the New Jerusalem';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/newjerusalem.jpg';
+$chapter_image_caption = 'John being shown the New Jerusalem — 1636 – 1637, Alonso Cano';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ εἶδον οὐρανὸν καινὸν καὶ γῆν καινήν· ὁ γὰρ πρῶτος οὐρανὸς καὶ ἡ πρώτη γῆ παρῆλθε, καὶ ἡ θάλασσα οὐκ ἔστιν ἔτι. <sup>2</sup>καὶ ἐγὼ Ἰωάννης εἶδον τὴν πόλιν τὴν ἁγίαν, Ἰερουσαλὴμ καινήν, καταβαίνουσαν ἀπὸ τοῦ Θεοῦ ἐκ τοῦ οὐρανοῦ, ἡτοιμασμένην ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς. <sup>3</sup>καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ οὐρανοῦ, λεγούσης, Ἰδού, ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ Θεὸς ἔσται μετ’ αὐτῶν, Θεὸς αὐτῶν· <sup>4</sup>καὶ ἐξαλείψει ὁ Θεὸς πᾶν δάκρυον ἀπὸ τῶν ὀφθαλμῶν αὐτῶν, καὶ ὁ θάνατος οὐκ ἔσται ἔτι· οὔτε πένθος, οὔτε κραυγή, οὔτε πόνος οὐκ ἔσται ἔτι· ὅτι τὰ πρῶτα ἀπῆλθον. <sup>5</sup>καὶ εἶπεν ὁ καθήμενος ἐπὶ τοῦ θρόνου, Ἰδού, καινὰ πάντα ποιῶ. καὶ λέγει μοι, Γράψον· ὅτι οὗτοι οἱ λόγοι ἀληθινοὶ καὶ πιστοί εἰσι. <sup>6</sup>καὶ εἶπέ μοι, Γέγονε. ἐγώ εἰμι τὸ Α καὶ τὸ Ω, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν. <sup>7</sup>ὁ νικῶν κληρονομήσει τὰ πάντα, καὶ ἔσομαι αὐτῷ Θεός, καὶ αὐτὸς ἔσται μοι ὁ υἱός. <sup>8</sup>δειλοῖς δὲ καὶ ἀπίστοις καὶ ἐβδελυγμένοις καὶ φονεῦσι καὶ πόρνοις καὶ φαρμακεῦσι καὶ εἰδωλολάτραις, καὶ πᾶσι τοῖς ψευδέσι, τὸ μέρος αὐτῶν ἐν τῇ λίμνῃ τῇ καιομένῃ ἐν πυρὶ καὶ θείῳ, ὅ ἐστι δεύτερος θάνατος.</p>
 
@@ -41,6 +40,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai eidon ouranon kainon kai gēn kainēn; ho gar prōtos ouranos kai hē prōtē gē parēlthe, kai hē thalassa ouk estin eti. <sup>2</sup>kai egō Iōannēs eidon tēn polin tēn hagian, Ierousalēm kainēn, katabainousan apo tou Theou ek tou ouranou, hētoimasmenēn hōs nymphēn kekosmēmenēn tō andri autēs. <sup>3</sup>kai ēkousa phōnēs megalēs ek tou ouranou, legousēs, Idou, hē skēnē tou Theou meta tōn anthrōpōn, kai skēnōsei met’ autōn, kai autoi laoi autou esontai, kai autos ho Theos estai met’ autōn, Theos autōn; <sup>4</sup>kai exaleipsei ho Theos pan dakryon apo tōn ophthalmōn autōn, kai ho thanatos ouk estai eti; oute penthos, oute kraugē, oute ponos ouk estai eti; hoti ta prōta apēlthon. <sup>5</sup>kai eipen ho kathēmenos epi tou thronou, Idou, kaina panta poiō. kai legei moi, Grapson; hoti houtoi hoi logoi alēthinoi kai pistoi eisi. <sup>6</sup>kai eipe moi, Gegone. egō eimi to A kai to Ō, hē archē kai to telos. egō tō dipsōnti dōsō ek tēs pēgēs tou hydatos tēs zōēs dōrean. <sup>7</sup>ho nikōn klēronomēsei ta panta, kai esomai autō Theos, kai autos estai moi ho huios. <sup>8</sup>deilois de kai apistois kai ebdelygmenois kai phoneusi kai pornois kai pharmakeusi kai eidōlolatrais, kai pasi tois pseudesi, to meros autōn en tē limnē tē kaiomenē en pyri kai theiō, ho esti deuteros thanatos.</p>
 
@@ -49,6 +49,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I saw a new Heaven and a new Earth; for the first Heaven and the first Earth have departed (left) and the sea is no more. And the new holy city (of) Jerusalem I saw descending out of Heaven from God (and it was) prepared as a bride (is) for her husband (man). And I heard a great voice from the throne saying, “Behold! The tabernacle (tent) of God (is?) with the humans and He will live with them and they will be His people; and God himself will be with them. And He will wipe away every tear from their eyes and there will no longer be either death nor mourning nor weeping nor pains (toils, hardship) — for the first things have departed (gone away, left). </p>
 

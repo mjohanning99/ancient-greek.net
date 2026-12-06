@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον β’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #2</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter1.php">Previous</a></li>
-    <li class="menu"><a href="chapter3.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Facundus Beatus illumination of an angel giving John the letter for the church of Ephesus" src="/media/imgs/GNT/revtrans/ephesuschurch.webp" width="250" height="250" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/ephesuschurch.jpg'" width="250" height="250">
-  <br>
-  <i>The Angel gives John the Letter for the Church of Ephesus — 1047, Facundus</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον β’';
+$chapter_title_en = 'Revelation of John — #2';
+$chapter_prev = 'chapter1.php';
+$chapter_next = 'chapter3.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/ephesuschurch.webp';
+$chapter_image_alt = 'Facundus Beatus illumination of an angel giving John the letter for the church of Ephesus';
+$chapter_image_width = 250;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/ephesuschurch.jpg';
+$chapter_image_caption = 'The Angel gives John the Letter for the Church of Ephesus — 1047, Facundus';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Τῷ ἀγγέλῳ τῆς Ἐφεσίνης ἐκκλησίας γράψον,</p>
 
@@ -53,6 +52,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Tō angelō tēs Ephesinēs ekklēsias grapson,</p>
 
@@ -73,6 +73,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>To the messenger of the church in Ephesus write (the following):</p>
       <p>“This is what the One who holds the seven stars in His right hand and who walks amid the seven golden lampstands says, ‘I know your works (deeds), your exertion and your patient endurance; and (I know) that you cannot tolerate those who are bad and (I know) that you tested those who claim to be apostles — but are not — and found them to be false. And you have patient endurance and have endured because of (through) my name and you have not grown weary.’</p>

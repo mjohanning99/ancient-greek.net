@@ -15,22 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — ϛ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #6</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter5.php">Previous</a></li>
-    <li class="menu"><a href="chapter7.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Croesus, wreathed in laurel, painted on a red-figure amphora" src="/media/imgs/herodotus/CroesusPortrait.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/CroesusPortrait.jpg'" width="200" height="200">
-  <br>
-  <i>Portrait of Croesus, Attic red-figure amphora, painted ca. 500–490 BC.</i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — ϛ’';
+$chapter_title_en = 'Herodotus’ Histories — #6';
+$chapter_prev = 'chapter5.php';
+$chapter_next = 'chapter7.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/CroesusPortrait.webp';
+$chapter_image_alt = 'Croesus, wreathed in laurel, painted on a red-figure amphora';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/CroesusPortrait.jpg';
+$chapter_image_caption = 'Portrait of Croesus, Attic red-figure amphora, painted ca. 500–490 BC.';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -41,6 +38,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Κροῖσος ἦν Λυδὸς μὲν γένος, παῖς δὲ Ἀλυάττεω, τύραννος δὲ ἐθνέων τῶν ἐντός Ἅλυος ποταμοῦ, ὃς ῥέων ἀπὸ μεσαμβρίης μεταξὺ Συρίων τε καὶ Παφλαγόνων ἐξιεῖ πρὸς βορέην ἄνεμον ἐς τὸν Εὔξεινον καλεόμενον πόντον.</p>
 
@@ -51,6 +49,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kroisos ēn Lydos men genos, pais de Alyatteō, tyrannos de ethneōn tōn entos Halyos potamou, hos rheōn apo mesambriēs metaxy Syriōn te kai Paphlagonōn exiei pros boreēn anemon es ton Euxeinon kaleomenon ponton.</p>
 
@@ -61,6 +60,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>Croesus was of the line of Lydus, a child of Alyattes and the ruler of the people living on the Halys river. This river flows from the south (lit. mid day) between Syria and Paphlagonia and is sent out in the north into the Black Sea.</p>
 

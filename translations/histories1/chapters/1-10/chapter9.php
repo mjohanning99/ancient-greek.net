@@ -15,21 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — θ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #9</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter8.php">Previous</a></li> <li class="menu"><a href="chapter10.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="The ruins of the bath-gymnasium complex at Sardis" src="/media/imgs/herodotus/SardisGymnasium.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/SardisGymnasium.jpg'" width="200" height="200">
-  <br>
-  <i>The Bath-Gymnasium complex at Sardis, late 2nd - early 3rd century AD, Sardis, Turkey — <a href="https://commons.wikimedia.org/wiki/File:The_Bath-Gymnasium_complex_at_Sardis,_late_2nd_-_early_3rd_century_AD,_Sardis,_Turkey_(16477799584).jpg">Carole Raddato</a></i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — θ’';
+$chapter_title_en = 'Herodotus’ Histories — #9';
+$chapter_prev = 'chapter8.php';
+$chapter_next = 'chapter10.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/SardisGymnasium.webp';
+$chapter_image_alt = 'The ruins of the bath-gymnasium complex at Sardis';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/SardisGymnasium.jpg';
+$chapter_image_caption = 'The Bath-Gymnasium complex at Sardis, late 2nd - early 3rd century AD, Sardis, Turkey — <a href="https://commons.wikimedia.org/wiki/File:The_Bath-Gymnasium_complex_at_Sardis,_late_2nd_-_early_3rd_century_AD,_Sardis,_Turkey_(16477799584).jpg">Carole Raddato</a>';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -40,6 +38,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ὃ μὲν δὴ λέγων τοιαῦτα ἀπεμάχετο, ἀρρωδέων μὴ τί οἱ ἐξ αὐτῶν γένηται κακόν, ὃ δʼ ἀμείβετο τοῖσιδε. “θάρσεε, Γύγη, καὶ μὴ φοβεῦ μήτε ἐμέ, ὡς σέο πειρώμενος λέγω λόγον τόνδε, μήτε γυναῖκα τὴν ἐμήν, μὴ τὶ τοι ἐξ αὐτῆς γένηται βλάβος. ἀρχήν γὰρ ἐγὼ μηχανήσομαι οὕτω ὥστε μηδέ μαθεῖν μιν ὀφθεῖσαν ὑπὸ σεῦ.</p>
 
@@ -50,6 +49,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>HO men dē legōn toiauta apemacheto, arrōdeōn mē ti hoi ex autōn genētai kakon, ho dʼ ameibeto toiside. “tharsee, Gygē, kai mē phobeu mēte eme, hōs seo peirōmenos legō logon tonde, mēte gynaika tēn emēn, mē ti toi ex autēs genētai blabos. archēn gar egō mēchanēsomai houtō hōste mēde mathein min ophtheisan hypo seu.</p>
 
@@ -60,6 +60,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>He (Gyges) fought his master’s decision vehemently, fearing something bad might happen to him from his actions. Candaules, however, responds by saying, <q>Get a hold of yourself, Gyges! Do not be afraid of me — for I am only saying this to test you — nor of my wife nor fear that something bad will happpen to you because of her. For am I planning something so that she will never know she was seen by you.</p></q>
 

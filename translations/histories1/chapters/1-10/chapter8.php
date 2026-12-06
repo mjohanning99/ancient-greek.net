@@ -15,22 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — η’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #8</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter7.php">Previous</a></li>
-    <li class="menu"><a href="chapter9.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Fragment of an Assyrian clay tablet recording an embassy from Gyges to Ashurbanipal" src="/media/imgs/herodotus/GygesTablet.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/GygesTablet.jpg'" width="200" height="200">
-  <br>
-  <i>Fragment of a clay tablet, an account of the Egyptian campaigns of Ashurbanipal, King of Assyria (668-627 BC) and his reception of an embassy from Gyges from the <a href="https://www.britishmuseum.org/collection/object/W_K-2675">British Museum</a>.</i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — η’';
+$chapter_title_en = 'Herodotus’ Histories — #8';
+$chapter_prev = 'chapter7.php';
+$chapter_next = 'chapter9.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/GygesTablet.webp';
+$chapter_image_alt = 'Fragment of an Assyrian clay tablet recording an embassy from Gyges to Ashurbanipal';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/GygesTablet.jpg';
+$chapter_image_caption = 'Fragment of a clay tablet, an account of the Egyptian campaigns of Ashurbanipal, King of Assyria (668-627 BC) and his reception of an embassy from Gyges from the <a href="https://www.britishmuseum.org/collection/object/W_K-2675">British Museum</a>.';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -41,6 +38,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Οὗτως δὴ ὦν ὁ Κανδαύλης ἠράσθη τῆς ἑωυτοῦ γυναικός, ἐρασθεὶς δὲ ἐνόμιζέ οἱ εἶναι γυναῖκα πολλὸν πασέων καλλίστην. ὥστε δὲ ταῦτα νομίζων, ἦν γάρ οἱ τῶν αἰχμοφόρων Γύγης ὁ Δασκύλου ἀρεσκόμενος μάλιστα, τούτῳ τῷ Γύγῃ καὶ τὰ σπουδαιέστερα τῶν πρηγμάτων ὑπερετίθετο ὁ Κανδαύλης καὶ δὴ καὶ τὸ εἶδος τῆς γυναικὸς ὑπερεπαινέων.</p>
 
@@ -51,6 +49,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Houtos dē ōn ho Kandaulēs ērasthē tēs heōutou gynaikos, erastheis de enomize hoi einai gynaika pollon paseōn kallistēn. hōste de tauta nomizōn, ēn gar hoi tōn aichmophorōn Gygēs ho Daskylou areskomenos malista, toutō tō Gygē kai ta spoudaiestera tōn prēgmatōn hyperetitheto ho Kandaulēs kai dē kai to eidos tēs gynaikos hyperepaineōn.</p>
 
@@ -61,6 +60,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>Candaules loved his own wife; he fell in love with her so much, in fact, that he considered her to be the most beautiful of all. As he believed this, he greatly praised her beauty even to Gyges (son) of Dascylus, who was the bodyguard he was most satisfied with; so much so that he entrusted him even with the most serious and important matters.</p>
 

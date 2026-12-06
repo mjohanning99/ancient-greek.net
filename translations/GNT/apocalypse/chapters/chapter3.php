@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον γ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #3</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter2.php">Previous</a></li>
-    <li class="menu"><a href="chapter4.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Illumination from the Bamberg Apocalypse of John writing to the church at Laodicea" src="/media/imgs/GNT/revtrans/laodicealetter.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/laodicealetter.jpeg'" width="200" height="200">
-  <br>
-  <i>Das Sendschreiben an die Gemeinde von Laodizea (John writes to the Church at Laodicea) — 1000, Bamberger Apokalypse</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον γ’';
+$chapter_title_en = 'Revelation of John — #3';
+$chapter_prev = 'chapter2.php';
+$chapter_next = 'chapter4.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/laodicealetter.webp';
+$chapter_image_alt = 'Illumination from the Bamberg Apocalypse of John writing to the church at Laodicea';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/laodicealetter.jpeg';
+$chapter_image_caption = 'Das Sendschreiben an die Gemeinde von Laodizea (John writes to the Church at Laodicea) — 1000, Bamberger Apokalypse';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ τῷ ἀγγέλῳ τῆς ἐν Σάρδεσιν ἐκκλησίας γράψον,</p>
 
@@ -49,6 +48,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai tō angelō tēs en Sardesin ekklēsias grapson,</p>
 
@@ -65,6 +65,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And to the messenger of the church in Sardis write (the following):</p>
 

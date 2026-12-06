@@ -15,22 +15,18 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον β’</h1>
-  <h3 style="margin-bottom: 0px;">Gospel of John — #2</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter1.php">Previous</a></li>
-    <li class="menu"><a href="chapter3.php">Next</a></li>
-  </ul>
-
-  <i>November 2021</i>
-  <br><br>
-  
-</div>
+<?php
+$chapter_title_gr = 'Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον β’';
+$chapter_title_en = 'Gospel of John — #2';
+$chapter_prev = 'chapter1.php';
+$chapter_next = 'chapter3.php';
+$chapter_date = 'November 2021';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ τῇ ἡμέρᾳ τῇ τρίτῃ γάμος ἐγένετο ἐν Κανὰ τῆς Γαλιλαίας, καὶ ἦν ἡ μήτηρ τοῦ Ἰησοῦ ἐκεῖ· ἐκλήθη δὲ καὶ ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὸν γάμον. καὶ ὑστερήσαντος οἴνου λέγει ἡ μήτηρ τοῦ Ἰησοῦ πρὸς αὐτόν Οἶνον οὐκ ἔχουσιν. καὶ λέγει αὐτῇ ὁ Ἰησοῦς Τί ἐμοὶ καὶ σοί, γύναι; οὔπω ἥκει ἡ ὥρα μου. λέγει ἡ μήτηρ αὐτοῦ τοῖς διακόνοις Ὅ τι ἂν λέγῃ ὑμῖν, ποιήσατε. ἦσαν δὲ ἐκεῖ λίθιναι ὑδρίαι ἓξ κατὰ τὸν καθαρισμὸν τῶν Ἰουδαίων κείμεναι, χωροῦσαι ἀνὰ μετρητὰς δύο ἢ τρεῖς. λέγει αὐτοῖς ὁ Ἰησοῦς Γεμίσατε τὰς ὑδρίας ὕδατος. καὶ ἐγέμισαν αὐτὰς ἕως ἄνω. καὶ λέγει αὐτοῖς Ἀντλήσατε νῦν καὶ φέρετε τῷ ἀρχιτρικλίνῳ. οἱ δὲ ἤνεγκαν. ὡς δὲ ἐγεύσατο ὁ ἀρχιτρίκλινος τὸ ὕδωρ οἶνον γεγενημένον, καὶ οὐκ ᾔδει πόθεν ἐστίν, οἱ δὲ διάκονοι ᾔδεισαν οἱ ἠντληκότες τὸ ὕδωρ, φωνεῖ τὸν νυμφίον ὁ ἀρχιτρίκλινος καὶ λέγει αὐτῷ Πᾶς ἄνθρωπος πρῶτον τὸν καλὸν οἶνον τίθησιν, καὶ ὅταν μεθυσθῶσιν τὸν ἐλάσσω· σὺ τετήρηκας τὸν καλὸν οἶνον ἕως ἄρτι. Ταύτην ἐποίησεν ἀρχὴν τῶν σημείων ὁ Ἰησοῦς ἐν Κανὰ τῆς Γαλιλαίας καὶ ἐφανέρωσεν τὴν δόξαν αὐτοῦ, καὶ ἐπίστευσαν εἰς αὐτὸν οἱ μαθηταὶ αὐτοῦ.</p>
 
@@ -41,6 +37,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai tē hēmera tē tritē gamos egeneto en Kana tēs Galilaias, kai ēn hē mētēr tou Iēsou ekei; eklēthē de kai ho Iēsous kai hoi mathētai autou eis ton gamon. kai hysterēsantos oinou legei hē mētēr tou Iēsou pros auton Oinon ouk echousin. kai legei autē ho Iēsous Ti emoi kai soi, gynai? oupō hēkei hē hōra mou. legei hē mētēr autou tois diakonois HO ti an legē hymin, poiēsate. ēsan de ekei lithinai hydriai hex kata ton katharismon tōn Ioudaiōn keimenai, chōrousai ana metrētas dyo ē treis. legei autois ho Iēsous Gemisate tas hydrias hydatos. kai egemisan autas heōs anō. kai legei autois Antlēsate nyn kai pherete tō architriklinō. hoi de ēnenkan. hōs de egeusato ho architriklinos to hydōr oinon gegenēmenon, kai ouk ēdei pothen estin, hoi de diakonoi ēdeisan hoi ēntlēkotes to hydōr, phōnei ton nymphion ho architriklinos kai legei autō Pas anthrōpos prōton ton kalon oinon tithēsin, kai hotan methysthōsin ton elassō; sy tetērēkas ton kalon oinon heōs arti. Tautēn epoiēsen archēn tōn sēmeiōn ho Iēsous en Kana tēs Galilaias kai ephanerōsen tēn doxan autou, kai episteusan eis auton hoi mathētai autou.</p>
 
@@ -51,6 +48,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And on the third day there was a wedding in Cana of Galilee and Jesus’ mother was there; and even Jesus and his disciples were called into (invited to) the wedding. And being without wine (running out of wine, wanting wine), Jesus’ mother says to him, “They do not have any wine.” And Jesus says to her, “My dear woman, why do we have to do with this (lit. what to me and to you)? My time has not yet come.” And his mother says to the waiters, “Do whatever he tells you to do!” There were six water jars made out of stone — for the cleansing of the Jews — standing (around) and they were able to hold approximately two or three measures (80 - 120 litres) (of liquid) each. And Jesus tells them, “Fill the jars with water!”; and they filled them completely. And he tells them, “Draw out (some water) now and carry it to the master of the feast.” And they carried it over; and as the master of the feast tasted the water, it turned into wine and he did not know where it came from — the waiters carrying the water, however, knew. The master of the feast then calls the bridegroom and tells him, “Everyone (usually) drinks the good wine and — when they are (sufficiently) drunk — they then drink the lesser wine. You, however, have kept the good wine up until now.” This marked the beginning of the miracles which Jesus (did) in Cana of Galilee and revealed his glory; and his disciples believed in him. </p>
 

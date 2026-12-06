@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιθ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #19</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter18.php">Previous</a></li>
-    <li class="menu"><a href="chapter20.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Henry John Stock’s painting of the angel standing in the Sun" src="/media/imgs/GNT/revtrans/angelstandinginthesun.webp" width="210" height="210" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/angelstandinginthesun.jpg'" width="210" height="210">
-  <br>
-  <i>The Angel standing in the Sun — 1910, Henry John Stock</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιθ’';
+$chapter_title_en = 'Revelation of John — #19';
+$chapter_prev = 'chapter18.php';
+$chapter_next = 'chapter20.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/angelstandinginthesun.webp';
+$chapter_image_alt = 'Henry John Stock’s painting of the angel standing in the Sun';
+$chapter_image_width = 210;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/angelstandinginthesun.jpg';
+$chapter_image_caption = 'The Angel standing in the Sun — 1910, Henry John Stock';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Kαὶ μετὰ ταῦτα ἤκουσα φωνὴν ὄχλου πολλοῦ μεγάλην ἐν τῷ οὐρανῷ, λέγοντος, Ἀλληλούϊα· ἡ σωτηρία καὶ ἡ δόξα καὶ ἡ τιμὴ καὶ ἡ δύναμις τοῦ Θεοῦ ἡμῶν· <sup>2</sup>ὅτι ἀληθιναὶ καὶ δίκαιαι αἱ κρίσεις αὐτοῦ· ὅτι ἔκρινε τὴν πόρνην τὴν μεγάλην, ἥτις διέφθειρε τὴν γῆν ἐν τῇ πορνείᾳ αὐτῆς, καὶ ἐξεδίκησε τὸ αἷμα τῶν δούλων αὐτοῦ ἐκ τῆς χειρὸς αὐτῆς. <sup>3</sup>καὶ δεύτερον εἴρηκαν, Ἀλληλούϊα· καὶ ὁ καπνὸς αὐτῆς ἀναβαίνει εἰς τοὺς αἰῶνας τῶν αἰώνων. <sup>4</sup>καὶ ἔπεσαν οἱ πρεσβύτεροι οἱ εἴκοσι καὶ τέσσαρες, καὶ τὰ τέσσαρα ζῶα, καὶ προσεκύνησαν τῷ Θεῷ τῷ καθημένῳ ἐπὶ τοῦ θρόνου, λέγοντες, Ἀμήν· Ἀλληλούϊα. <sup>5</sup>καὶ φωνὴ ἐκ τοῦ θρόνου ἐξῆλθε, λέγουσα, Αἰνεῖτε τὸν Θεὸν ἡμῶν πάντες οἱ δοῦλοι αὐτοῦ, καὶ οἱ φοβούμενοι αὐτόν, καὶ οἱ μικροὶ καὶ οἱ μεγάλοι. <sup>6</sup>καὶ ἤκουσα ὡς φωνὴν ὄχλου πολλοῦ, καὶ ὡς φωνὴν ὑδάτων πολλῶν, καὶ ὡς φωνὴν βροντῶν ἰσχυρῶν, λέγοντας, Ἀλληλούϊα· ὅτι ἐβασίλευσε Κύριος ὁ Θεὸς ὁ παντοκράτωρ. <sup>7</sup>χαίρωμεν καὶ ἀγαλλιώμεθα, καὶ δῶμεν τὴν δόξαν αὐτῷ· ὅτι ἦλθεν ὁ γάμος τοῦ ἀρνίου, καὶ ἡ γυνὴ αὐτοῦ ἡτοίμασεν ἑαυτήν. <sup>8</sup>καὶ ἐδόθη αὐτῇ ἵνα περιβάληται βύσσινον καθαρὸν καὶ λαμπρόν· τὸ γὰρ βύσσινον τὰ δικαιώματά ἐστι τῶν ἁγίων. <sup>9</sup>καὶ λέγει μοι, Γράψον, Μακάριοι οἱ εἰς τὸ δεῖπνον τοῦ γάμου τοῦ ἀρνίου κεκλημένοι. καὶ λέγει μοι, Οὗτοι οἱ λόγοι ἀληθινοί τοῦ εἰσι Θεοῦ. <sup>10</sup>καὶ ἔπεσον ἔμπροσθεν τῶν ποδῶν αὐτοῦ προσκυνῆσαι αὐτῷ. καὶ λέγει μοι, Ὅρα μή· σύνδουλός σου εἰμὶ καὶ τῶν ἀδελφῶν σου τῶν ἐχόντων τὴν μαρτυρίαν τοῦ Ἰησοῦ· τῷ Θεῷ προσκύνησον· ἡ γὰρ μαρτυρία τοῦ Ἰησοῦ ἐστὶ τὸ πνεῦμα τῆς προφητείας.</p>
 
@@ -45,6 +44,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai meta tauta ēkousa phōnēn ochlou pollou megalēn en tō ouranō, legontos, Allēlouia; hē sōtēria kai hē doxa kai hē timē kai hē dynamis tou Theou hēmōn; <sup>2</sup>hoti alēthinai kai dikaiai hai kriseis autou; hoti ekrine tēn pornēn tēn megalēn, hētis diephtheire tēn gēn en tē porneia autēs, kai exedikēse to haima tōn doulōn autou ek tēs cheiros autēs. <sup>3</sup>kai deuteron eirēkan, Allēlouia; kai ho kapnos autēs anabainei eis tous aiōnas tōn aiōnōn. <sup>4</sup>kai epesan hoi presbyteroi hoi eikosi kai tessares, kai ta tessara zōa, kai prosekynēsan tō Theō tō kathēmenō epi tou thronou, legontes, Amēn; Allēlouia. <sup>5</sup>kai phōnē ek tou thronou exēlthe, legousa, Aineite ton Theon hēmōn pantes hoi douloi autou, kai hoi phoboumenoi auton, kai hoi mikroi kai hoi megaloi. <sup>6</sup>kai ēkousa hōs phōnēn ochlou pollou, kai hōs phōnēn hydatōn pollōn, kai hōs phōnēn brontōn ischyrōn, legontas, Allēlouia; hoti ebasileuse Kyrios ho Theos ho pantokratōr. <sup>7</sup>chairōmen kai agalliōmetha, kai dōmen tēn doxan autō; hoti ēlthen ho gamos tou arniou, kai hē gynē autou hētoimasen heautēn. <sup>8</sup>kai edothē autē hina peribalētai byssinon katharon kai lampron; to gar byssinon ta dikaiōmata esti tōn hagiōn. <sup>9</sup>kai legei moi, Grapson, Makarioi hoi eis to deipnon tou gamou tou arniou keklēmenoi. kai legei moi, Houtoi hoi logoi alēthinoi tou eisi Theou. <sup>10</sup>kai epeson emprosthen tōn podōn autou proskynēsai autō. kai legei moi, Hora mē; syndoulos sou eimi kai tōn adelphōn sou tōn echontōn tēn martyrian tou Iēsou; tō Theō proskynēson; hē gar martyria tou Iēsou esti to pneuma tēs prophēteias.</p>
 
@@ -57,6 +57,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>Hereafter I heard (something that was) like a great voice of a large crowd in Heaven saying, “Hallelujah. Salvation and glory and power of our God (be to God?), for his judgements are true and just; for he judged the great prostitute who corrupted the Earth in her sexual immorality and he has avenged the blood of his servants from (on?) her hand. </p>
 

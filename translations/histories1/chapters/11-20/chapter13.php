@@ -15,22 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — ιγ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #13</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter12.php">Previous</a></li>
-    <li class="menu"><a href="chapter14.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Claude Lorrain’s painting of Delphi with a sacrificial procession" src="/media/imgs/herodotus/VeduteVonDelphi.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/VeduteVonDelphi.jpg'" width="200" height="200">
-  <br>
-  <i>Vedute von Delphi mit einer Opferprozession (View of Delphi with Sacrificial Procession) — Claude Lorrain (17th century).</i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — ιγ’';
+$chapter_title_en = 'Herodotus’ Histories — #13';
+$chapter_prev = 'chapter12.php';
+$chapter_next = 'chapter14.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/VeduteVonDelphi.webp';
+$chapter_image_alt = 'Claude Lorrain’s painting of Delphi with a sacrificial procession';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/VeduteVonDelphi.jpg';
+$chapter_image_caption = 'Vedute von Delphi mit einer Opferprozession (View of Delphi with Sacrificial Procession) — Claude Lorrain (17th century).';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -41,6 +38,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ἒσχε δὲ τὴν βασιληίην καὶ ἐκρατύνθη ἐκ τοῦ ἐν Δελφοῖσι χρηστηρίου. ὡς γὰρ δὴ οἱ Λυδοὶ δεινόν ἐποιεῦντο τὸ Κανδαύλεω πάθος καὶ ἐν ὅπλοισι ἦσαν, συνέβησαν ἐς τὠυτὸ οἳ τε τοῦ Γύγεω στασιῶται καί οἱ λοιποὶ Λυδοί, ἤν μὲν τὸ χρηστήριον ἀνέλῃ μιν βασιλέα εἶναι Λυδῶν, τόν δὲ βασιλεύειν, ἤν δὲ μή, ἀποδοῦναι ὀπίσω ἐς Ἡρακλείδας τὴν ἀρχήν.</p>
 
@@ -49,6 +47,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Esche de tēn basilēiēn kai ekratynthē ek tou en Delphoisi chrēstēriou. hōs gar dē hoi Lydoi deinon epoieunto to Kandauleō pathos kai en hoploisi ēsan, synebēsan es tōuto hoi te tou Gygeō stasiōtai kai hoi loipoi Lydoi, ēn men to chrēstērion anelē min basilea einai Lydōn, ton de basileuein, ēn de mē, apodounai opisō es Hērakleidas tēn archēn.</p>
 
@@ -57,6 +56,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>He took over the reign, which was strenghthened by the Oracle at Delphi; for the Lydians considered the suffering of Candaules a terrible thing and they were, therefore, armed; so both Gyges’ supporters and the rest of the Lydians agreed that if the Oracle should consider him to be the king, he will be; should the Oracle decide against his being being king, the reign would fall back to the Heraclids.</p>
 

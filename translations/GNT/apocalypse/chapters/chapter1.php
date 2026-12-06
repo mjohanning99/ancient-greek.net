@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον α’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #1</h3>
-
-  <ul class="menu">
-    <li class="menu">Previous</li>
-    <li class="menu"><a href="chapter2.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Gebhard Fugel’s painting of John beholding the Son of Man in a blaze of light" src="/media/imgs/GNT/revtrans/Menschensohn.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/Menschensohn.jpg'" width="200" height="200">
-  <br>
-  <i>Menschensohn (Son of Man) — 1933, Gebhardt Fugel</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον α’';
+$chapter_title_en = 'Revelation of John — #1';
+$chapter_prev = null;
+$chapter_next = 'chapter2.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/Menschensohn.webp';
+$chapter_image_alt = 'Gebhard Fugel’s painting of John beholding the Son of Man in a blaze of light';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/Menschensohn.jpg';
+$chapter_image_caption = 'Menschensohn (Son of Man) — 1933, Gebhardt Fugel';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ Θεός δεῖξαι τοῖς δούλοις αὐτοῦ, ἃ δεῖ γενέσθαι ἐν τάχει, καὶ ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ τῷ δούλῳ αὐτοῦ Ἰωάννῃ, <sup>2</sup>ὃς ἐμαρτύρησε τὸν λόγον τοῦ Θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ Χριστοῦ, ὅσα τε εἶδε. <sup>3</sup>μακάριος ὁ ἀναγινώσκων, καὶ οἱ ἀκούοντες τοὺς λόγους τῆς προφητείας καὶ τηροῦντες τὰ ἐν αὐτῇ γεγραμμένα· ὁ γὰρ καιρὸς ἐγγύς.</p>
 
@@ -45,6 +44,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Apokalypsis Iēsou Christou, hēn edōken autō ho Theos deixai tois doulois autou, ha dei genesthai en tachei, kai esēmanen aposteilas dia tou angelou autou tō doulō autou Iōannē, <sup>2</sup>hos emartyrēse ton logon tou Theou kai tēn martyrian Iēsou Christou, hosa te eide. <sup>3</sup>makarios ho anaginōskōn, kai hoi akouontes tous logous tēs prophēteias kai tērountes ta en autē gegrammena; ho gar kairos engys.</p>
 
@@ -57,6 +57,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>The Revelation of Jesus Christ, which God gave Him to show His servants what must soon happen; and He made it known through the sending of His messenger to His servant John, who confirms everything that he saw, namely the word of God and the testimony of Jesus Christ. Blessed is the reader and the people who listen to the words of the prophecy and (blessed is) the one who heeds what is written in it (the prophecy), for the time is near.</p>
 

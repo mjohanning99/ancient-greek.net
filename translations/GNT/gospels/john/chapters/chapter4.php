@@ -15,21 +15,18 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον δ’</h1>
-  <h3 style="margin-bottom: 0px;">Gospel of John — #4</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter3.php">Previous</a></li>
-    <li class="menu">Next</li>
-  </ul>
-
-  <i>December 2021</i>
-  <br><br>
-</div>
+<?php
+$chapter_title_gr = 'Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον δ’';
+$chapter_title_en = 'Gospel of John — #4';
+$chapter_prev = 'chapter3.php';
+$chapter_next = null;
+$chapter_date = 'December 2021';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
     <p>Ὡς οὖν ἔγνω ὁ Κύριος ὅτι ἤκουσαν οἱ Φαρισαῖοι ὅτι Ἰησοῦς πλείονας μαθητὰς ποιεῖ καὶ βαπτίζει ἢ Ἰωάνης, —καίτοιγε Ἰησοῦς αὐτὸς οὐκ ἐβάπτιζεν ἀλλ’ οἱ μαθηταὶ αὐτοῦ, — ἀφῆκεν τὴν Ἰουδαίαν καὶ ἀπῆλθεν πάλιν εἰς τὴν Γαλιλαίαν. Ἔδει δὲ αὐτὸν διέρχεσθαι διὰ τῆς Σαμαρίας. ἔρχεται οὖν εἰς πόλιν τῆς Σαμαρίας λεγομένην Συχὰρ, πλησίον τοῦ χωρίου ὃ ἔδωκεν Ἰακὼβ Ἰωσὴφ τῷ υἱῷ αὐτοῦ· ἦν δὲ ἐκεῖ πηγὴ τοῦ Ἰακώβ. ὁ οὖν Ἰησοῦς κεκοπιακὼς ἐκ τῆς ὁδοιπορίας ἐκαθέζετο οὕτως ἐπὶ τῇ πηγῇ· ὥρα ἦν ὡς ἕκτη. </p>
 
@@ -48,6 +45,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
     <p>Hōs oun egnō ho Kyrios hoti ēkousan hoi Pharisaioi hoti Iēsous pleionas mathētas poiei kai baptizei ē Iōanēs, —kaitoige Iēsous autos ouk ebaptizen all’ hoi mathētai autou, — aphēken tēn Ioudaian kai apēlthen palin eis tēn Galilaian. Edei de auton dierchesthai dia tēs Samarias. erchetai oun eis polin tēs Samarias legomenēn Sychar, plēsion tou chōriou ho edōken Iakōb Iōsēph tō huiō autou; ēn de ekei pēgē tou Iakōb. ho oun Iēsous kekopiakōs ek tēs hodoiporias ekathezeto houtōs epi tē pēgē; hōra ēn hōs hektē. </p>
 
@@ -66,6 +64,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
     <p>When the Lord, therefore, knew that the Pharisees had heard that Jesus was making and baptising more disciples than John — even tough Jesus did not baptise (them) himself —, he left Judea and left for Galilee. (In order to get there), he had to walk through Samaria. He went, then, to a city of Samaria called Sychar (which was) close to the region which Jacob gave to Joseph, his son; (and) there was a well of Jacob’s there (or Jacob’s Well). Jesus, therefore, having grown weary (tired) because of his journey, sat down upon the well (when the) time was approximately six (roughly noon).</p>
 

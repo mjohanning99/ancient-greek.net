@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιδ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #14</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter13.php">Previous</a></li>
-    <li class="menu"><a href="chapter15.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Woodcut from Luther’s Bible of the harvest of the world" src="/media/imgs/GNT/revtrans/harvestoftheworld.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/harvestoftheworld.jpg'" width="300" height="300">
-  <br>
-  <i>The Harvest of the World — 1530, illustration from the Lutherbibel</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιδ’';
+$chapter_title_en = 'Revelation of John — #14';
+$chapter_prev = 'chapter13.php';
+$chapter_next = 'chapter15.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/harvestoftheworld.webp';
+$chapter_image_alt = 'Woodcut from Luther’s Bible of the harvest of the world';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/harvestoftheworld.jpg';
+$chapter_image_caption = 'The Harvest of the World — 1530, illustration from the Lutherbibel';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ εἶδον, καὶ ἰδού, τὸ ἀρνίον ἑστηκὸς ἐπὶ τὸ ὄρος Σιών, καὶ μετ’ αὐτοῦ ἑκατὸν τεσσαρακοντατέσσαρες χιλιάδες, ἔχουσαι τὸ ὄνομα τοῦ πατρὸς αὐτοῦ γεγραμμένον ἐπὶ τῶν μετώπων αὐτῶν. <sup>2</sup>καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ, ὡς φωνὴν ὑδάτων πολλῶν, καὶ ὡς φωνὴν βροντῆς μεγάλης· καὶ φωνὴν ἤκουσα κιθαρῳδῶν κιθαριζόντων ἐν ταῖς κιθάραις αὐτῶν. <sup>3</sup>καὶ ᾄδουσιν ὡς ᾠδὴν καινὴν ἐνώπιον τοῦ θρόνου, καὶ ἐνώπιον τῶν τεσσάρων ζώων καὶ τῶν πρεσβυτέρων· καὶ οὐδεὶς ἠδύνατο μαθεῖν τὴν ᾠδήν, εἰ μὴ αἱ ἑκατὸν τεσσαρακοντατέσσαρες χιλιάδες, οἱ ἠγορασμένοι ἀπὸ τῆς γῆς. <sup>4</sup>οὗτοί εἰσιν οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν· παρθένοι γάρ εἰσιν. οὗτοί εἰσιν οἱ ἀκολουθοῦντες τῷ ἀρνίῳ ὅπου ἂν ὑπάγῃ. οὗτοι ἠγοράσθησαν ἀπὸ τῶν ἀνθρώπων, ἀπαρχὴ τῷ Θεῷ καὶ τῷ ἀρνίῳ· <sup>5</sup>καὶ ἐν τῷ στόματι αὐτῶν οὐχ εὑρέθη δόλος· ἄμωμοι γάρ εἰσιν ἐνώπιον τοῦ θρόνου τοῦ Θεοῦ.</p>
 
@@ -51,6 +50,7 @@ $page_type = "article";
 </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai eidon, kai idou, to arnion hestēkos epi to oros Siōn, kai met’ autou hekaton tessarakontatessares chiliades, echousai to onoma tou patros autou gegrammenon epi tōn metōpōn autōn. <sup>2</sup>kai ēkousa phōnēn ek tou ouranou, hōs phōnēn hydatōn pollōn, kai hōs phōnēn brontēs megalēs; kai phōnēn ēkousa kitharōdōn kitharizontōn en tais kitharais autōn. <sup>3</sup>kai adousin hōs ōdēn kainēn enōpion tou thronou, kai enōpion tōn tessarōn zōōn kai tōn presbyterōn; kai oudeis ēdynato mathein tēn ōdēn, ei mē hai hekaton tessarakontatessares chiliades, hoi ēgorasmenoi apo tēs gēs. <sup>4</sup>houtoi eisin hoi meta gynaikōn ouk emolynthēsan; parthenoi gar eisin. houtoi eisin hoi akolouthountes tō arniō hopou an hypagē. houtoi ēgorasthēsan apo tōn anthrōpōn, aparchē tō Theō kai tō arniō; <sup>5</sup>kai en tō stomati autōn ouch heurethē dolos; amōmoi gar eisin enōpion tou thronou tou Theou.</p>
 
@@ -69,6 +69,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I saw — and look! — the Lamb standing upon the mountain (called) Zion (upon Mount Zion) and (there were) with Him one-hundred forty-four thousand (all of them) having His name and the name of His Father written upon their foreheads. And I heard a voice (coming) from Heaven (and it was) as a voice of many waters and as a voice of a great thunder; and the voice which I heard (was) like a harpist playing (a song) on his harps.</p>
 

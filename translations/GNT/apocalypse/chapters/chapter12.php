@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιβ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #12</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter11.php">Previous</a></li>
-    <li class="menu"><a href="chapter13.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="William Blake’s watercolour of the great red dragon and the woman clothed with the Sun" src="/media/imgs/GNT/revtrans/dragonwomansun.webp" width="210" height="210" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/dragonwomansun.jpg'" width="210" height="210">
-  <br>
-  <i>The Great Red Dragon and the Woman Clothed with the Sun — 1803 – 1805, Wiliam Blake</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιβ’';
+$chapter_title_en = 'Revelation of John — #12';
+$chapter_prev = 'chapter11.php';
+$chapter_next = 'chapter13.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/dragonwomansun.webp';
+$chapter_image_alt = 'William Blake’s watercolour of the great red dragon and the woman clothed with the Sun';
+$chapter_image_width = 210;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/dragonwomansun.jpg';
+$chapter_image_caption = 'The Great Red Dragon and the Woman Clothed with the Sun — 1803 – 1805, Wiliam Blake';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ σημεῖον μέγα ὤφθη ἐν τῷ οὐρανῷ, γυνὴ περιβεβλημένη τὸν ἥλιον, καὶ ἡ σελήνη ὑποκάτω τῶν ποδῶν αὐτῆς, καὶ ἐπὶ τῆς κεφαλῆς αὐτῆς στέφανος ἀστέρων δώδεκα· <sup>2</sup>καὶ ἐν γαστρὶ ἔχουσα, κράζει ὠδίνουσα, καὶ βασανιζομένη τεκεῖν. <sup>3</sup>καὶ ὤφθη ἄλλο σημεῖον ἐν τῷ οὐρανῷ, καὶ ἰδού, δράκων μέγας πυρρός, ἔχων κεφαλὰς ἑπτὰ καὶ κέρατα δέκα, καὶ ἐπὶ τὰς κεφαλὰς αὐτοῦ διαδήματα ἑπτά. <sup>4</sup>καὶ ἡ οὐρὰ αὐτοῦ σύρει τὸ τρίτον τῶν ἀστέρων τοῦ οὐρανοῦ, καὶ ἔβαλεν αὐτοὺς εἰς τὴν γῆν· καὶ ὁ δράκων ἕστηκεν ἐνώπιον τῆς γυναικὸς τῆς μελλούσης τεκεῖν, ἵνα, ὅταν τέκῃ, τὸ τέκνον αὐτῆς καταφάγῃ. <sup>5</sup>καὶ ἔτεκεν υἱόν ἄρρενα, ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ· καὶ ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν Θεὸν καὶ πρὸς τὸν θρόνον αὐτοῦ. <sup>6</sup>καὶ ἡ γυνὴ ἔφυγεν εἰς τὴν ἔρημον, ὅπου ἔχει ἐκεῖ τόπον ἡτοιμασμένον ἀπὸ τοῦ Θεοῦ, ἵνα ἐκεῖ τρέφωσιν αὐτὴν ἡμέρας χιλίας διακοσίας ἑξήκοντα.</p>
 
@@ -43,6 +42,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai sēmeion mega ōphthē en tō ouranō, gynē peribeblēmenē ton hēlion, kai hē selēnē hypokatō tōn podōn autēs, kai epi tēs kephalēs autēs stephanos asterōn dōdeka; <sup>2</sup>kai en gastri echousa, krazei ōdinousa, kai basanizomenē tekein. <sup>3</sup>kai ōphthē allo sēmeion en tō ouranō, kai idou, drakōn megas pyrros, echōn kephalas hepta kai kerata deka, kai epi tas kephalas autou diadēmata hepta. <sup>4</sup>kai hē oura autou syrei to triton tōn asterōn tou ouranou, kai ebalen autous eis tēn gēn; kai ho drakōn hestēken enōpion tēs gynaikos tēs mellousēs tekein, hina, hotan tekē, to teknon autēs kataphagē. <sup>5</sup>kai eteken huion arrena, hos mellei poimainein panta ta ethnē en rhabdō sidēra; kai hērpasthē to teknon autēs pros ton Theon kai pros ton thronon autou. <sup>6</sup>kai hē gynē ephygen eis tēn erēmon, hopou echei ekei topon hētoimasmenon apo tou Theou, hina ekei trephōsin autēn hēmeras chilias diakosias hexēkonta.</p>
 
@@ -53,6 +53,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And a great sign appeared in Heaven (and it was a) woman wearing the Sun, and the Moon was beneath her feet and upon her head (was a) crown (made out) of twelve stars. And she was pregnant; and she cried out — because she was in labour — and (she was) tormented (greatly) (because she was about) to give birth. </p>
 

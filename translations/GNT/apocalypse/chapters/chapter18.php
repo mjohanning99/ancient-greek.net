@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιη’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #18</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter17.php">Previous</a></li>
-    <li class="menu"><a href="chapter19.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Gustave Doré’s engraving of fallen Babylon" src="/media/imgs/GNT/revtrans/fallenbabylon.webp" width="210" height="210" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/fallenbabylon.jpg'" width="210" height="210">
-  <br>
-  <i>Babylon Fallen — 1866, Gustave Doré</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιη’';
+$chapter_title_en = 'Revelation of John — #18';
+$chapter_prev = 'chapter17.php';
+$chapter_next = 'chapter19.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/fallenbabylon.webp';
+$chapter_image_alt = 'Gustave Doré’s engraving of fallen Babylon';
+$chapter_image_width = 210;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/fallenbabylon.jpg';
+$chapter_image_caption = 'Babylon Fallen — 1866, Gustave Doré';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ μετὰ ταῦτα εἶδον ἄλλον ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ, ἔχοντα ἐξουσίαν μεγάλην· καὶ ἡ γῆ ἐφωτίσθη ἐκ τῆς δόξης αὐτοῦ. <sup>2</sup>καὶ ἔκραξεν ἐν ἰσχύϊ, φωνῇ μεγάλη, λέγων, Ἔπεσεν, ἔπεσε Βαβυλὼν ἡ μεγάλη, καὶ ἐγένετο κατοικητήριον δαιμόνων, καὶ φυλακὴ παντὸς πνεύματος ἀκαθάρτου, καὶ φυλακὴ παντὸς ὀρνέου ἀκαθάρτου καὶ μεμισημένου. <sup>3</sup>ὅτι ἐκ τοῦ οἴνου τοῦ θυμοῦ τῆς πορνείας αὐτῆς πέπωκε πάντα τὰ ἔθνη, καὶ οἱ βασιλεῖς τῆς γῆς μετ’ αὐτῆς ἐπόρνευσαν, καὶ οἱ ἔμποροι τῆς γῆς ἐκ τῆς δυνάμεως τοῦ στρήνους αὐτῆς ἐπλούτησαν.</p>
 
@@ -43,6 +42,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai meta tauta eidon allon angelon katabainonta ek tou ouranou, echonta exousian megalēn; kai hē gē ephōtisthē ek tēs doxēs autou. <sup>2</sup>kai ekraxen en ischui, phōnē megalē, legōn, Epesen, epese Babylōn hē megalē, kai egeneto katoikētērion daimonōn, kai phylakē pantos pneumatos akathartou, kai phylakē pantos orneou akathartou kai memisēmenou. <sup>3</sup>hoti ek tou oinou tou thymou tēs porneias autēs pepōke panta ta ethnē, kai hoi basileis tēs gēs met’ autēs eporneusan, kai hoi emporoi tēs gēs ek tēs dynameōs tou strēnous autēs eploutēsan.</p>
 
@@ -53,6 +53,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>After this I saw another angel coming down from Heaven, having (a) great authority; and the Earth was illuminated through his glory. And he shouted in a strong voice saying, “The great Babylon, it fell, it fell. And it became (was) a dwelling place of demons and a prison of every unclean spirit and a prison of every unclean and hateful bird; for from the wine of the wrath of her sexual immorality have drunk all the nations, and the kings of the Earth committed adultery with her and the merchants of the Earth became rich from the power of her sensuality (luxury). </p>
 

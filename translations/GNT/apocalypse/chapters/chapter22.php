@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον κβ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #22</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter21.php">Previous</a></li>
-    <li class="menu">Next</li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="John Martin’s painting of the Celestial City and the river of bliss" src="/media/imgs/GNT/revtrans/riveroflife.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/riveroflife.jpeg'" width="300" height="300">
-  <br>
-  <i>The Celestial City and the River of Bliss — 1841, John Martin</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον κβ’';
+$chapter_title_en = 'Revelation of John — #22';
+$chapter_prev = 'chapter21.php';
+$chapter_next = null;
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/riveroflife.webp';
+$chapter_image_alt = 'John Martin’s painting of the Celestial City and the river of bliss';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/riveroflife.jpeg';
+$chapter_image_caption = 'The Celestial City and the River of Bliss — 1841, John Martin';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ ἔδειξέν μοι ποταμὸν ὕδατος ζωῆς λαμπρὸν ὡς κρύσταλλον, ἐκπορευόμενον ἐκ τοῦ θρόνου τοῦ θεοῦ καὶ τοῦ ἀρνίου.</p>
 
@@ -57,6 +56,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai edeixen moi potamon hydatos zōēs lampron hōs krystallon, ekporeuomenon ek tou thronou tou theou kai tou arniou.</p>
 
@@ -81,6 +81,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And he showed me a river of water of life (and it was) as pure as a crystal; (and the river was) coming out of the throne of God and of the Lamb. And in the middle of its (the city’s) road, and from here and from there around the river (on either side / both sides of the river), there was a tree of life (which was) making (i. e. bearing) twelve (types of?) fruit; (and) each month it yields the according fruit (of that particular month) and its leaves are for the healing of the nations. </p>
 

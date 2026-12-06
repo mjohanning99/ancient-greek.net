@@ -15,22 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1 style="margin-bottom: 0px;">Ἱστορίαι Ἡροδότου — α’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #1</h3>
-
-  <ul class="menu">
-    <li class="menu">Previous</li>
-    <li class="menu"><a href="chapter2.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="View from the Heraion of Argos across the Inachos plain" src="/media/imgs/herodotus/ArgosHeraionPlain.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/ArgosHeraionPlain.jpg'" width="200" height="200">
-  <br>
-  <i>View from the Heraion of Argos into the Inachos plain by <a href="https://commons.wikimedia.org/wiki/File:Argos_Heraion_Plain.jpg">Sarah Murray</a> (CC BY-SA 2.0)</i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — α’';
+$chapter_title_en = 'Herodotus’ Histories — #1';
+$chapter_prev = null;
+$chapter_next = 'chapter2.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/ArgosHeraionPlain.webp';
+$chapter_image_alt = 'View from the Heraion of Argos across the Inachos plain';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/ArgosHeraionPlain.jpg';
+$chapter_image_caption = 'View from the Heraion of Argos into the Inachos plain by <a href="https://commons.wikimedia.org/wiki/File:Argos_Heraion_Plain.jpg">Sarah Murray</a> (CC BY-SA 2.0)';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -41,6 +38,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
         <p>Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε, ὡς μήτε τὰ γενόμενα ἐξ ἀνθρώπων τῷ χρόνῳ ἐξίτηλα γένηται, μήτε ἔργα μεγάλα τε καὶ θωμαστά, τὰ μὲν Ἕλλησι τὰ δὲ βαρβάροισι ἀποδεχθέντα, ἀκλεᾶ γένηται, τά τε ἄλλα καὶ δι᾽ ἣν αἰτίην ἐπολέμησαν ἀλλήλοισι.</p>
 
@@ -49,6 +47,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Hērodotou Halikarnēsseos historiēs apodexis hēde, hōs mēte ta genomena ex anthrōpōn tō chronō exitēla genētai, mēte erga megala te kai thōmasta, ta men Hellēsi ta de barbaroisi apodechthenta, aklea genētai, ta te alla kai di᾽ hēn aitiēn epolemēsan allēloisi.</p>
 
@@ -57,6 +56,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>Herodotus of (the town of) Halicarnassus here presents his research (inquiries, examinations) so that, firstly, men’s feats are prevented from becoming forgotten (and fading away); and, secondly, to avoid that the great and wondrous deeds, of which some were exhibited by the Greeks and others by foreigners (barbarians), will lose their due fame. The latter includes, especially, the reasons for their (Greeks and foreigners) waging war against one another.</p>
 

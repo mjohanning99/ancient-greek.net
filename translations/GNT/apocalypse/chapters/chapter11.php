@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ια’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #11</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter10.php">Previous</a></li>
-    <li class="menu"><a href="chapter12.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Illustration from the Augsburger Wunderzeichenbuch of the bodies of the two witnesses" src="/media/imgs/GNT/revtrans/twowitnesses.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/twowitnesses.jpg'" width="300" height="300">
-  <br>
-  <i>The bodies of the two witnesses — Augsburger Wunderzeichenbuch, 1552</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ια’';
+$chapter_title_en = 'Revelation of John — #11';
+$chapter_prev = 'chapter10.php';
+$chapter_next = 'chapter12.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/twowitnesses.webp';
+$chapter_image_alt = 'Illustration from the Augsburger Wunderzeichenbuch of the bodies of the two witnesses';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/twowitnesses.jpg';
+$chapter_image_caption = 'The bodies of the two witnesses — Augsburger Wunderzeichenbuch, 1552';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ ἐδόθη μοι κάλαμος ὅμοιος ῥάβδῳ, καὶ ὀ ἄγγελος εἱστήκει, λέγων, Ἔγειραι, καὶ μέτρησον τὸν ναὸν τοῦ Θεοῦ, καὶ τὸ θυσιαστήριον, καὶ τοὺς προσκυνοῦντας ἐν αὐτῷ· <sup>2</sup>καὶ τὴν αὐλὴν τὴν ἔξωθεν τοῦ ναοῦ ἔκβαλε ἔξω, καὶ μὴ αὐτὴν μετρήσῃς, ὅτι ἐδόθη τοῖς ἔθνεσι· καὶ τὴν πόλιν τὴν ἁγίαν πατήσουσι μῆνας τεσσαράκοντα δύο. <sup>3</sup>καὶ δώσω τοῖς δυσὶ μάρτυσί μου, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα περιβεβλημένοι σάκκους. <sup>4</sup>οὗτοί εἰσιν αἱ δύο ἐλαῖαι, καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ Θεοῦ τῆς γῆς ἑστῶσαι. <sup>5</sup>καὶ εἴ τις αὐτοὺς θέλῃ ἀδικῆσαι, πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶν, καὶ κατεσθίει τοὺς ἐχθροὺς αὐτῶν· καὶ εἴ τις αὐτοὺς θέλῃ ἀδικῆσαι, οὕτω δεῖ αὐτὸν ἀποκτανθῆναι. <sup>6</sup>οὗτοι ἔχουσιν ἐξουσίαν κλεῖσαι τὸν οὐρανόν, ἵνα μὴ βρέχῃ ὑετὸς ἐν ἡμέρας αὐτῶν τῆς προφητείας· καὶ ἐξουσίαν ἔχουσιν ἐπὶ τῶν ὑδάτων, στρέφειν αὐτὰ εἰς αἷμα καὶ πατάξαι τὴν γῆν πάσῃ πληγῇ, ὁσάκις ἐὰν θελήσωσι. <sup>7</sup>καὶ ὅταν τελέσωσι τὴν μαρτυρίαν αὐτῶν, τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου ποιήσει πόλεμον μετ’ αὐτῶν, καὶ νικήσει αὐτούς, καὶ ἀποκτενεῖ αὐτούς. <sup>8</sup>καὶ τὰ πτώματα αὐτῶν ἐπὶ τῆς πλατείας πόλεως τῆς μεγάλης, ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος, ὅπου καὶ ὁ Κύριος ἡμῶν ἐσταυρώθη. <sup>9</sup>καὶ βλέπουσιν ἐκ τῶν λαῶν καὶ φυλῶν καὶ γλωσσῶν καὶ ἐθνῶν τὰ πτώματα αὐτῶν ἡμέρας τρεῖς καὶ ἥμισυ, καὶ τὰ πτώματα αὐτῶν οὐκ ἀφήσουσι τεθῆναι εἰς μνήματα. <sup>10</sup>καὶ οἱ κατοικοῦντες ἐπὶ τῆς γῆς χαροῦσιν ἐπ’ αὐτοῖς, καὶ εὐφρανθήσονται, καὶ δῶρα πέμψουσιν ἀλλήλοις, ὅτι οὗτοι οἱ δύο προφῆται ἐβασάνισαν τοὺς κατοικοῦντας ἐπὶ τῆς γῆς. <sup>11</sup>καὶ μετὰ τὰς τρεῖς ἡμέρας καὶ ἥμισυ, πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ εἰσῆλθεν ἐπ’ αὐτούς, καὶ ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν, καὶ φόβος μέγας ἔπεσεν ἐπὶ τοὺς θεωροῦντας αὐτούς. <sup>12</sup>καὶ ἤκουσαν φωνὴν μεγάλην ἐκ τοῦ οὐρανοῦ, λέγουσαν αὐτοῖς, Ἀνάβητε ὧδε. καὶ ἀνέβησαν εἰς τὸν οὐρανὸν ἐν τῇ νεφέλῃ, καὶ ἐθεώρησαν αὐτοὺς οἱ ἐχθροὶ αὐτῶν. <sup>13</sup>καὶ ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐγένετο σεισμὸς μέγας, καὶ τὸ δέκατον τῆς πόλεως ἔπεσε, καὶ ἀπεκτάνθησαν ἐν τῷ σεισμῷ ὀνόματα ἀνθρώπων, χιλιάδες ἑπτά· καὶ οἱ λοιποὶ ἔμφοβοι ἐγένοντο, καὶ ἔδωκαν δόξαν τῷ Θεῷ τοῦ οὐρανοῦ.</p>
 
@@ -45,6 +44,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai edothē moi kalamos homoios rhabdō, kai o angelos heistēkei, legōn, Egeirai, kai metrēson ton naon tou Theou, kai to thysiastērion, kai tous proskynountas en autō; <sup>2</sup>kai tēn aulēn tēn exōthen tou naou ekbale exō, kai mē autēn metrēsēs, hoti edothē tois ethnesi; kai tēn polin tēn hagian patēsousi mēnas tessarakonta dyo. <sup>3</sup>kai dōsō tois dysi martysi mou, kai prophēteusousin hēmeras chilias diakosias hexēkonta peribeblēmenoi sakkous. <sup>4</sup>houtoi eisin hai dyo elaiai, kai hai dyo lychniai hai enōpion tou Theou tēs gēs hestōsai. <sup>5</sup>kai ei tis autous thelē adikēsai, pyr ekporeuetai ek tou stomatos autōn, kai katesthiei tous echthrous autōn; kai ei tis autous thelē adikēsai, houtō dei auton apoktanthēnai. <sup>6</sup>houtoi echousin exousian kleisai ton ouranon, hina mē brechē hyetos en hēmeras autōn tēs prophēteias; kai exousian echousin epi tōn hydatōn, strephein auta eis haima kai pataxai tēn gēn pasē plēgē, hosakis ean thelēsōsi. <sup>7</sup>kai hotan telesōsi tēn martyrian autōn, to thērion to anabainon ek tēs abyssou poiēsei polemon met’ autōn, kai nikēsei autous, kai apoktenei autous. <sup>8</sup>kai ta ptōmata autōn epi tēs plateias poleōs tēs megalēs, hētis kaleitai pneumatikōs Sodoma kai Aigyptos, hopou kai ho Kyrios hēmōn estaurōthē. <sup>9</sup>kai blepousin ek tōn laōn kai phylōn kai glōssōn kai ethnōn ta ptōmata autōn hēmeras treis kai hēmisy, kai ta ptōmata autōn ouk aphēsousi tethēnai eis mnēmata. <sup>10</sup>kai hoi katoikountes epi tēs gēs charousin ep’ autois, kai euphranthēsontai, kai dōra pempsousin allēlois, hoti houtoi hoi dyo prophētai ebasanisan tous katoikountas epi tēs gēs. <sup>11</sup>kai meta tas treis hēmeras kai hēmisy, pneuma zōēs ek tou Theou eisēlthen ep’ autous, kai estēsan epi tous podas autōn, kai phobos megas epesen epi tous theōrountas autous. <sup>12</sup>kai ēkousan phōnēn megalēn ek tou ouranou, legousan autois, Anabēte hōde. kai anebēsan eis ton ouranon en tē nephelē, kai etheōrēsan autous hoi echthroi autōn. <sup>13</sup>kai en ekeinē tē hēmera egeneto seismos megas, kai to dekaton tēs poleōs epese, kai apektanthēsan en tō seismō onomata anthrōpōn, chiliades hepta; kai hoi loipoi emphoboi egenonto, kai edōkan doxan tō Theō tou ouranou.</p>
 
@@ -57,6 +57,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And there was given to me a reed (which looked) like a stick (rod, staff) (and there was someone there) saying “Arise and measure the Temple of God and the altar and the ones who pray therein. And the courtyard (that is) outside of the altar, cast (it) (leave it) outside and do not measure it; for it is given to the non-Israelites (gentiles, foreigners) and (through) the Holy City they will walk on foot for forty-two months. </p>
 

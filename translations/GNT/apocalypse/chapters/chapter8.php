@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον η’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #8</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter7.php">Previous</a></li>
-    <li class="menu"><a href="chapter9.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="John Martin’s painting of the opening of the seventh seal" src="/media/imgs/GNT/revtrans/openingoftheseventhseal.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/openingoftheseventhseal.jpg'" width="300" height="300">
-  <br>
-  <i>The Opening of the Seventh Seal — 1837, John Martin</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον η’';
+$chapter_title_en = 'Revelation of John — #8';
+$chapter_prev = 'chapter7.php';
+$chapter_next = 'chapter9.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/openingoftheseventhseal.webp';
+$chapter_image_alt = 'John Martin’s painting of the opening of the seventh seal';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/openingoftheseventhseal.jpg';
+$chapter_image_caption = 'The Opening of the Seventh Seal — 1837, John Martin';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ ὅτε ἤνοιξε τὴν σφραγῖδα τὴν ἑβδόμην, ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον. <sup>2</sup> Καὶ εἶδον τοὺς ἑπτὰ ἀγγέλους οἳ ἐνώπιον τοῦ Θεοῦ ἑστήκασι, καὶ ἐδόθησαν αὐτοῖς ἑπτὰ σάλπιγγες.</p>
 
@@ -53,6 +52,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai hote ēnoixe tēn sphragida tēn hebdomēn, egeneto sigē en tō ouranō hōs hēmiōrion. <sup>2</sup>Kai eidon tous hepta angelous hoi enōpion tou Theou hestēkasi, kai edothēsan autois hepta salpinges.</p>
 
@@ -73,6 +73,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
     <p>And when He (the Lamb) opened the seventh seal, a great silence occurred, (lasting for) approximately half an hour. And I saw the seven angels — (namely) those which were standing before God — and they were given seven trumpets. And another angel came and stood upon the altar (whilst) having a golden censer (in his hand); and plenty of incense was given to him so that he may give it with the prayers of all the holy men upon the golden altar, (namely the one) before the throne.</p>
 

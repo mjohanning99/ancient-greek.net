@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ϛ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #6</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter5.php">Previous</a></li>
-    <li class="menu"><a href="chapter7.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Gustave Doré’s engraving of Death riding a pale horse" src="/media/imgs/GNT/revtrans/deathpalehorse.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/deathpalehorse.jpg'" width="200" height="200">
-  <br>
-  <i>And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. (Rev. 6:8) — 1865, Gustave Doré</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ϛ’';
+$chapter_title_en = 'Revelation of John — #6';
+$chapter_prev = 'chapter5.php';
+$chapter_next = 'chapter7.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/deathpalehorse.webp';
+$chapter_image_alt = 'Gustave Doré’s engraving of Death riding a pale horse';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/deathpalehorse.jpg';
+$chapter_image_caption = 'And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. (Rev. 6:8) — 1865, Gustave Doré';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ εἶδον ὅτε ἤνοιξε τὸ ἀρνίον μίαν ἐκ τῶν ἑπτὰ σφραγίδων, καὶ ἤκουσα ἑνὸς ἐκ τῶν τεσσάρων ζῴων λέγοντος, ὡς φωνῆς βροντῆς, Ἔρχου καὶ βλέπε. <sup>2</sup>καὶ εἶδον, καὶ ἰδού, ἵππος λευκός, καὶ ὁ καθήμενος ἐπ’ αὐτῷ ἔχων τόξον· καὶ ἐδόθη αὐτῷ στέφανος, καὶ ἐξῆλθε νικῶν, καὶ ἵνα νικήσῃ.</p>
 
@@ -49,6 +48,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai eidon hote ēnoixe to arnion mian ek tōn hepta sphragidōn, kai ēkousa henos ek tōn tessarōn zōōn legontos, hōs phōnēs brontēs, Erchou kai blepe. <sup>2</sup>kai eidon, kai idou, hippos leukos, kai ho kathēmenos ep’ autō echōn toxon; kai edothē autō stephanos, kai exēlthe nikōn, kai hina nikēsē.</p>
 
@@ -65,6 +65,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I saw when the Lamb opened one of the seals and I heard one of the four creatures saying in a thunderous voice, “Come.” And I saw — and look! — a white horse and he who sits upon it has a bow, and a crown was given to him and he departed victorious and to be victorious. </p>
 

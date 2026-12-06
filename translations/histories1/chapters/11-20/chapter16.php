@@ -15,13 +15,14 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — ιϛ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #16</h3>
-  <i>May 2021</i>
-  <br><br>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — ιϛ’';
+$chapter_title_en = 'Herodotus’ Histories — #16';
+$chapter_prev = null;
+$chapter_next = null;
+$chapter_date = 'May 2021';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -32,6 +33,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ἄρδυος δὲ βασιλεύσαντος ἑνὸς δέοντα πεντήκοντα ἔτεα ἐξεδέξατο Σαδυάττης ὁ Ἄρδυος, καὶ ἐβασίλευσε ἔτεα δυώδεκα, Σαδυάττεω δὲ Ἀλυάττης.</p>
  
@@ -40,6 +42,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Ardyos de basileusantos henos deonta pentēkonta etea exedexato Sadyattēs ho Ardyos, kai ebasileuse etea dyōdeka, Sadyatteō de Alyattēs.</p>
  

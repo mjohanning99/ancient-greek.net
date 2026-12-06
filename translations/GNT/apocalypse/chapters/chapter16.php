@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιϛ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #16</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter15.php">Previous</a></li>
-    <li class="menu"><a href="chapter17.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Russian Old Believer illustration of a bowl being poured onto the river Euphrates" src="/media/imgs/GNT/revtrans/bowleuphrates.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/bowleuphrates.jpg'" width="200" height="200">
-  <br>
-  <i>A Bowl Being Poured onto the Euphrates River — 1800, anonymous Russian Old Believer</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ιϛ’';
+$chapter_title_en = 'Revelation of John — #16';
+$chapter_prev = 'chapter15.php';
+$chapter_next = 'chapter17.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/bowleuphrates.webp';
+$chapter_image_alt = 'Russian Old Believer illustration of a bowl being poured onto the river Euphrates';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/bowleuphrates.jpg';
+$chapter_image_caption = 'A Bowl Being Poured onto the Euphrates River — 1800, anonymous Russian Old Believer';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ ναοῦ, λεγούσης τοῖς ἑπτὰ ἀγγέλοις, Ὑπάγετε καὶ ἐκχέατε τὰς φιάλας τοῦ θυμοῦ τοῦ Θεοῦ εἰς τὴν γῆν.</p>
 
@@ -53,6 +52,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai ēkousa phōnēs megalēs ek tou naou, legousēs tois hepta angelois, Hypagete kai ekcheate tas phialas tou thymou tou Theou eis tēn gēn.</p>
 
@@ -73,6 +73,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>And I heard a great voice from the temple, telling the seven angels, “Arise and empty the seven vials of the wrath of God into the Earth.” And the first one left and emptied his vial into the Earth; and bad and painful sores befell (happened) the people having the mark of the beast and those worshipping its idol. </p>
 

@@ -16,19 +16,14 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἡ πρώτη τοῦ Ἰωάννου ἐπιστολή — κεφάλαιον β’</h1>
-  <h3 style="margin-bottom: 0px;">First Epistle of John — #2</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter1.php">Previous</a></li>
-    <li class="menu"><a href="chapter3.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  
-</div>
+<?php
+$chapter_title_gr = 'Ἡ πρώτη τοῦ Ἰωάννου ἐπιστολή — κεφάλαιον β’';
+$chapter_title_en = 'First Epistle of John — #2';
+$chapter_prev = 'chapter1.php';
+$chapter_next = 'chapter3.php';
+$chapter_date = 'May 2021';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">

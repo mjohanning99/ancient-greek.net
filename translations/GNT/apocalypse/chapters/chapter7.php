@@ -15,24 +15,23 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Ἀποκάλυψις Ἰωάννου — κεφάλαιον ζ’</h1>
-  <h3 style="margin-bottom: 0px;">Revelation of John — #7</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter6.php">Previous</a></li>
-    <li class="menu"><a href="chapter8.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="Gebhard Fugel’s painting of an angel holding a seal" src="/media/imgs/GNT/revtrans/engelmitsiegel.webp" width="300" height="300" onerror="this.onerror=null; this.src='/media/imgs/GNT/revtrans/engelmitsiegel.jpg'" width="300" height="300">
-  <br>
-  <i>Engel mit Siegel (An Angel with a Seal) — 1933, Gebhard Fugel</i>
-</div>
+<?php
+$chapter_title_gr = 'Ἀποκάλυψις Ἰωάννου — κεφάλαιον ζ’';
+$chapter_title_en = 'Revelation of John — #7';
+$chapter_prev = 'chapter6.php';
+$chapter_next = 'chapter8.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/GNT/revtrans/engelmitsiegel.webp';
+$chapter_image_alt = 'Gebhard Fugel’s painting of an angel holding a seal';
+$chapter_image_width = 300;
+$chapter_image_fallback = '/media/imgs/GNT/revtrans/engelmitsiegel.jpg';
+$chapter_image_caption = 'Engel mit Siegel (An Angel with a Seal) — 1933, Gebhard Fugel';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Καὶ μετὰ ταῦτα εἶδον τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς, κρατοῦντας τοὺς τέσσαρας ἀνέμους τῆς γῆς, ἵνα μὴ πνέῃ ἄνεμος ἐπὶ τῆς γῆς, μήτε ἐπὶ τῆς θαλάσσης, μήτε ἐπὶ πᾶν δένδρον. <sup>2</sup> καὶ εἶδον ἄλλον ἄγγελον ἀναβαίνοντα ἀπὸ ἀνατολῆς ἡλίου, ἔχοντα σφραγῖδα Θεοῦ ζῶντος, καὶ ἔκραξε φωνῇ μεγάλῃ τοῖς τέσσαρσιν ἀγγέλοις, οἷς ἐδόθη αὐτοῖς ἀδικῆσαι τὴν γῆν καὶ τὴν θάλασσαν, <sup>3</sup> λέγων· Μὴ ἀδικήσητε τὴν γῆν μήτε τὴν θάλασσαν μήτε τὰ δένδρα ἄχρις οὗ σφραγίσωμεν τοὺς δούλους τοῦ Θεοῦ ἡμῶν ἐπὶ τῶν μετώπων αὐτῶν. <sup>4</sup> Καὶ ἤκουσα τὸν ἀριθμὸν τῶν ἐσφραγισμένων· ἑκατὸν τεσσαράκοντα τέσσαρες χιλιάδες ἐσφραγισμένοι ἐκ πάσης φυλῆς υἱῶν Ἰσραήλ.</p>
 
@@ -65,6 +64,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Kai meta tauta eidon tessaras angelous hestōtas epi tas tessaras gōnias tēs gēs, kratountas tous tessaras anemous tēs gēs, hina mē pneē anemos epi tēs gēs, mēte epi tēs thalassēs, mēte epi pan dendron. <sup>2</sup> kai eidon allon angelon anabainonta apo anatolēs hēliou, echonta sphragida Theou zōntos, kai ekraxe phōnē megalē tois tessarsin angelois, hois edothē autois adikēsai tēn gēn kai tēn thalassan, <sup>3</sup> legōn; Mē adikēsēte tēn gēn mēte tēn thalassan mēte ta dendra achris hou sphragisōmen tous doulous tou Theou hēmōn epi tōn metōpōn autōn. <sup>4</sup> Kai ēkousa ton arithmon tōn esphragismenōn; hekaton tessarakonta tessares chiliades esphragismenoi ek pasēs phylēs huiōn Israēl.</p>
 
@@ -97,6 +97,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
     <p>After this I saw four angels standing upon the four corners of the Earth (and I saw them) taking the seven winds of the Earth, so that (the) wind shall not blow on the (face of the) Earth nor on (over?) the sea, nor on all (any) trees.</p>
 

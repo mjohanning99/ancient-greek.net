@@ -16,19 +16,14 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον ι’</h1>
-  <h3 style="margin-bottom: 0px;">Gospel of John — #10</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter9.php">Previous</a></li>
-    <li class="menu"><a href="chapter11.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  
-</div>
+<?php
+$chapter_title_gr = 'Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον ι’';
+$chapter_title_en = 'Gospel of John — #10';
+$chapter_prev = 'chapter9.php';
+$chapter_next = 'chapter11.php';
+$chapter_date = 'May 2021';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">

@@ -15,22 +15,18 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον γ’</h1>
-  <h3 style="margin-bottom: 0px;">Gospel of John — #3</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter2.php">Previous</a></li>
-    <li class="menu"><a href="chapter4.php">Next</a></li>
-  </ul>
-
-  <i>November 2021</i>
-  <br><br>
-  
-</div>
+<?php
+$chapter_title_gr = 'Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον γ’';
+$chapter_title_en = 'Gospel of John — #3';
+$chapter_prev = 'chapter2.php';
+$chapter_next = 'chapter4.php';
+$chapter_date = 'November 2021';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ἦν δὲ ἄνθρωπος ἐκ τῶν Φαρισαίων, Νικόδημος ὄνομα αὐτῷ, ἄρχων τῶν Ἰουδαίων· οὗτος ἦλθεν πρὸς αὐτὸν νυκτὸς καὶ εἶπεν αὐτῷ Ῥαββεί, οἴδαμεν ὅτι ἀπὸ Θεοῦ ἐλήλυθας διδάσκαλος· οὐδεὶς γὰρ δύναται ταῦτα τὰ σημεῖα ποιεῖν ἃ σὺ ποιεῖς, ἐὰν μὴ ᾖ ὁ Θεὸς μετ’ αὐτοῦ. ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ Ἀμὴν ἀμὴν λέγω σοι, ἐὰν μή τις γεννηθῇ ἄνωθεν, οὐ δύναται ἰδεῖν τὴν βασιλείαν τοῦ Θεοῦ. λέγει πρὸς αὐτὸν ὁ Νικόδημος Πῶς δύναται ἄνθρωπος γεννηθῆναι γέρων ὤν; μὴ δύναται εἰς τὴν κοιλίαν τῆς μητρὸς αὐτοῦ δεύτερον εἰσελθεῖν καὶ γεννηθῆναι; ἀπεκρίθη Ἰησοῦς Ἀμὴν ἀμὴν λέγω σοι, ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ Πνεύματος, οὐ δύναται εἰσελθεῖν εἰς τὴν βασιλείαν τοῦ Θεοῦ. τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν, καὶ τὸ γεγεννημένον ἐκ τοῦ Πνεύματος πνεῦμά ἐστιν. μὴ θαυμάσῃς ὅτι εἶπόν σοι Δεῖ ὑμᾶς γεννηθῆναι ἄνωθεν. τὸ πνεῦμα ὅπου θέλει πνεῖ, καὶ τὴν φωνὴν αὐτοῦ ἀκούεις, ἀλλ’ οὐκ οἶδας πόθεν ἔρχεται καὶ ποῦ ὑπάγει· οὕτως ἐστὶν πᾶς ὁ γεγεννημένος ἐκ τοῦ Πνεύματος. </p>
 
@@ -47,6 +43,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>Ēn de anthrōpos ek tōn Pharisaiōn, Nikodēmos onoma autō, archōn tōn Ioudaiōn; houtos ēlthen pros auton nyktos kai eipen autō Rhabbei, oidamen hoti apo Theou elēlythas didaskalos; oudeis gar dynatai tauta ta sēmeia poiein ha sy poieis, ean mē ē ho Theos met’ autou. apekrithē Iēsous kai eipen autō Amēn amēn legō soi, ean mē tis gennēthē anōthen, ou dynatai idein tēn basileian tou Theou. legei pros auton ho Nikodēmos Pōs dynatai anthrōpos gennēthēnai gerōn ōn? mē dynatai eis tēn koilian tēs mētros autou deuteron eiselthein kai gennēthēnai? apekrithē Iēsous Amēn amēn legō soi, ean mē tis gennēthē ex hydatos kai Pneumatos, ou dynatai eiselthein eis tēn basileian tou Theou. to gegennēmenon ek tēs sarkos sarx estin, kai to gegennēmenon ek tou Pneumatos pneuma estin. mē thaumasēs hoti eipon soi Dei hymas gennēthēnai anōthen. to pneuma hopou thelei pnei, kai tēn phōnēn autou akoueis, all’ ouk oidas pothen erchetai kai pou hypagei; houtōs estin pas ho gegennēmenos ek tou Pneumatos. </p>
 
@@ -63,6 +60,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>There was a man of the Pharisees — Nicodemus was his name — (and he was) a ruler of the Jews. He went to him (to Jesus) one night and told him, “Rabbi, we know that you have come from God (as) a teacher; for nobody would be able to perform the signs (miracles) that you perform unless God was with them.” Jesus answered and told him, “Amen amen, I tell you: unless someone is born again (unless someone is born from above), they are not able to see the Kingdom of God.” Nicodemus says to him (in response), “How can someone be born anew (from above) if they are old? Surely they cannot enter their mother’s womb a second time and be born (again)?” Jesus answered, “Amen amen, I tell you: unless someone is born from (of) water and the Spirit, they cannot enter the Kingdom of God. That (which was) born of flesh is flesh; and that (which was) born out of the Spirit is the Spirit. Do not be amazed that I told you, ‘We must be born anew (from above)’. The wind (Spirit) blows where it wishes — and you hear its voice but do not know from where it is coming and where it is going. Such is everything (everyone) (that was) born of the Spirit.” </p>
 

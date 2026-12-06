@@ -15,27 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../header.php'); ?>
 
-<div align="center">
-  <h1>Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον α’</h1>
-  <h3 style="margin-bottom: 0px;">Gospel of John — #1</h3>
-
-  <ul class="menu">
-    <li class="menu">Previous</li>
-    <li class="menu"><a href="chapter2.php">Next</a></li>
-  </ul>
-
-  <i>November 2021</i>
-  <br><br>
-
-  <b>Listen to the text</b>
-  <br>
-  <audio controls>
-    <source src="/media/audio/gospelofjohn/John_1.mp3" type="audio/mpeg">
-  </audio>
-</div>
+<?php
+$chapter_title_gr = 'Τὸ εὐαγγέλιον κατὰ Ἰωάννην — κεφάλαιον α’';
+$chapter_title_en = 'Gospel of John — #1';
+$chapter_prev = null;
+$chapter_next = 'chapter2.php';
+$chapter_date = 'November 2021';
+$chapter_audio = '/media/audio/gospelofjohn/John_1.mp3';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ἐν ἀρχῇ ἦν ὁ Λόγος, καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ Λόγος. Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν. πάντα δι’ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν ὃ γέγονεν. ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων. καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.</p>
 
@@ -55,6 +47,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>En archē ēn ho Logos, kai ho Logos ēn pros ton Theon, kai Theos ēn ho Logos. Houtos ēn en archē pros ton Theon. panta di’ autou egeneto, kai chōris autou egeneto oude hen ho gegonen. en autō zōē ēn, kai hē zōē ēn to phōs tōn anthrōpōn. kai to phōs en tē skotia phainei, kai hē skotia auto ou katelaben. </p>
 
@@ -75,6 +68,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>In the beginning was the Word and the Word was with God and God was the Word; this was (that which was) in the beginning with God. Everything happened through (because of) Him and without Him, none of the things that happened (would have actually) happened. Within Him was life and (the) life was the light of mankind; and the light shines in the darkness, yet (lit. and) the darkness did not understand (grasp) it. </p>
 

@@ -15,22 +15,19 @@ $page_type = "article";
 <body>
   <?php include('../../header.php'); ?>
 
-<div align="center">
-  <h1>Ἱστορίαι Ἡροδότου — ζ’</h1>
-  <h3 style="margin-bottom: 0px;">Herodotus’ Histories — #7</h3>
-
-  <ul class="menu">
-    <li class="menu"><a href="chapter6.php">Previous</a></li>
-    <li class="menu"><a href="chapter8.php">Next</a></li>
-  </ul>
-
-  <i>May 2021</i>
-  <br><br>
-  <img alt="The ruined columns of the Temple of Artemis at Sardis" src="/media/imgs/herodotus/ArtemisSardis.webp" width="200" height="200" onerror="this.onerror=null; this.src='/media/imgs/herodotus/ArtemisSardis.jpg'" width="200" height="200">
-  <br>
-  <i>The Temple of Artemis outside Sart (ancient Sardis), Turkey (then Lydia) by <a href="https://commons.wikimedia.org/wiki/File:Temple_of_Artemis_Sardis_Turkey4.jpg">simonjenkins' photos</a> (CC-BY-SA-2.0)</i>
-  <br>
-</div>
+<?php
+$chapter_title_gr = 'Ἱστορίαι Ἡροδότου — ζ’';
+$chapter_title_en = 'Herodotus’ Histories — #7';
+$chapter_prev = 'chapter6.php';
+$chapter_next = 'chapter8.php';
+$chapter_date = 'May 2021';
+$chapter_image = '/media/imgs/herodotus/ArtemisSardis.webp';
+$chapter_image_alt = 'The ruined columns of the Temple of Artemis at Sardis';
+$chapter_image_width = 200;
+$chapter_image_fallback = '/media/imgs/herodotus/ArtemisSardis.jpg';
+$chapter_image_caption = 'The Temple of Artemis outside Sart (ancient Sardis), Turkey (then Lydia) by <a href="https://commons.wikimedia.org/wiki/File:Temple_of_Artemis_Sardis_Turkey4.jpg">simonjenkins\' photos</a> (CC-BY-SA-2.0)';
+include($_SERVER['DOCUMENT_ROOT'] . '/translations/chapter-header.php');
+?>
 
 <div class="row">
   <div>
@@ -41,6 +38,7 @@ $page_type = "article";
 
 <div class="row">
   <div class="column">
+    <div class="col-label">ἙΛΛΗΝΙΚΆ</div>
     <div class="article">
       <p>Ἡ δὲ ἡγεμονίη οὕτω περιῆλθε, ἐοῦσα Ἡρακλειδέων ἐς τὸ γένος τὸ Κροίσου, καλεομένους δὲ Μερμνάδας.</p>
 
@@ -53,6 +51,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">Transliteration</div>
     <div class="article">
       <p>HĒ de hēgemoniē houtō periēlthe, eousa Hērakleideōn es to genos to Kroisou, kaleomenous de Mermnadas.</p>
 
@@ -65,6 +64,7 @@ $page_type = "article";
   </div>
 
   <div class="column">
+    <div class="col-label">English</div>
     <div class="article">
       <p>In this manner, the rule, being of the Heraclids (before), came around and ended at the lineage of Croesus; these were were called the Mermnadae.</p>
 
